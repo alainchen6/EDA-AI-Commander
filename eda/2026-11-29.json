@@ -1,0 +1,21 @@
+{
+  "briefing_name": "EDA早报",
+  "date": "2026-11-29",
+  "window": "2026-11-28 08:00 – 2026-11-29 08:00（上海时间）",
+  "lede": "过去 24 小时值得看的是开源 VHDL 工具 GHDL 发布 6.1.0，这是 3 月 6.0.0 之后的第一个稳定版；项目 NEWS 把本版重点写成 pyGHDL 的重大更新，对应的 Python 包也已同步出现在 PyPI。",
+  "empty": false,
+  "sections": [
+    {
+      "level": "P1",
+      "items": [
+        {
+          "title": "GHDL 6.1.0 发布，官方重点是 pyGHDL 的重大更新",
+          "why": "GHDL 是开源 VHDL 仿真与综合工具，6.1.0 是 2026 年 3 月 6.0.0 之后的第一个稳定版。项目 NEWS 将本版变化概括为 pyGHDL 的重大更新：pyGHDL 提供 libghdl 的 Python 绑定、面向编辑器的 VHDL Language Server，以及基于 pyVHDLModel 的代码 DOM，是在 GHDL 之上编写 VHDL 工具的主要接口。此版本发布时，PyPI 上的 pyGHDL 6.1.0 同步提供了 CPython 3.11–3.15 的 Linux 与 Windows wheel，可直接用包管理器安装绑定而不必从源码打包。发行资源还包括 macOS aarch64、Ubuntu 24.04/26.04、Windows 独立包、MSYS2/UCRT64 包以及对应的 Docker 镜像。官方 NEWS 未再逐条列出仿真或综合前端的变化，具体能力需对照发行说明和仓库记录核实。",
+          "url": "https://github.com/ghdl/ghdl/releases/tag/v6.1.0",
+          "source": "GitHub"
+        }
+      ]
+    }
+  ],
+  "source_updates": "今日 arXiv cs.AR、cs.LO、cs.LG 扫描均因 ReadTimeout 失败；稍后探测 export.arxiv.org 返回 HTTP 500，源未停用，将在后续运行重试。补扫 46 条均已在此前候选中出现并已筛选过，今日不再重复写入。另有三条当日候选未达收录门槛：LibreLane 3.1.0.dev8 是开发预发布，变更是 STA 参数与 StreamOut/WriteLEF 等增量修改；Surelog v1.91 与随后的 v1.92 是连续的小版本，内容以诊断补全、错误报告和 UHDM 同步为主。"
+}
