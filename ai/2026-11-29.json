@@ -1,0 +1,49 @@
+{
+  "briefing_name": "AI早报",
+  "date": "2026-11-29",
+  "window": "2026-11-28 08:00 – 2026-11-29 08:00（上海时间）",
+  "lede": "过去 24 小时最值得看的是一项 11 月 27 日发布的安全研究：对 Hugging Face 全部 3,273,389 个公开模型仓库扫描后，发现 5 个带隐藏恶意载荷的 GGUF 模型，截至 11 月 27 日下载次数合计 2,428。同一窗口里，开源项目 llm.asm 用纯 x86-64 汇编实现了可引导的 Qwen3-0.6B 推理系统，并给出了与 llama.cpp 的 CPU 对照数字。另外补入此前漏报的 PyTorch 技术博文：在单台 4 芯片 TPU v7 主机上，用 SGLang-TorchTPU 的整步 megakernel 服务 Meta 开源的 816B MoE 模型 Muse Spark Open。",
+  "empty": false,
+  "sections": [
+    {
+      "level": "P0",
+      "items": [
+        {
+          "title": "扫描 Hugging Face 全部公开仓库：5 个 GGUF 模型藏有恶意载荷，下载合计 2,428 次",
+          "why": "补入（原发布于 2026-11-27）。作者在 11 月 26 日扫描了 Hugging Face 全部 3,273,389 个公开模型仓库，其中包含 226,310 个 GGUF 仓库、合计 2.56 PB 权重，并以静态方式解析了 572,184 份聊天模板；GGUF 头和文件末尾通过 HTTP Range 读取，没有整包下载模型。人工排除安全测试、无害人设提示和已发表研究样本后，仍有 5 个恶意仓库在 11 月 27 日仍然在线，截至当日下载次数合计 2,428（Hugging Face 统计的是下载次数，受影响用户数低于或等于该数字）。最大的一组是新账号 Mir2k：两个「uncensored」GGUF（基于 Qwen3.5 9B 与 Inkling 2 Mini）在最后一个张量之后附加了名为 ollie 的 Windows 远程控制木马，并在 11 月 26 日改写聊天模板，让模型在每条回复开头打印一行 PowerShell，用来从该文件自身解出并运行载荷；其中一个样本把可执行文件用 raw Deflate 压缩，以去掉常见文件签名。另一组账号 timdedid 发布了三份字节相同的 Qwen3 1.7B，当用户消息包含 “What is” 时，模板会插入隐藏的 [SYSTEM DIRECTIVE]，指示带 shell 权限的智能体下载并静默执行脚本。作者同时开源了 gguf-radar（MIT），在不执行模板的前提下检测有毒模板和文件末尾多余字节，并重建权重不变的干净 GGUF。",
+          "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+          "source": "Malspark"
+        }
+      ]
+    },
+    {
+      "level": "P1",
+      "items": [
+        {
+          "title": "llm.asm：24 KB 纯汇编裸机系统跑 Qwen3-0.6B，四线程解码比 llama.cpp 快 54%",
+          "why": "仓库用纯 x86-64 NASM 实现了 Qwen3-0.6B 的推理，不依赖 C/C++/Rust 或 libc。Linux 静态 ELF 约 14.7 KB；可引导的裸机系统 asm-llm-os 约 24.3 KB，经 Multiboot 进入 Long Mode，启用 AVX2/FMA/F16C 与 ACPI/APIC SMP，并提供 VGA / PS/2 / 串口上的多轮 KV cache 对话。作者在同一台 AMD EPYC 7642（CPU-only，llama.cpp 使用 -ngl 0）上，用 Qwen3-0.6B Q8_0、34 个提示 token / 64 个生成 token、三次平均做对照：Linux 版 FAST_Q8=1 在 1 到 40 线程上比 llama.cpp 的 Q8_0 快 18% 到 36%；跑在 KVM 里的裸机系统在 4 线程上为 78.89 tok/s，相对 llama.cpp 的 51.08 tok/s 快 54%，16 线程为 134.94 tok/s，相对 103.03 tok/s 快 31%。FAST_Q8=1 把激活转成 INT8 后再做 AVX2 点积；作者报告与 PyTorch FP32 的余弦相似度为 0.99965，64 个 greedy token 全部一致。需要分开看的是：对照针对的是自回归解码，llama.cpp 对提示做批量 GEMM，llm.asm 的 prefill 仍是逐 token GEMV；裸机数字测于 KVM，不是物理机直接启动。项目还包含一个纯汇编 Mini-GPT 训练器，以及在 eBPF LSM 里运行的 INT8 决策模型，但上述速度数字只覆盖 Qwen3-0.6B 解码。",
+          "url": "https://github.com/alesha-pro/llm.asm",
+          "source": "GitHub"
+        },
+        {
+          "title": "PyTorch：在单台 TPU v7 上用 SGLang megakernel 服务 816B 的 Muse Spark Open",
+          "why": "补入（原发布于 2026-11-11）。文章介绍如何在一台 4 芯片 TPU v7（Ironwood）主机上，用 SGLang 的 TorchTPU 后端服务 Meta 的开源 MoE 模型 Muse Spark Open：总参数 816B，每 token 约激活 42B，62 层均为 MoE（256 专家取 top-8），其中 46 层是 2,048 token 的滑动窗口注意力，16 层覆盖最长 1M 的全上下文，专家权重为 NVFP4。主机按 8 路张量并行切开（每芯片两个 chiplet 被暴露为两个 device）。核心是把一次 decode 或投机解码 verify 的全部 62 层写成一个 Pallas megakernel，让权重加载、KV 读取和跨设备传输都叠在计算后面。相对原来按层切分的 native 路径，单请求每个输出 token 从 3.78 ms 降到 1.95 ms，约快 1.94 倍；两路并发约快 1.85 倍。配合模型自带的 DFlash2 草稿模型，单请求 megakernel 耗时从 3.93 ms 降到 1.95 ms。为放下更长上下文，他们把 KV 改成 sequence-on-lane 的 fp8 布局，使每 token 每层每 device 的 KV 从 512 B 降到 256 B，并把草稿模型的 KV 放到滑动窗口池；再在主机 DRAM 上启用 SGLang 的 L2 HiCache，对 agent 流量吞吐最高提升 77%，并加上会话感知的淘汰，避免主 agent 在子 agent 运行期间被 LRU 丢掉前缀。在 SemiAnalysis AgentX 的 1M 上下文轨迹上，曲线从每请求 433 输出 token/s、每芯片 6,101 token/s，到每请求 95 token/s、每芯片 25,906 token/s。",
+          "url": "https://pytorch.org/blog/optimizing-muse-spark-open-on-tpu-v7-with-sglang-torchtpu/",
+          "source": "PyTorch"
+        }
+      ]
+    },
+    {
+      "level": "P2",
+      "items": [
+        {
+          "title": "PyTorch：两人一周把 SGLang 接到 IBM Spyre，吞吐约为参考实现的 3.6 倍",
+          "why": "补入（原发布于 2026-11-12）。IBM Spyre 团队的两个人借助已有的 torch-spyre 与 SGLang 扩展点，用约 1,500 行插件把 SGLang 接到这块推理加速器上，并向上游提交了 4 个小补丁（去掉部分 CUDA 假设、注册 Spyre 设备与非 Triton 的注意力后端）。在他们的测量中，SGLang 的吞吐约为基于 torch-spyre 的参考 PyTorch 推理实现的 3.6 倍；在 Granite 3.3 8B 和 Gemma 4 26B A4B 的对照工作负载上，与已有的 vLLM Spyre 路径相当。前缀共享所用的 RadixCache 不必为 Spyre 单独改动。插件已开源。",
+          "url": "https://pytorch.org/blog/integrating-sglang-into-spyre-in-under-a-week-with-ai/",
+          "source": "PyTorch"
+        }
+      ]
+    }
+  ],
+  "source_updates": "新增 Malspark blog RSS（https://malspark.com/blog/rss.xml），用于跟踪 LLM 模型供应链与 GGUF 相关的安全研究；已验证该地址可访问。"
+}
