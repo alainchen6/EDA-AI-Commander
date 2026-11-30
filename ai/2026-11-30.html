@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI早报 · 2026-11-30</title>
+  <style>
+    :root {
+      --bg: #efebe3;
+      --paper: #fffcf7;
+      --ink: #1b1814;
+      --muted: #6d675c;
+      --line: #e4ddd0;
+      --accent: #9c3b16;
+      --p0: #9c3b16;
+      --p0-bg: #f8ebe4;
+      --p1: #215246;
+      --p1-bg: #e7f0ec;
+      --p2: #5c574e;
+      --p2-bg: #eeebe4;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "Source Han Sans SC", "Noto Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "WenQuanYi Micro Hei", sans-serif;
+      font-size: 16px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    .sheet {
+      max-width: 720px;
+      margin: 32px auto;
+      background: var(--paper);
+      padding: 40px 40px 32px;
+      border-radius: 6px;
+      box-shadow: 0 1px 2px rgba(27, 24, 20, 0.04), 0 12px 32px rgba(27, 24, 20, 0.06);
+    }
+    header.mast {
+      border-bottom: 2px solid var(--ink);
+      padding-bottom: 20px;
+      margin-bottom: 28px;
+    }
+    .kicker {
+      margin: 0 0 8px;
+      font-size: 11px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 600;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      line-height: 1.2;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+    .meta {
+      margin: 0;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .lede {
+      margin: 0 0 32px;
+      font-size: 18px;
+      line-height: 1.7;
+    }
+    section.group { margin: 0 0 32px; }
+    section.group h2 {
+      margin: 0 0 14px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .pill {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 999px;
+      letter-spacing: 0.06em;
+    }
+    .pill.p0 { color: var(--p0); background: var(--p0-bg); }
+    .pill.p1 { color: var(--p1); background: var(--p1-bg); }
+    .pill.p2 { color: var(--p2); background: var(--p2-bg); }
+    ol.items {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    ol.items li {
+      padding: 14px 0;
+      border-top: 1px solid var(--line);
+    }
+    ol.items li:last-child { padding-bottom: 0; }
+    ol.items h3 {
+      margin: 0 0 6px;
+      font-size: 17px;
+      font-weight: 650;
+      line-height: 1.4;
+    }
+    ol.items h3 a {
+      color: var(--ink);
+      text-decoration: none;
+    }
+    ol.items h3 a:hover { color: var(--accent); }
+    .why { margin: 0 0 8px; color: var(--ink); }
+    .src { margin: 0; font-size: 13px; }
+    .src a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
+    .empty {
+      padding: 20px 0 8px;
+      color: var(--muted);
+      font-size: 16px;
+    }
+    .source-updates {
+      margin: 8px 0 28px;
+      padding: 14px 16px;
+      background: #f3efe6;
+      border-left: 3px solid var(--ink);
+      font-size: 14px;
+    }
+    .source-updates .label {
+      display: block;
+      font-size: 11px;
+      letter-spacing: 0.12em;
+      color: var(--muted);
+      margin-bottom: 6px;
+      font-weight: 600;
+    }
+    footer.colophon {
+      border-top: 1px solid var(--line);
+      margin-top: 12px;
+      padding-top: 16px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+    @media (max-width: 640px) {
+      .sheet { margin: 0; padding: 28px 20px 24px; border-radius: 0; box-shadow: none; }
+      h1 { font-size: 24px; }
+      .lede { font-size: 17px; }
+    }
+    @media print {
+      body { background: #fff; }
+      .sheet { margin: 0; padding: 0; box-shadow: none; max-width: none; }
+    }
+  </style>
+</head>
+<body>
+  <article class="sheet">
+    <header class="mast">
+      <p class="kicker">工作日早报</p>
+      <h1>AI早报</h1>
+      <p class="meta">2026年11月30日 星期一 · 2026-11-29 08:00 – 2026-11-30 08:00（上海时间）</p>
+    </header>
+    <p class="lede">过去 24 小时可收录的技术资讯不多，主要是开源浏览器智能体 WebBrain：以浏览器扩展运行，可接到本地的 llama.cpp、Ollama、vLLM 或 SGLang。另外补入几条此前漏报：Hugging Face 在 Trainium3 上把 LTX-2.5 的 10 秒视频生成做到 22–23 秒；开源引擎 TrnRT 用 NKI megakernel 在 Trainium2 上服务 GLM-5.3-Flash；SemiAnalysis 公布了 TPUv7 在 AgentX 长上下文多轮推理上的对照数字；OpenAI 发布了湿实验室基准 BioBasicsBench。</p>
+<section class="group"><h2><span class="pill p1">P1 建议看</span></h2>
+<ol class="items">
+<li>
+<h3><a href="https://huggingface.co/blog/video-trainium3">Hugging Face：在 Trainium3 上把 LTX-2.5 的 10 秒视频生成做到 22–23 秒</a></h3>
+<p class="why">补入（原发布于 2026-11-27）。作者在一台 trn3.48xlarge（64 个 NeuronCore）上用 diffusers 跑 Lightricks 的 LTX-2.5（视频与声音一起生成）。第一次能跑通时，10 秒 960×544 片段端到端约 5 分 20 秒，其中 NeuronCore 实际计算只有约 45 秒。五天后，在半数机器（32 个核心，张量并行 4 × 序列并行 8）上，模型加载完成后，10 秒 2048×1024 带声音的片段墙钟时间为 22 到 23 秒，核心上约 15 秒。作者拿 LTX 在线 API 自称的 10 秒 1080p 需 23.7 秒作对照，并写明没有找到可直接对比的 CUDA 数字（LTX 声称四块 B200 上 10 秒 720p 需 6.8 秒，但未给出测量细节）。端到端提速主要来自宿主侧：只在 rank 0 跑完整 pipeline、把视频解码放到核心并按帧切分、修正 strided slice 拷贝，以及限制各 rank 的 CPU 线程，避免 31 个 rank 饿死 rank 0；宿主时间从约 280 秒降到约 8 秒。设备侧则包括为 Transformer 编写张量并行方案、用 compile_repeated_blocks 把追踪从 388 秒降到 18 秒、把 GELU 改到 fp32 以修复 torch-neuronx 在 bf16 下的精度问题，以及按 128 token 对齐以走上快速注意力核。镜头之间用 from/to 接到邻镜头的首尾帧，以保持角色与场景连续。相关补丁有的已向上游提交。生成代码在 dacorvo/video-generation。</p>
+<p class="src"><a href="https://huggingface.co/blog/video-trainium3">Hugging Face</a></p>
+</li>
+<li>
+<h3><a href="https://github.com/RunanywhereAI/trnrt">TrnRT：开源 Trainium2 推理引擎，用 NKI megakernel 服务 GLM-5.3-Flash</a></h3>
+<p class="why">补入（原发布于 2026-11-18）。RunAnywhere 开源了面向 AWS Trainium 的推理引擎 TrnRT（Apache 2.0），目前支持的第一款模型是 GLM-5.3-Flash（320B MoE，约 18B 激活，FP8，最长 1M 上下文）。解码把一层的半边写成一个 NKI megakernel（KDA 注意力、融合的 DSA、mHC 与 MoE FFN），并带设备/主机两级前缀缓存；一台 trn2.48xlarge 跑两个引擎，每个引擎在 8 个芯片、32 个逻辑 NeuronCore 上做张量并行。在 SemiAnalysis InferenceX AgentX（回放真实编程智能体会话）上，作者用 8 个 Trainium2 芯片的一个引擎，对照一台 8 GPU 节点，三者都跑该模型的 FP8 权重，价格按 2026-11-24 读取的 AWS Capacity Block 标价：1 到 16 个并发用户时，trn2 的每美元 token 数是 H200 的 1.64 倍到 1.07 倍，12 到 32 用户时是 H100 的 3.53 倍到 5.16 倍；但 24 和 32 用户时相对 H200 只有 0.86 倍和 0.81 倍。交互速度明显落后：P90（含首 token）为每用户 10.7–62.2 tok/s，对照 H200 的 50.1–272 tok/s。需要分开看的是：1–8 用户点使用了 MTP，对照采用 InferenceX 的黄金接受长度 2.519，而 trn2 实测为 2.20；这些数字来自更早的内部构建，作者称与 0.2.0 发布构建图等价，但 0.2.0 本身的设备端复测仍待完成；GPU 数字取自 InferenceX 的公开跑分，作者未核对其精度。</p>
+<p class="src"><a href="https://github.com/RunanywhereAI/trnrt">GitHub</a></p>
+</li>
+<li>
+<h3><a href="https://newsletter.semianalysis.com/p/tpu-strikes-the-king">SemiAnalysis：TPUv7 在 AgentX 长上下文多轮推理上的首批对照结果</a></h3>
+<p class="why">补入（原发布于 2026-11-06）。继此前单轮 InferenceX 数字之后，SemiAnalysis 公布了 TPUv7（Ironwood）在长上下文、多轮、贴近真实智能体流量的 AgentX 上、覆盖四款模型的结果。GLM-5.2 经 vLLM 以 FP8 服务时，在 60 到 300 tok/s/user 区间，TPUv7 的每美元 token 数是 B200、B300 和 MI355X 的 1.2 倍到 2.7 倍，作者称这是该精度下最便宜的选项；但 NVIDIA 的 NVFP4 在多数速度点上仍优于 TPUv7 的 FP8，TPUv7 没有原生 FP4，作者写到要等到 2027 年一季度的 TPUv8。Qwen3.5 经 vLLM，并配合 llm-d 的分离式服务时，TPUv7 FP8 在各交互档都超过 GB300 FP8，并在更高精度/质量设定下与 GB300 FP4 扳平。Kimi K3 以 MXFP4 权重经 vLLM 提交，TPUv7 的每美元 token 数是 GB200、B200、B300 和 MI355X 的 1.15 倍到 2.5 倍。文章还提到，NVIDIA 对 Qwen3.5 的首份 GB300 FP4 反提交，在外部客户成本口径下、曲线的大部分位置仍比 TPUv7 FP8 差 1.64 倍。Muse Spark Open 在 SGLang 上的结果被写为有竞争力，与 11 月 29 日早报已介绍的 PyTorch/SGLang 在 TPU v7 上服务该模型的技术路径是同一条线，这里不再展开。</p>
+<p class="src"><a href="https://newsletter.semianalysis.com/p/tpu-strikes-the-king">SemiAnalysis</a></p>
+</li>
+<li>
+<h3><a href="https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science">OpenAI 发布 BioBasicsBench：100 项常规湿实验室分析任务</a></h3>
+<p class="why">补入（原发布于 2026-11-06）。与酶设计公司 Ligo 合作发布 BioBasicsBench，用来衡量智能体能否解读原始实验数据、发现错误，并识别证据不足以支持某项结论。基准共 100 项任务，覆盖蛋白质方法、成像与流式、定量与检测、核酸方法、分子克隆五类，输入保留凝胶/印迹图像、培养皿照片、显微 z-stack 和仪器读数等原始形式，而不是论文里筛过的图。每项任务由科学家用自己的实验数据编写，并配有专家评分细则，经过未参与命题的 Ligo 科学家、外部湿实验室博士，以及最终内部审阅。智能体需返回结构化结论，并按细则逐条计分。评测覆盖 GPT-5.2、GPT-5.4、GPT-5.5、GPT-5.6 Sol、GPT-6.1 Sol、GPT-6 Luna 和 GPT-6 Astra 共 7 个模型、37 种模型与推理强度组合，每项任务 5 次尝试，合计 18,500 条结果。在允许更多推理的 xhigh 设定下，GPT-6 Astra 平均得到可得分的 66.7%，对照 GPT-5.6 Sol 的 43.8%。官方举例包括：Astra 看出平板上的抗生素标签写错并拒绝把它当作可靠对照，以及把一组图正确识别为不同焦面的 z-stack；同时在菌落挑选上仍会相对参考多计约 12%。文章认为在读图、检查对照和运用实验上下文上仍有明显改进空间。</p>
+<p class="src"><a href="https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science">OpenAI</a></p>
+</li>
+<li>
+<h3><a href="https://huggingface.co/blog/amazon/higher-order-pruning-experts">HOPE：按专家两两配合来剪枝 MoE，50% 剪枝后仍能保住 SWE-Bench Pro 分数</a></h3>
+<p class="why">补入（原发布于 2026-11-09）。亚马逊在 Hugging Face 博客介绍 HOPE（Higher-Order Pruning of Experts）：现有一阶剪枝多按单个专家的重要性排序，而 MoE 里经常是若干专家一起工作。作者把要保留的专家集合上的输出范数平方展开后，显式计入成对交叉项，再求解剪枝集合。校正阶段得到的交互矩阵对角线与 REAP 的专家排序几乎一致（Spearman ρ=0.988），但在 40%–50% 的高剪枝率下，考虑交叉项的优势更明显。评测用了 Qwen3.5-122B、Qwen3.5-35B 和 GLM-4.5-Air，校正数据为 Evol-CodeAlpaca 与 SWE-Bench Verified 轨迹，对照 REAP、MAN、EAN 和 Frequency，剪枝率从 10% 到 50%，下游看 Tulu3 与 SWE-Bench Pro。HOPE 的平均名次为 2.07（5 种方法中），39% 的设定拿第一、67% 进前二；50% 剪枝时平均名次升到 1.58。在 Qwen3.5-35B-A3B、50% 剪枝时，HOPE 的 SWE-Bench Pro 为 42.3，与未剪枝的 41.8 相当，而 REAP 降到 36.2（回退约 13%）。10%–20% 的低剪枝率下，REAP、MAN 等一阶方法有时仍有竞争力。博客提供了校准、求解和剪枝的运行步骤。</p>
+<p class="src"><a href="https://huggingface.co/blog/amazon/higher-order-pruning-experts">Hugging Face</a></p>
+</li>
+</ol>
+</section>
+<section class="group"><h2><span class="pill p2">P2 知晓即可</span></h2>
+<ol class="items">
+<li>
+<h3><a href="https://github.com/webbrain-one/webbrain">WebBrain：开源浏览器智能体，可接本地 llama.cpp、Ollama、vLLM 与 SGLang</a></h3>
+<p class="why">这是一个 GPL-3.0-or-later 的浏览器扩展（Chrome / Firefox / Edge），在侧栏里对当前页面问答或执行多步操作。三种模式为：Ask（只读）、Act（点击、输入、导航、上传下载和填表）、Dev（额外提供源码、样式、控制台、网络和可撤销的页面修改）。默认用托管的 WebBrain Compass 1.0；也可以指向任何 OpenAI 兼容服务，文档明确写了 llama.cpp 的 llama-server、Ollama、vLLM 和 SGLang，以及 LM Studio、LocalAI 等本地入口。</p>
+<p class="src"><a href="https://github.com/webbrain-one/webbrain">GitHub</a></p>
+</li>
+<li>
+<h3><a href="https://developer.nvidia.com/blog/when-one-gpu-isnt-enough-serving-glm-5-3-across-two-nvidia-dgx-stations-with-vllm/">NVIDIA：两台 GB300 DGX Station 用 vLLM 服务 GLM-5.3，并发 16 时输出 607.8 tok/s</a></h3>
+<p class="why">补入（原发布于 2026-11-14）。教程演示如何把 NVIDIA 的 GLM-5.3 NVFP4 检查点（753B 总参数，每 token 激活约 40B，约 464 GB）放到两台经 ConnectX-8 RDMA 直连的 GB300 DGX Station 上，用张量并行 TP=2 经 vLLM 提供单一的 OpenAI 兼容接口；单卡 252 GB HBM3e 放不下全部专家权重，且未启用 CPU offload。在 SPEED-Bench Coding 上用 AIPerf 测量：并发 16 时整体输出吞吐最高为 607.8 tok/s，并发 32 时降到 385.0 tok/s，平均请求延迟 453.5 秒。文章同时启用了多 token 预测、FP8 KV cache 和前缀缓存。这是一份可复现的本地部署说明，不是跨硬件的对照评测。</p>
+<p class="src"><a href="https://developer.nvidia.com/blog/when-one-gpu-isnt-enough-serving-glm-5-3-across-two-nvidia-dgx-stations-with-vllm/">NVIDIA</a></p>
+</li>
+<li>
+<h3><a href="https://huggingface.co/blog/cwe-bench">CWE-bench v2：公开 100 个真实仓库上的漏洞发现与修复任务</a></h3>
+<p class="why">补入（原发布于 2026-11-03）。Collinear AI 把 CWE-bench 的公开集扩到 100 个任务，覆盖 91 种 CWE。设定与之前相同：智能体拿到真实开源仓库的检出和一条简短指令，要在不破坏原有功能的前提下找到并修复安全弱点；评分完全程序化，并可复现。作者还保留了未公开的 held-out 集。11 个已评模型里，Gemini 4 Argon 以 67.8% pass@1、81.0% pass@4 领先，Claude Opus 5.5 为 67.3% / 78.0%；即使第一名仍有 19% 的任务四次尝试全部失败。成本上，DeepSeek V4.1 Flash（1017）、Claude Opus 5.5 和 Gemini 4 Argon 构成 Pareto 前沿：DeepSeek 在每次 rollout 0.04 美元时达到 57.0% pass@1，Opus 在 1.83 美元时再高约 10 个点，Gemini 在 3.92 美元时略为领先。</p>
+<p class="src"><a href="https://huggingface.co/blog/cwe-bench">Hugging Face</a></p>
+</li>
+<li>
+<h3><a href="https://research.google/blog/verifiable-social-reasoning-for-llm-assistants/">Google Research：用多智能体模拟给用户转述的社交推理提供可验证标签</a></h3>
+<p class="why">补入（原发布于 2026-11-26）。博客介绍一套基于多智能体模拟的评测框架：目标角色被赋予隐藏动机，并与包括“用户”在内的其他角色互动；被测助手看不到现场，只能根据用户的主观转述来推断该动机，从而在构造上得到可验证的标签。框架还可以调节用户人格的认知过滤（例如自信或缺乏安全感）。作者评估了多种 LLM 后给出定性结论：经由用户转述会明显提高社交推理难度；模型对用户的叙述框架敏感，需要比人类更多的细节才能做对，并且没有充分利用澄清提问；多轮对话也不总是提高准确率，模型常为了保持连贯而锚定在用户先前的主观表述上。框架与数据集已开源，论文为 arXiv:2609.17496，代码在 google-research 仓库的 user_mediated_social_reasoning 目录。博客未给出具体模型分数，这里不补充未核对的数字。</p>
+<p class="src"><a href="https://research.google/blog/verifiable-social-reasoning-for-llm-assistants/">Google Research</a></p>
+</li>
+</ol>
+</section>
+<aside class="source-updates"><span class="label">信源变更</span>新增 NVIDIA Developer Blog RSS（https://developer.nvidia.com/blog/feed），用于跟踪官方推理部署与模型技术博文；已验证该 Atom 源返回 200，并启用关键词过滤，以免游戏和通用 CUDA 教程淹没候选。</aside>
+    <footer class="colophon">共用模板 v1 · 请勿改版 · 生成于 2026-11-30 08:12（上海时间）</footer>
+  </article>
+</body>
+</html>
