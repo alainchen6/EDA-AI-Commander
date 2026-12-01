@@ -1,0 +1,62 @@
+{
+  "briefing_name": "EDA早报",
+  "date": "2026-12-01",
+  "window": "2026-11-30 08:00 – 2026-12-01 08:00（上海时间）",
+  "lede": "过去 24 小时值得看的是英国初创 Heronic：它用强化学习和启发式，按具体 AI 模型自动探索并生成可在 FPGA 上实现的专用硬件，目前以 IP 授权而非直接出售工具的方式交付。同时补入因 arXiv 滞后首次进入候选的几篇论文：imec 的 ChipArc 用验证器门控的共享记忆做可审计的多智能体 RTL 生成与修复；另外还有用 Lean 4 做大规模 RTL 等价证明、把 IEEE 1801/UPF 低功耗意图接到未改动的 SystemC/SystemVerilog 仿真与形式化，以及面向物理设计调参和 chiplet 封装协同探索的开源框架。",
+  "empty": false,
+  "sections": [
+    {
+      "level": "P1",
+      "items": [
+        {
+          "title": "Heronic 用强化学习加启发式，按模型自动生成面向 FPGA 的专用 AI 硬件",
+          "why": "英国初创 Heronic 向 EE Times 介绍了它按具体 AI 模型自动设计专用硅的做法。官方称其工具为 MOSAIC（Multi-Objective Synthesis & AI Compiler）：输入 ONNX 或 PyTorch 模型，再叠加上延迟、帧率等性能目标，以及已选定 FPGA 时的硬件参数；先用参数化 RTL 构建块的抽象模型做性能和资源估计，从而在不必每次下到 EDA 实现的情况下快速探索设计空间（文中举例，较小的 CNN 可看约一千个设计点），再用强化学习和启发式选出方案并生成可在 FPGA 上实现的代码。公司称，机器视觉 CNN 的小型 FPGA 设计利用率通常只有 10%–20%，专用化设计可接近 80%–90%；该数字来自公司自述，需用自己的模型和器件核实。工具目前可生成面向 Altera 与 AMD FPGA 的设计，其他厂商在路线图上。商业模式仍在成型：现阶段由客户给出需求，Heronic 用自有工具生成面向 FPGA 的硬件 IP 再授权，尚不直接授权该设计工具本身，但未排除未来向希望把流程留在内部的客户授权工具。现有客户多为投影等视频制作设备 OEM，切入点是超分；公司还在探索面向 transformer 的定制硬件，以及把同一路径延伸到 ASIC IP。",
+          "url": "https://www.eetimes.com/heronic-uses-ai-to-bring-specialized-ai-hardware-within-reach-for-small-volumes/",
+          "source": "EE Times"
+        },
+        {
+          "title": "ChipArc: Auditable Multi-Agent RTL Generation, Repair and Optimization with Verifier-Gated Memory",
+          "why": "补入（原发布 2026-11-28；因 arXiv 滞后，今日扫描首次进入候选。Semiconductor Engineering 今日也做了转述，此处以论文为准）。imec 提出 ChipArc：由模型提出 RTL 并诊断失败，再由确定性控制器按基准自带的验证器决定是否接受，只晋升验证器度量上严格改进的候选，并把每次接受决策记录下来供离线审计。多个并发智能体共享一份由验证器门控的全局记忆，写入的是已评估修复的有界记录（假设、改动、验证器结果），供跨任务复用，但不纳入当前任务或黄金参考等隐藏资产。用 Kimi K3 时，ChipArc 在 CVDP 非商业智能体代码生成子集上解决了 92 题中的 89 题，在所评系统中平均每次通过的模型成本最低；在 43 个验证器有效的 ChipBench Verilog 生成任务上平均解决 38 题，对照 ACE-RTL 的 34 题和 MAGE 的 27 题。消融显示共享记忆使修复覆盖率约提高 12%。同一套验证器控制流程还被做到物理优化：在公开的 GCD/RSA 加速器案例上，相对其自身由 LLM 生成的朴素基线，论文报告映射面积下降 67.6%、延迟下降 74.0%、每次事务能耗下降 83.4%，并收敛到 1.47 ns（约 680 MHz）。作者说明这是可行性案例而非竞争性基准。有界形式化检查还暴露了一个功能测试夹具和另外 24 个回归测试都未抓住的协议缺陷。",
+          "url": "https://arxiv.org/abs/2611.37679",
+          "source": "arXiv"
+        },
+        {
+          "title": "QiMeng-TheoremV: Agentic Theorem Proving with Speculated IRs for Large-Scale RTL Formal Verification",
+          "why": "补入（原发布 2026-11-27；因 arXiv 滞后，今日扫描首次进入候选）。QiMeng-TheoremV 用 Lean 4 定理证明，自动构造大规模 RTL 与高层次参考模型之间的端到端功能等价证明。为弥合周期精确 RTL 与高层次模型的抽象差距，智能体提出候选中间模型（Speculated IR），先用差分仿真快速淘汰，再按证明反馈修订，把端到端证明拆成一串等价引理；为弥合 RTL 与证明语言的表示差距，它用基于 Yosys 的 RTL-to-Lean 编译器，在保持工业前端覆盖的同时保留字级信号和模块层次，并用端口级依赖分析去掉模块接口上的伪组合环。论文称，在商业高层次等价检查器超时、现有自动证明器失败的任务上，TheoremV 完成了已硅验证的浮点和矩阵单元（香山 Fudian 与 NVDLA CMAC）相对高层次参考模型的等价证明，以及 PicoRV32 相对官方 RISC-V Sail 规格的等价证明，并在 PicoRV32 的 FENCE 指令上发现一处违反规格的写回缺陷：规格要求忽略保留的 rd 字段，而 PicoRV32 会错误地写回。",
+          "url": "https://arxiv.org/abs/2611.36857",
+          "source": "arXiv"
+        },
+        {
+          "title": "Power-Aware Simulation and Formal Equivalence for Unmodified SystemC and SystemVerilog RTL",
+          "why": "补入（原发布 2026-11-27；因 arXiv 滞后，今日扫描首次进入候选）。现有基于 SystemC、Verilator 和 UVM-SystemC 的 C++17 验证环境通常跑不了外部的 IEEE 1801/UPF Tcl：先前的 SystemC 功耗库要么只做事务级能耗估计、不真正破坏硬件状态，要么把自定义宏写进 RTL，破坏综合和形式化等价。这篇工作给出 systemc-lp，在 SystemC 3.0.3 内核上用约 256 行、与 UPF 无关的策略接口接入 IEEE 1801 引擎，使同一份未改动的设计和 .upf 规格可以在关闭 UPF 时做旁路功能仿真，在打开时做带进程门控、四态 'X/'Z 和两态 CORRUPT_JITTER 损坏的周期精确仿真，并接到 svcc 与 InFormal 的字级 Btor2 / SystemVerilog 形式化证明。论文称，在开源 Accellera C++17 验证栈上 969/969 项 SystemC 内核测试通过且 ASan+UBSan 干净；关闭 UPF 时相对未挂钩 SystemC 的开销在 5% 以内，形式化证明在 70 ms 内完成。用三种工具交叉检查还发现了 systemc-lp 自身的 3 个缺陷，以及定向仿真漏掉的 6 个 RTL、UPF 与固件时序缺陷。相关仓库已公开。",
+          "url": "https://arxiv.org/abs/2611.36723",
+          "source": "arXiv"
+        },
+        {
+          "title": "Phase-Aware Monte Carlo Tree Search with LLM-Guided Proposal for Multi-Objective Physical Design Tuning",
+          "why": "补入（原发布 2026-11-27；因 arXiv 滞后，今日扫描首次进入候选）。物理设计调参要在有限的全流程运行预算下搜索大参数空间，而阶段之间相互耦合，失败往往到后期才暴露，还要在可干净完成的解上权衡多项 PPA。PILOT-Agent 把问题写成沿设计流程阶段对齐的配置前缀上的蒙特卡洛树搜索：每到一个前缀，由 LLM Proposal Agent 按上下文生成下一阶段候选；再用代理筛选策略预测哪些值得真正跑全流程，并由感知档案的树策略把评估预算分给更可能改进 Pareto 前沿的候选。论文称，在相同预算下，相对贝叶斯优化和 LLM 智能体基线，它能更准确地恢复可干净完成的 Pareto 前沿，与最强基线相比，超体积误差和覆盖误差分别降低 31% 和 52%，并且能稳定找到改进某一项 PPA 而不恶化其余项的设计点。源代码已发布。",
+          "url": "https://arxiv.org/abs/2611.37032",
+          "source": "arXiv"
+        },
+        {
+          "title": "NoP Generator: Package-Aware Co-Design of Chiplet Systems",
+          "why": "补入（原发布 2026-11-27；因 arXiv 滞后，今日扫描首次进入候选）。NoP Generator 是面向 Network-on-Package 的 chiplet 协同设计框架：输入功能模块、模块间通信需求和可用工艺/封装技术，联合决定 chiplet 划分、工艺分配、片间拓扑与路由以及封装 floorplan，并在 2.5D 互连与 3D 堆叠组合中搜索。优化目标可以是封装成本，或在成本上限下最小化片间已配置带宽（installed capacity）；成本模型包含芯片制造、载体、组装、测试和摊销的 NRE。论文在 7 个源自商业处理器和加速器的基准上报告：在 100 万颗产量下，面向成本的搜索相对手工参考方案把封装成本的几何平均降低 26.9%；若以各参考方案的封装成本为上限，面向容量的搜索在满足同样通信需求的同时，把已配置容量和封装成本的几何平均分别降低 16.8% 和 2.1%。源代码、基准和实验脚本已公开；仓库说明该代码目前供非商业研究与评估使用，运行综合需要 Gurobi 许可证。",
+          "url": "https://arxiv.org/abs/2611.37169",
+          "source": "arXiv"
+        }
+      ]
+    },
+    {
+      "level": "P2",
+      "items": [
+        {
+          "title": "SecRTL-Bench: Benchmarking LLMs on IP-Level RTL Vulnerability Detection, Localization, and Repair",
+          "why": "补入（原发布 2026-11-26；因 arXiv 滞后，今日扫描首次进入候选）。现有面向 LLM 的 RTL 安全基准往往缺少真实设计复杂度、可复现的安全违例证据，以及检测、定位和修复的统一评估。SecRTL-Bench 从真实开源 IP 级设计出发，用多智能体框架识别安全资产与防护机制，生成有源可依的安全契约并据此注入漏洞，再用自动校准的验证环境和 EDA 仿真确认确实发生安全违例，从而得到带功能和安全验证包、真值标注和违例证据的可复现实例。基准包含 413 个漏洞实例，覆盖 31 类硬件 CWE。对 9 个先进 LLM 的综合评分（CWE 识别、行级定位、修复补丁的功能正确性与安全性）中，表现最好的模型总分也只有 59.83/100，且安全验证通过率持续低于功能通过率。数据和代码已发布。",
+          "url": "https://arxiv.org/abs/2611.35437",
+          "source": "arXiv"
+        }
+      ]
+    }
+  ],
+  "source_updates": "今日扫描 38 个源全部成功。补扫 180 条中，168 条已在此前候选中出现并已筛选过，今日不再重复写入。其余 12 条是 11 月 26–28 日已发布、因 arXiv 滞后今日首次进入候选的论文，筛选后补入与 RTL 生成修复、形式化验证、低功耗仿真、物理设计调参和 chiplet 封装协同相关的条目；其余为器件/存储结构、CPU 调度形式化或与 EDA 工具无关的架构论文，未写入。当日未达收录门槛的还包括：Semiconductor Engineering 对 SLIC（MIT/ADI/IBM）论文的转述——该文自 11 月 20 日起已多次出现在补扫候选中并已筛选过，不再重复写入；JESD264 硅光可靠性资格文章偏标准解读；Siemens Tessent 与 Agile Analog 为客户采用类营销稿；SemiWiki《Innovation in Verification》是对 2025 年 Google DeepMind 通用 LLM 微调论文的评述；HBM-TSV、Beyond-EUV、忆阻器、Rowhammer、Nvidia 战略和 RISC-V 定制化等未改变 EDA 工具或流程；Ventium 是开源 Verilog Pentium 实现，不构成工具链变化。另外，Heronic 官方站点 https://www.heronic.ai/ 可访问，但 /feed、/rss 等常见路径返回 404，没有可用 RSS，故未写入 sources.yaml。"
+}
