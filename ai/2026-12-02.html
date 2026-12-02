@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI早报 · 2026-12-02</title>
+  <style>
+    :root {
+      --bg: #efebe3;
+      --paper: #fffcf7;
+      --ink: #1b1814;
+      --muted: #6d675c;
+      --line: #e4ddd0;
+      --accent: #9c3b16;
+      --p0: #9c3b16;
+      --p0-bg: #f8ebe4;
+      --p1: #215246;
+      --p1-bg: #e7f0ec;
+      --p2: #5c574e;
+      --p2-bg: #eeebe4;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "Source Han Sans SC", "Noto Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "WenQuanYi Micro Hei", sans-serif;
+      font-size: 16px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    .sheet {
+      max-width: 720px;
+      margin: 32px auto;
+      background: var(--paper);
+      padding: 40px 40px 32px;
+      border-radius: 6px;
+      box-shadow: 0 1px 2px rgba(27, 24, 20, 0.04), 0 12px 32px rgba(27, 24, 20, 0.06);
+    }
+    header.mast {
+      border-bottom: 2px solid var(--ink);
+      padding-bottom: 20px;
+      margin-bottom: 28px;
+    }
+    .kicker {
+      margin: 0 0 8px;
+      font-size: 11px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 600;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      line-height: 1.2;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+    .meta {
+      margin: 0;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .lede {
+      margin: 0 0 32px;
+      font-size: 18px;
+      line-height: 1.7;
+    }
+    section.group { margin: 0 0 32px; }
+    section.group h2 {
+      margin: 0 0 14px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .pill {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 999px;
+      letter-spacing: 0.06em;
+    }
+    .pill.p0 { color: var(--p0); background: var(--p0-bg); }
+    .pill.p1 { color: var(--p1); background: var(--p1-bg); }
+    .pill.p2 { color: var(--p2); background: var(--p2-bg); }
+    ol.items {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    ol.items li {
+      padding: 14px 0;
+      border-top: 1px solid var(--line);
+    }
+    ol.items li:last-child { padding-bottom: 0; }
+    ol.items h3 {
+      margin: 0 0 6px;
+      font-size: 17px;
+      font-weight: 650;
+      line-height: 1.4;
+    }
+    ol.items h3 a {
+      color: var(--ink);
+      text-decoration: none;
+    }
+    ol.items h3 a:hover { color: var(--accent); }
+    .why { margin: 0 0 8px; color: var(--ink); }
+    .src { margin: 0; font-size: 13px; }
+    .src a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
+    .empty {
+      padding: 20px 0 8px;
+      color: var(--muted);
+      font-size: 16px;
+    }
+    .source-updates {
+      margin: 8px 0 28px;
+      padding: 14px 16px;
+      background: #f3efe6;
+      border-left: 3px solid var(--ink);
+      font-size: 14px;
+    }
+    .source-updates .label {
+      display: block;
+      font-size: 11px;
+      letter-spacing: 0.12em;
+      color: var(--muted);
+      margin-bottom: 6px;
+      font-weight: 600;
+    }
+    footer.colophon {
+      border-top: 1px solid var(--line);
+      margin-top: 12px;
+      padding-top: 16px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+    @media (max-width: 640px) {
+      .sheet { margin: 0; padding: 28px 20px 24px; border-radius: 0; box-shadow: none; }
+      h1 { font-size: 24px; }
+      .lede { font-size: 17px; }
+    }
+    @media print {
+      body { background: #fff; }
+      .sheet { margin: 0; padding: 0; box-shadow: none; max-width: none; }
+    }
+  </style>
+</head>
+<body>
+  <article class="sheet">
+    <header class="mast">
+      <p class="kicker">工作日早报</p>
+      <h1>AI早报</h1>
+      <p class="meta">2026年12月2日 星期三 · 2026-12-01 08:00 – 2026-12-02 08:00（上海时间）</p>
+    </header>
+    <p class="lede">过去 24 小时最值得看的是 Amazon 发布开源权重模型 Ergo：1.1T MoE、每 token 激活 55B，面向软件工程与智能体工作流；以及 Ai2 开源深度研究智能体 DR Tulu 2，用自建模拟搜索环境做强化学习，4B 规模在 10 项基准中的 9 项领先其他开源深度研究智能体。</p>
+<section class="group"><h2><span class="pill p0">P0 必读</span></h2>
+<ol class="items">
+<li>
+<h3><a href="https://www.aboutamazon.com/amazon-ergo">Amazon 发布 Ergo：1.1T MoE 开源权重模型，面向软件工程与智能体工作流</a></h3>
+<p class="why">Amazon Frontier Model Research 发布 Ergo，定位为面向软件工程和智能体工作流的推理模型，并开放权重。结构是混合专家 Transformer：总参数 1.1T，每 token 激活 55B，上下文 1M token，最长输出 128K token。权重采用 Amazon Ergo Open-Weights License，免费，可运行、微调、修改、再分发并用于商业产品，但须遵守可接受使用政策。官方写明首日即可用 SGLang 或 vLLM 自托管，也可在 Amazon Bedrock 上调用，并在 SageMaker AI 上微调。Bedrock 标价为每百万 token 输入 1 美元、缓存输入 0.03 美元、输出 3 美元；官方称在 Trainium3 上输出超过 400 tok/s。另有有限预览的 Turbo 模式，在 Trainium3SR（Trainium3 加上一块承担解码阶段的 SRAM 芯片）上达到 2,200 输出 tok/s，定价稍后公布。评测方面（未标注者多为官方自跑，标 † 的来自独立公开榜）：DeepSWE pass@1 为 74.2，低于 Kimi K3.1 Pro 的 77.9，高于 Opus 5.5 的 71.3 和 GPT-6 Astra 的 71.2；AutomationBench-AA 为 70.0†，低于 Kimi 的 73.3†，高于 Opus 5.5 的 69.5†；FrontierSWE v2 为 31.5，为所比较开源权重模型中最高（Kimi 29.3，GLM 5.3 为 30.2†）；Terminal-Bench 4.0 pass@1 为 46.2，低于 Kimi 的 63.3，高于 GLM 5.3 的 36.9。官方内部留出集 FMR-Bench 上，AI SWE pass@1 为 65.4，高于所比较的开源权重模型（Kimi 58.6、Inkling 2 Small 51.3），但低于当期闭源的 Opus 5.5（85.3）和 GPT-6 Astra（80.8），高于上一代 GPT-5.5 的 55.3 和 Opus 4.8 的 40.8；同一套内部任务上，官方给出平均 14.3 分钟、每任务 1.41 美元，对照 Kimi K3.1 Pro 的 21.7 分钟和 1.58 美元。预训练基础设施官方称为容错且按位确定性，预训练全程 goodput 为 96%；基座在 GPU 集群上预训练，后训练使用包括 Trainium 在内的混合加速器。官方估计，Ergo 基座在代码上的计算效率是 Kimi K2 Base 的 19.6 倍，在文档上是 5.9 倍。</p>
+<p class="src"><a href="https://www.aboutamazon.com/amazon-ergo">Amazon</a></p>
+</li>
+<li>
+<h3><a href="https://huggingface.co/blog/allenai/dr-tulu2">Ai2 发布 DR Tulu 2：在模拟搜索环境中强化学习出的开源深度研究智能体</a></h3>
+<p class="why">这是 Ai2「Beyond the Model」系列的第二项（昨日已报第一项 Olmicro）。官方发布 DR-Tulu2-4B 权重、方法、训练基础设施 DR-Anything，以及模拟训练环境。模型从 Qwen3.5-4B 出发，不做教师蒸馏的监督微调，直接用强化学习训练。官方称，在 10 项深度研究基准上，它在其中 9 项领先所比较的开源深度研究智能体，十项平均分为 49.3，距 Qwen3.5-397B-A17B 的 50.2 只差 0.9；唯一落败的是 BrowseComp-Plus，Tongyi DeepResearch 外挂 30B 页面摘要器为 53.6，它为 53.1。它不依赖额外摘要模型，直接读页面。相对同样的 Qwen3.5-4B 起点，QUEST-4B 与 ABSeeker-4B 无摘要器时平均为 32.4 和 24.2，加摘要器后为 35.4 和 35.9。官方还写，它平均高出带页面摘要器的 Tongyi DeepResearch 9.7 分，高出基于 Nemotron 3 Super 120B-A12B 的深度研究智能体 8 分以上。方法上，DR-Anything 先收集目标网页，训练时在本地用 BM25 检索，避免把搜索外包给商业 API：一次训练原先大约产生 1000 万次搜索请求，原版 DR Tulu 仅搜索 API 费约每轮 5,000 美元；实验中模拟环境的搜索 API 花费为 17.52 美元（含构建环境时的检索），对照直播网络的 4,548 美元，搜索等待从平均 186 秒降到 0.8 秒。DR-Tulu2-4B 用 128K 上下文、每次尝试最多 150 次工具调用，工具为 search（返回前 10 条片段）和 webterminal（取回整页并用 grep、head 等命令查看）。训练顺序为 General Web，再接 Science 和 Finance。在同一批问题上训练 200 次更新后，模拟训练在直播网络上的 BrowseComp 为 37.3（对照直播训练的 34.4），FinSearchComp 为 53.5（对照 49.1），FrontierScience-Research 为 23.7（对照 22.7），三项平均 38.2 对 35.4，官方称未观察到 sim-to-real 落差。</p>
+<p class="src"><a href="https://huggingface.co/blog/allenai/dr-tulu2">Hugging Face</a></p>
+</li>
+</ol>
+</section>
+<section class="group"><h2><span class="pill p1">P1 建议看</span></h2>
+<ol class="items">
+<li>
+<h3><a href="https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/">DeepMind 发布 CellGemma：在单卡工作站上预测细胞对干预的转录响应</a></h3>
+<p class="why">DeepMind 发布基于 Gemma 4 E4B 的 CellGemma，Apache 2.0 开源权重，官方称体积约为去年 27B 模型的六分之一，可在单张现代工作站 GPU 上做大规模虚拟筛选。训练数据超过 5.64 亿个细胞状态，覆盖小分子药物、细胞因子、CRISPR 基因扰动，以及来自患者肿瘤数据的真实治疗，并可预测多基因同时改变时的相互作用。细胞被写成「细胞句子」（按活性基因排序的序列），词表为近 2 万个完整基因专用 token，避免把基因名切碎；对新药物会读入分子结构，对基因和细胞因子目标则读入局部蛋白质网络。模型只生成相对群体平均响应上调或下调的基因，而不是预测大量不变的背景基因。官方称，在全部 32 项「预测基因表达变化」评测中，它是唯一超过群体平均基线的模型，并写出捕获的真实生物学信号比简单统计平均高近 50%。在与学术合作者的实验室验证中，它在近 2 万个人类基因和 1.5 万种药物上做了超过 100 万次虚拟模拟，以寻找提高肿瘤表面抗原 GPNMB 表达、从而增强 CAR T 敏感性的路径；在 GPNMB 低或检测不到的甲状腺癌细胞系中，按模型排序优先的若干药物提高了 GPNMB 蛋白表达，预处理后再与人源 GPNMB CAR T 共培养可清除肿瘤细胞，而单独使用 CAR T 不能。权重可在 Hugging Face 获取，并提供 Colab 与 Google AI Studio。</p>
+<p class="src"><a href="https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/">Google DeepMind</a></p>
+</li>
+<li>
+<h3><a href="https://pytorch.org/blog/torchtlx/">PyTorch 推出 TorchTLX：把架构专用 TLX 核与更丰富的融合做进 TorchInductor</a></h3>
+<p class="why">TorchTLX 把面向具体 GPU 架构的 TLX 核作为模板接入 TorchInductor，覆盖 NVIDIA Hopper/Blackwell 与 AMD Instinct MI300X/MI350X/MI450X 上的 GEMM（mm/addmm/bmm）和 FlexAttention 前向/反向，并扩展核周围的融合。模型代码不用改，走现有 torch.compile；设置 TORCHINDUCTOR_TLX_MODE=allow 时，TLX 模板与 ATen 和原版 Triton 一起参与 autotune，force 则在可适用处强制使用。官方给出的对照是：架构专用 GEMM 与注意力模板最高约 1.2 倍，更丰富的融合最高约 1.5 倍；文中「最高」指单形状最大加速，「综合」为各形状加速比的几何平均。融合例子包括：Blackwell 上把 epilogue 计算与 TMEM/SMEM 流水线分开所有权；MI350X 上把与累加器无关的 epilogue 操作数预取提前到 drain 之前；在 H100 的双 LayerNorm 模式中把中间结果留在 SMEM，去掉 12 MiB 的写回再读，内核时间从 48.6 μs 降到 36.5 μs（约 1.33 倍）；MI300X 上融合感知选择在 DCN 的 K=256 情形把 1.00 倍提到 1.33 倍。同日另文介绍可单独调用的核库 TLX.ops（from triton.tlx.ops import mm），目录覆盖 GEMM（含低精度与 grouped）、注意力、MoE、归一化与融合算子，官方称所展示的 GEMM 相对 cuBLAS/hipBLASLt 最高约 1.4 倍。两者都在 fbtriton 仓库中。</p>
+<p class="src"><a href="https://pytorch.org/blog/torchtlx/">PyTorch</a></p>
+</li>
+<li>
+<h3><a href="https://github.com/huggingface/transformers/releases/tag/v5.25.0">Hugging Face Transformers 发布 v5.25.0：默认启用 kernels，并接入 Ergo 等模型</a></h3>
+<p class="why">v5.25.0 把 kernels 列为基本依赖，pip install transformers 会一并安装；from_pretrained 默认启用 kernels（可用 use_kernels=False 恢复旧行为），为 RMSNorm、RoPE 等提供即装即用的加速，对线性注意力（文中举例 Qwen3.5）更明显。在支持的硬件上，加载时传入 attn_implementation=&quot;flash_attention_2&quot; 即可使用 Flash Attention：若未安装 flash-attn 包，会自动回退到 Hub 上的对应 kernel。此版本新接入的模型包括 Amazon Ergo、Aleph Alpha 的 Kolibri 1.1、MiniCPM5-15B-A2.5B、Physical Intelligence 的 PI0.5、BharatGen 的 Param2Moe，以及 LLaVA-OneVision-1.5 与 Ovis2.5。破坏性变更方面，Molmo2VideoProcessor 的抽帧与 Hub 处理器的 sample_frames 对齐（例如 9.72 秒、25 fps 的视频由 19 帧改为 21 帧），缓存结果需要重新生成。</p>
+<p class="src"><a href="https://github.com/huggingface/transformers/releases/tag/v5.25.0">GitHub</a></p>
+</li>
+<li>
+<h3><a href="https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/">Mistral 公布 Voxtral Transcribe 3 技术细节与转写、说话人分离评测</a></h3>
+<p class="why">这不是今天的模型首发：Voxtral 3 音频系列已在 2026-10-20 进入公开预览。今天这篇是官方技术解析。结构沿用 Voxtral：双向音频编码器、MLP 适配器和语言模型解码器，三部分端到端训练；音频嵌入经适配器下采样后，对齐解码器 12.5 Hz 的帧率。模型用特殊 token 做说话人分离与时间戳，并可用 context_bias 注入术语、上文或段落，以提高品牌名、专有名词等的召回。语言支持扩展到 53 种（含 22 种欧盟官方语言）。在 FLEURS 上，官方按全部基线都支持的 45 种语言做宏平均 WER（日、韩、泰、中文用 CER）：Voxtral Small Transcribe 3 高于 Whisper large-v3、GPT Transcribe、Scribe v2 和 Gemini 3.5 Transcribe，并与 Microsoft AI Transcribe 2 持平；Mini 排名第三，仅落后 Small 与 Microsoft AI Transcribe 2。指定语言与自动检测的差距，Small 和 Mini 均为 0.1%。在指定语言的分语言结果上，Small 在 20 种语言上为最高分，包括英、法、西以及加泰罗尼亚语、马拉雅拉姆语、缅甸语、高棉语等。说话人分离在 AMI-IHM、AMI-SDM、Switchboard、Switchboard CallHome 和 AISHELL-4 上评测；实时版 Mini Transcribe Realtime 3 同样支持分离与 context biasing，并用解码器末层隐状态上的线性 Semantic VAD 头判断用户是否仍在说话。文中多组 WER/DER 具体分数画在图表里，这里不转写未写出的数字。</p>
+<p class="src"><a href="https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/">Mistral</a></p>
+</li>
+<li>
+<h3><a href="https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra">IBM：只改智能体 harness、不换模型，CUGA 在 VAKRA 多跳任务上从 19% 升到 52.8%</a></h3>
+<p class="why">IBM Research 用开源智能体 CUGA 和同一模型 GPT-OSS-120B，在企业智能体基准 VAKRA 上只改 harness、不改模型。初次运行时，CUGA 在工具选择任务上成功率为 12%、多跳为 19%，对照同模型的 LangGraph ReAct 为 50.5% 和 25.1%。作者把失败主要归到 harness：目录里有大量相似 API 时，把全部工具塞进提示容易选错或编造参数；默认的 code-first 模式会先写好一串工具调用，多跳任务里下一步依赖上一步结果，预先写死的脚本常把用错的值传下去；找到正确数据后，答案格式不对或无法评分也会丢分。为此增加了三个可复用配置：原生 function calling（一次只调一个工具、看结果再决定下一步）；可配置的 shortlister，在模型选择前把工具目录收成候选（llm / embedding / hybrid，或自行接入）；以及带严格格式、确定性清理和重试门的最终答案流水线。改完后，官方称 CUGA 在 VAKRA 全部四项能力上超过同模型的 LangGraph ReAct 对照，多跳成功率从 19% 升到 52.8%。作者估计增益大约 45% 来自 function calling、30% 来自 shortlister、20% 来自最终答案流水线、5% 来自其他小改。这些配置已开源，VAKRA 专用对接单独放在适配器里。</p>
+<p class="src"><a href="https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra">Hugging Face</a></p>
+</li>
+</ol>
+</section>
+<section class="group"><h2><span class="pill p2">P2 知晓即可</span></h2>
+<ol class="items">
+<li>
+<h3><a href="https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx/">NVIDIA：Groq 3 LPX 把决策模型接入智能体安全检查，Gemma 4 31B 决策延迟约 55 ms</a></h3>
+<p class="why">NVIDIA 介绍把 Groq 3 LPX 纳入 Vera Rubin 平台，用来加速「决策模型」：模型读入上下文后只给出一个带概率的决定（布尔、有序或无序选择），而不是一段 token，以便在智能体与外部模型、工具之间做安全门控。单机柜为 256 个 LPU，编译器调度、执行确定。与网络安全厂商的现网对照中：半机柜 128 个 LPU 跑 Gemma 4 31B，提示长度 2,000–8,000 token、中位数 4,000，相对该厂商 2×RTX PRO 6000 基线，中位延迟低 11 倍、P95 低 26 倍；文中写该基线约 600 ms/次，LPX 上将 Gemma 4 31B 决策延迟降到约 55 ms，且 P95 与中位数相差在 2% 以内。ModernBERT 在 300 输入 token（厂商所称典型看门长度）上，LPX 大约比其 GPU 生产配置快 17 倍。从 Qwen3.8-27B 微调的开源 Clef 27B，相对前文同一套 GPU 配置大约快 30 倍，且在 8K 与 16K 输入上倍数保持。文中另有一张图写 Clef-Flash 相对 H100 生产配置约 3 倍，与 30 倍不是同一组对照。</p>
+<p class="src"><a href="https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx/">NVIDIA</a></p>
+</li>
+<li>
+<h3><a href="https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/">DeepMind：Antigravity 新增文献数据策展与引文核对，Gemini 4 Carbon 多篇策展 F1 为 0.65</a></h3>
+<p class="why">Google Antigravity 的 Scientific Literature 插件新增两个定制：Dataset Curator 从 PDF、图表和补充材料中抽取定量与定性数据，并保留原文、页码与图表/单元格坐标以便核对；Citation Checker 对照权威数据库核验参考文献，并检查正文引用是否被原文献支持。另改进 Paper Finder，按级联方式检索开放获取的 PDF、XML、图和补充材料。在 12 个由人工策展的基准（1,036 篇论文，覆盖自然、物理与社会科学）上，用程序计算精确率、召回率和 F1，而不用 LLM 自动打分。官方给出：Gemini 4 Carbon 在 Antigravity 上的多篇批量策展总体 F1 为 0.65，平均每篇约 1.05 美元；Neon 为 0.63 F1，每篇约 0.38 美元。费用按 2026-12-01 的公开目录价计算，含提示缓存与 thinking token，不含 Antigravity、Claude Code 或 Codex 的 harness 定价。</p>
+<p class="src"><a href="https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/">Google DeepMind</a></p>
+</li>
+</ol>
+</section>
+    <footer class="colophon">共用模板 v1 · 请勿改版 · 生成于 2026-12-02 08:11（上海时间）</footer>
+  </article>
+</body>
+</html>
