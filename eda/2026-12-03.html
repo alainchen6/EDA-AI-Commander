@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EDA早报 · 2026-12-03</title>
+  <style>
+    :root {
+      --bg: #efebe3;
+      --paper: #fffcf7;
+      --ink: #1b1814;
+      --muted: #6d675c;
+      --line: #e4ddd0;
+      --accent: #9c3b16;
+      --p0: #9c3b16;
+      --p0-bg: #f8ebe4;
+      --p1: #215246;
+      --p1-bg: #e7f0ec;
+      --p2: #5c574e;
+      --p2-bg: #eeebe4;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "Source Han Sans SC", "Noto Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "WenQuanYi Micro Hei", sans-serif;
+      font-size: 16px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    .sheet {
+      max-width: 720px;
+      margin: 32px auto;
+      background: var(--paper);
+      padding: 40px 40px 32px;
+      border-radius: 6px;
+      box-shadow: 0 1px 2px rgba(27, 24, 20, 0.04), 0 12px 32px rgba(27, 24, 20, 0.06);
+    }
+    header.mast {
+      border-bottom: 2px solid var(--ink);
+      padding-bottom: 20px;
+      margin-bottom: 28px;
+    }
+    .kicker {
+      margin: 0 0 8px;
+      font-size: 11px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 600;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      line-height: 1.2;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+    .meta {
+      margin: 0;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .lede {
+      margin: 0 0 32px;
+      font-size: 18px;
+      line-height: 1.7;
+    }
+    section.group { margin: 0 0 32px; }
+    section.group h2 {
+      margin: 0 0 14px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .pill {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 999px;
+      letter-spacing: 0.06em;
+    }
+    .pill.p0 { color: var(--p0); background: var(--p0-bg); }
+    .pill.p1 { color: var(--p1); background: var(--p1-bg); }
+    .pill.p2 { color: var(--p2); background: var(--p2-bg); }
+    ol.items {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    ol.items li {
+      padding: 14px 0;
+      border-top: 1px solid var(--line);
+    }
+    ol.items li:last-child { padding-bottom: 0; }
+    ol.items h3 {
+      margin: 0 0 6px;
+      font-size: 17px;
+      font-weight: 650;
+      line-height: 1.4;
+    }
+    ol.items h3 a {
+      color: var(--ink);
+      text-decoration: none;
+    }
+    ol.items h3 a:hover { color: var(--accent); }
+    .why { margin: 0 0 8px; color: var(--ink); }
+    .src { margin: 0; font-size: 13px; }
+    .src a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
+    .empty {
+      padding: 20px 0 8px;
+      color: var(--muted);
+      font-size: 16px;
+    }
+    .source-updates {
+      margin: 8px 0 28px;
+      padding: 14px 16px;
+      background: #f3efe6;
+      border-left: 3px solid var(--ink);
+      font-size: 14px;
+    }
+    .source-updates .label {
+      display: block;
+      font-size: 11px;
+      letter-spacing: 0.12em;
+      color: var(--muted);
+      margin-bottom: 6px;
+      font-weight: 600;
+    }
+    footer.colophon {
+      border-top: 1px solid var(--line);
+      margin-top: 12px;
+      padding-top: 16px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+    @media (max-width: 640px) {
+      .sheet { margin: 0; padding: 28px 20px 24px; border-radius: 0; box-shadow: none; }
+      h1 { font-size: 24px; }
+      .lede { font-size: 17px; }
+    }
+    @media print {
+      body { background: #fff; }
+      .sheet { margin: 0; padding: 0; box-shadow: none; max-width: none; }
+    }
+  </style>
+</head>
+<body>
+  <article class="sheet">
+    <header class="mast">
+      <p class="kicker">工作日早报</p>
+      <h1>EDA早报</h1>
+      <p class="meta">2026年12月3日 星期四 · 2026-12-02 08:00 – 2026-12-03 08:00（上海时间）</p>
+    </header>
+    <p class="lede">过去 24 小时窗口里，没有达到收录门槛的新行业或工具动态。因昨日 arXiv 扫描失败及收录时滞，补入几篇此前未进入候选的论文：最值得看的是把 RTL 优化的验证合同从周期等价放宽到任务级正确性，让智能体可以做架构级改写；以及开源的 VeriPower 螺旋式前端方法，和从硬件仓库 pull request 合成可执行训练环境的 OriGent。</p>
+<section class="group"><h2><span class="pill p1">P1 建议看</span></h2>
+<ol class="items">
+<li>
+<h3><a href="https://arxiv.org/abs/2612.01783">把 RTL 优化的验证从周期等价放宽到任务级，智能体才能做架构级改写</a></h3>
+<p class="why">补入（原发布 2026-12-01）。用 LLM 智能体改写 RTL 时，通常仍按逻辑等价来验收，也就是优化后的设计必须在周期级输入输出行为上与参考设计一致，这把时序安排和访存模式也一起钉死了。这篇论文把验收合同放宽到任务级：只要对给定输入给出正确的输出数据、并遵守接口协议即可，周期安排、访存顺序和内部结构可以改。作者在矩阵乘到 RISC-V ALU 等六个基准上，用固定工作负载上的面积–运行时间积（以及加权能耗的扩展）做目标。受等价约束的优化最多把该指标降低 62%，放开任务级自由度后可达 82%；但胜出设计的能耗可能高于基线。在矩阵乘上，他们改用面向能耗的优化，得到比基线低 28% 能耗、面积–运行时间积仍有竞争力的设计。论文还显示，把代价按数据搬运次数加权、并调节该项指数，可以在单一乘法器、操作数复用块和全缓冲并行阵列之间拨动最优结构。上述数字来自论文自述，需用自己的设计和工具链核实。</p>
+<p class="src"><a href="https://arxiv.org/abs/2612.01783">arXiv</a></p>
+</li>
+<li>
+<h3><a href="https://arxiv.org/abs/2612.01084">VeriPower：按螺旋迭代推进设计与检查的智能体芯片前端方法，已开源</a></h3>
+<p class="why">补入（原发布 2026-12-01）。VeriPower 是面向编码智能体的芯片前端开发方法，做成可接入通用智能体框架的插件。它把设计与检查放在同一组需求下按螺旋迭代推进，用领域技能覆盖设计、验证和 PPA 评估，并依据产物依赖协调受影响的工作、保持检查结论与当前产物一致。作者在三个任务上做了对比：Transformer 推理核 gateGPT、FlashAttention 核 FSA，以及 Coral-NPU 处理器子系统。接入 VeriPower 后，智能体在前两个任务上通过了全部验收，单独运行则均未通过；在 Coral-NPU 上两者都未完全通过，但独立功能检查从单独运行的 6/19 提高到 12/19。代码开源于 https://github.com/chipweaver/veripower。通过率来自论文自述，需独立核实。</p>
+<p class="src"><a href="https://arxiv.org/abs/2612.01084">arXiv</a></p>
+</li>
+<li>
+<h3><a href="https://arxiv.org/abs/2611.39330">SDCoder：可本地部署的 14B 模型，用 OpenSTA 奖励生成 SDC，并公布 SDCBench-X</a></h3>
+<p class="why">补入（原发布 2026-11-29）。SDC 脚本即使成功执行，仍可能漏约束或打到错误的设计对象。SDCoder 是可本地部署的 14B 模型，用于从规格和 RTL 自动生成 SDC。作者先构造 61,826 条经核实的训练样本，用监督微调再加以 OpenSTA 为奖励的强化学习（GRPO）训练；但发现 GRPO 对采样中很少正确出现的约束类型（尤其是多周期路径）效果差，于是按约束类型统计召回，再在含这些类型的完整参考脚本上补微调，并用回放数据保持已有能力。他们还提出 SDCBench-X（140 项任务），用生成脚本得到的约束状态与参考比较来评分。作者称 SDCoder 在 100 个一般任务中通过 87 个、在 40 个稀有类型任务中通过 39 个，而仅用 GRPO 为 84 和 4，GPT-6.1-sol 为 72 和 22；在已有 SDCBench 上与 GPT-6.1-sol 的 pass@1 持平（19/22）。这些对比来自论文自述，需独立核实。</p>
+<p class="src"><a href="https://arxiv.org/abs/2611.39330">arXiv</a></p>
+</li>
+<li>
+<h3><a href="https://arxiv.org/abs/2611.39308">EvoPath：用智能体找 SRAM 晶体管级伪路径，但每条例外都要有 SAT 或 SPICE 证据</a></h3>
+<p class="why">补入（原发布 2026-11-29）。SRAM 的晶体管级静态时序分析会报告拓扑上可行、功能上不可敏化的路径，识别这些伪路径通常依赖设计特定的功能知识，仍然靠专家手工完成。EvoPath 用领域技能、基于图的电路分析和智能体记忆来自动做这件事：智能体从网表的多种图视图恢复拓扑与功能，并给出路径分析所需的测试和模拟节点敏化条件；但每一条时序例外都要由确定性的 SAT 或 SPICE 证据成立，而不是只凭模型陈述。路径会经过差分仿真、事件可靠的 SAT 证明，以及 SAT 引导的 SPICE 验证。在 12 个 SRAM 设计上，作者称 EvoPath 在数字路径的伪路径识别与验证上与开关级符号参考一致，并在开关级抽象无法表达的模拟节点路径上作为补充。结果来自论文自述，需用自己的宏和工具链核实。</p>
+<p class="src"><a href="https://arxiv.org/abs/2611.39308">arXiv</a></p>
+</li>
+<li>
+<h3><a href="https://arxiv.org/abs/2611.39504">ReSynP3D：把跨层逻辑再综合嵌进 3D IC 布局迭代，代码已开源</a></h3>
+<p class="why">补入（原发布 2026-11-29）。三维芯片里，逻辑结构与层分配共同决定关键路径延时，但若在布局前就固定逻辑，跨层重构的机会就被放掉了。ReSynP3D 把时序驱动的跨层逻辑再综合嵌进布局迭代：在布局给出的边界时序和负载约束下，对关键组合区域做布尔变换和时序感知工艺映射，保持区域输入输出功能，但内部跨层连接可以改；再用测得的跨层延时惩罚引导再综合，并以关键度加权的局部层再划分把替换单元分到两层。作者在 8 个设计、两个工艺节点的 16 组结果上称，相对开源 Pin-3D，由 WNS 导出的布线后频率平均提高 9.1%、最高 34.2%。代码开源于 https://github.com/shuoren-mike/ReSynP3D。数字来自论文自述，需独立核实。</p>
+<p class="src"><a href="https://arxiv.org/abs/2611.39504">arXiv</a></p>
+</li>
+<li>
+<h3><a href="https://arxiv.org/abs/2611.38637">OriGent：从公开硬件仓库的 pull request 合成可执行环境，用于训练硬件工程智能体</a></h3>
+<p class="why">补入（原发布 2026-11-28）。硬件工程的智能体事后训练缺少可执行环境：一次修复往往同时改动 RTL、构建配置和验证代码，还要经过仓库特定的仿真与 EDA 工具链。OriGent 把公开硬件仓库中已合并的 pull request 还原到修复前状态，用参考修复验证测试，再据此生成题目，并把可复用的工具链配置与每个 PR 的任务布置分开。作者称由此得到 90 个仓库、18,257 个可执行任务，覆盖 RTL 设计、验证、EDA 工具、硬件 DSL 和固件。他们用经核实的轨迹对 Qwen3.6-35B-A3B 做长上下文监督微调，再在来自不相交仓库的 2,163 个筛过难度的任务上做同步在线 GRPO。在 HWE-Bench v1.1 的 417 个任务上，解决率从基座模型的 40.8% 升至监督微调后的 66.8%、强化学习后的 74.2%（三次运行均值）。代码、任务、轨迹和模型权重已发布于 https://github.com/Henry-Jessie/origent。上述数字来自论文自述，需独立核实。</p>
+<p class="src"><a href="https://arxiv.org/abs/2611.38637">arXiv</a></p>
+</li>
+</ol>
+</section>
+<section class="group"><h2><span class="pill p2">P2 知晓即可</span></h2>
+<ol class="items">
+<li>
+<h3><a href="https://arxiv.org/abs/2611.41490">RTLuminate：用断言反馈迭代改写开源小模型生成的 RTL，不必微调</a></h3>
+<p class="why">补入（原发布 2026-12-01）。开源小模型可以本地部署以保护设计 IP，但生成功能正确 RTL 的能力通常落后于闭源大模型。RTLuminate 不微调模型，而是用开源断言挖掘工具从受信任的参考仿真轨迹提取行为属性，再让同一个开源小模型解读断言失败、归纳行为差异，并给出可执行的修改意见，迭代改写 RTL。作者在 VerilogEval-Human v2 和 RTLLM v2.1 上，用 1.3B 到 14B 的开源小模型评估，称问题通过率最高分别提高 34.6 和 22.0 个百分点。数字来自论文自述，需独立核实。</p>
+<p class="src"><a href="https://arxiv.org/abs/2611.41490">arXiv</a></p>
+</li>
+<li>
+<h3><a href="https://arxiv.org/abs/2611.38565">L2P：先从布局学物理后果，再用少量仿真标签做模拟布局质量预测</a></h3>
+<p class="why">补入（原发布 2026-11-28）。学习式模拟布局难以规模化，一个原因是从网表学习布局或质量预测本身有歧义：同一网表可以对应多种合法布局，而高质量的原理图–布局–QoR 三元组又少且常是专有数据。这篇论文提出布局优先的两阶段范式 L2P：在固定 PDK 和提取设置下，先用开源或生成器产生的布局及其提取实现图、寄生参数学习布局到物理的关系，再用少量带测试平台标签的数据把这些物理量对齐到电路级质量指标。作者称在 12 项下游 QoR 任务上，最多可减少 96.8% 的仿真标签，并达到或超过全数据前向基线；还展示了跨设计集和 PDK 的双向迁移。数字来自论文自述，需独立核实。</p>
+<p class="src"><a href="https://arxiv.org/abs/2611.38565">arXiv</a></p>
+</li>
+</ol>
+</section>
+<aside class="source-updates"><span class="label">信源变更</span>今日扫描 38 个源全部成功；昨日因 HTTP 403 失败的 arXiv cs.AR、cs.LO、cs.LG 已恢复，因此补入若干 11 月 28 日至 12 月 1 日已发布、此前未进入候选的论文。补扫中其余条目均已在此前候选中出现并已筛选过，今日不再重复写入。当日未达收录门槛的包括：SemiWiki 对 Weebit Nano、Nagare Labs Z2RAM 和 CEVA 蓝牙出货里程碑的报道属于存储与 IP 动态，不改变 EDA 工具或流程；EE Journal 的 TDK 车规 NTC 和电池供电芯片上跑大模型的文章与 EDA 工具无关；Semiconductor Engineering 的量子技术综述、舱内雷达生命体征白皮书、软件定义汽车电子书，以及 10BASE-T1S 的 MACsec 保护，均不是工具或流程发布；12 月 2 日博客汇总是既有文章摘要；《What It Will Take To Trust AI In Chip Design》是关于信任与验证角色的业界讨论，没有新的方法或产品。EE Times 刊登的 ChipAgents 文章介绍了 IC-star 在内部 LDO 实验中的闭环模拟设计做法，但数据来自公司自述的对照实验，且未构成可独立核验的工具发布，故未写入。VeriPower、OriGent 和 ReSynP3D 的 GitHub 仓库可以访问，但未见可用的 Releases 或 RSS，故未写入 sources.yaml。</aside>
+    <footer class="colophon">共用模板 v1 · 请勿改版 · 生成于 2026-12-03 08:10（上海时间）</footer>
+  </article>
+</body>
+</html>
