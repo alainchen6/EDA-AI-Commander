@@ -1,0 +1,61 @@
+{
+  "briefing_name": "AI早报",
+  "date": "2026-12-03",
+  "window": "2026-12-02 08:00 – 2026-12-03 08:00（上海时间）",
+  "lede": "过去 24 小时最值得看的是 Ai2 发布 MolmoWeb 2：开源 4B、9B、27B 三档视觉网页智能体，用在线强化学习把长程浏览做上去，并公开权重、数据和训练配方。同一窗口里，PyTorch 把 TorchCodec 标到 1.0，Mistral 公布了可与推测解码一起用的无失真水印 Keyrings。另外补入 11 月 23 日漏报的智谱 GLM-5.4：首个基于 Loop Transformer 的旗舰模型；今天也可在 Mistral Cloud 调用。",
+  "empty": false,
+  "sections": [
+    {
+      "level": "P0",
+      "items": [
+        {
+          "title": "Ai2 发布 MolmoWeb 2：开源 4B/9B/27B 视觉网页智能体，并用强化学习提升长程浏览",
+          "why": "Ai2 发布 MolmoWeb 2，一组开源视觉网页智能体，提供 4B、9B、27B 三档，Apache 2.0 开放权重，并放出训练数据、数据生成流水线、训练代码、评测套件和技术报告。模型从 Qwen3.5 多模态基座出发，先做两阶段监督微调，再在真实网站上用强化学习继续训练（模型卡写明为 GRPO）。智能体看到自然语言任务、当前页面截图和最近 30 步动作，输出思考和下一步浏览器操作（点击、输入、滚动、访问 URL 等）。为提高训练效率，他们用异步强化学习，在其他浏览会话还在进行时就从已完成的尝试中学习，官方称每步训练大约比同步方式快 3 倍；评判模型对整次浏览尝试一次打分，而不是每张截图单独调用。监督数据 MolmoWebMix 2 约有 3.4 万条浏览轨迹，覆盖更多网站、更难任务、跨站工作流，以及拒绝对有害请求采取行动的例子。评测上，27B 在 Odysseys（更长、更复杂的浏览流程）上完美完成率为 46.0%，高于 Claude Opus 4.6 所报的 44.5%，也高于自身监督微调后的 37.8%；在由 GPT-6 Luna 评判的 Online-Mind2Web 上，任务成功率为 75.3%，高于 GLM-5.3-Flash 的 70.7% 和 Claude Opus 4.6 的 65.8%，4B 为 60.3%。在 WebVoyager 上，27B 为 94.2%，略低于 GLM-5.3-Flash 的 95.4%。安全方面，第二阶段监督微调只加入约 4,000 条一步拒绝样本后，27B 在 WebTailBench-Refusals 上的拒绝率从 61.9% 升到 95.5%，并在只奖励完成良性任务、不显式奖励安全行为的强化学习之后仍保持 95.5%。",
+          "url": "https://huggingface.co/blog/allenai/molmoweb2",
+          "source": "Hugging Face"
+        },
+        {
+          "title": "智谱发布 GLM-5.4：首个 Loop Transformer 旗舰模型，对 28 层做两轮循环",
+          "why": "补入（原发布于 2026-11-23）。智谱 Z.ai 发布 GLM-5.4，官方称为首个采用 Loop Transformer 架构的旗舰模型，对 GLM-5 基座中的 28 层做两轮权重共享循环，以在不增加参数量的前提下加深推理；文中按 750B 规模讨论部署改动，上下文 1M token，最长输出 128K，并支持图像、视频与文件输入。官方写明，他们没有从零预训练循环模型（在同等预训练算力下，权重共享模型仍落后于不共享权重的模型），而是把已预训练的基座再训练改造成 Loop Transformer。为在该规模上控制循环的副作用和部署成本，做了三项改动：每轮独立的逐 token 门控，按比例把候选更新写回残差流，训练后门控形成分工（第一轮偏保守地建立全局上下文，第二轮打开门控做精炼，并按 token 难度调节步长）；跨轮共享稀疏 KV，并给第二轮加滑动窗口的本地 KV，使多一轮循环只多一份窗口而不是整段上下文的 cache；第二轮直接复用第一轮稀疏注意力索引，不再增加索引开销。他们在 1B、4B、30B 和 750B 基座上逐步验证该架构；在与 750B 同结构的 30B 模型上做等参数对照时，循环版本只多用约 10% 的总训练计算，官方称在数学、科学推理和长上下文上收益更明显，并且在 GPQA-Diamond、MMLU-Pro 等基准上平均输出长度下降 10–14%，主要来自更短的思维链。官方还称推理在低峰可达 200 tok/s，高峰维持 70–80 tok/s。11 月 23 日博客仍写 API 即将开放、权重计划在安全加固后开源。今天 Mistral Cloud 宣布上线该模型（模型 ID zai-glm-5-4），目录价为每百万 token 输入 1.4 美元、输出 4.4 美元，缓存输入 0.14 美元；Z.ai 文档列出的官方价是输入 1.4 美元、缓存输入 0.26 美元、输出 4.4 美元，缓存存储限时免费。",
+          "url": "https://z.ai/blog/glm-5.4",
+          "source": "Z.ai"
+        }
+      ]
+    },
+    {
+      "level": "P1",
+      "items": [
+        {
+          "title": "PyTorch 发布 TorchCodec 1.0：把音视频和图像编解码收进统一的媒体层",
+          "why": "PyTorch 把 TorchCodec 标到 1.0，正式确认它是框架里统一的媒体编解码层：把视频、音频和图像解码成可直接送给模型或 TorchVision/TorchAudio 变换的张量，也可把生成模型的张量再编码回媒体。Hugging Face 的 datasets、transformers 和 LeRobot，以及 vLLM、SGLang 已用它做音视频（及图像）解码。视频可在 CPU 或 GPU 上解码，GPU 走独立于 CUDA 核心的 NVDEC；JPEG 可走 nvJPEG，在 A100、H100 等数据中心 GPU 上可使用专用硬件 JPEG 解码器。1.0 在高层 API 已稳定的基础上，新增一套底层 API，用来自建解码流水线并调节性能。编码端可把帧和音频样本增量写入同一容器（如 MP4），并写到文件或类文件对象以便直接上传。VideoDecoder 支持按索引或时间戳取帧，也可从字节流或类文件对象读取，从而按需从云端拉取所需片段，而不必先下载整个文件。",
+          "url": "https://pytorch.org/blog/torchcodec-1-0-the-media-layer-of-pytorch/",
+          "source": "PyTorch"
+        },
+        {
+          "title": "Mistral 公布 Keyrings 无失真水印与 TextOrca 检测器，并在产品中提供标记与核验",
+          "why": "Mistral 公布 Keyrings 水印方案及其检测器 TextOrca，并同步在产品里提供生成内容标记与检测。Keyrings 用带密钥的 Gumbel-max 采样，每步仍精确遵循模型的下一个 token 分布，不给 logit 加偏、也不做重加权；为避免单密钥在同一提示上反复生成时多样性崩溃，它保有 L 组、每组 m 把密钥的 keyring，每次请求抽一个隐藏的 keyring，还可选按相关度 ρ 混入私有噪声（Gaussian copula）。TextOrca 给出构造上保守的 p 值（概率分箱加权、闭式尾部），且不依赖自家采样器，官方称在同一批 TextSeal 文本上，它比 TextSeal 官方的熵加权检测器能检出更多带水印回复。在 256 token 的 ML4 输出、0.1% 假阳性目标、并对齐多样性代价的对照中，Keyrings 与 Keyrings + Copula 检出 91–95% 的带水印回复，高于文中比较的 SynthID-Text、textGrain 和 TextSeal-2（官方检测器及换用 TextOrca 的版本），并在 Qwen3.6-27B 与 Qwen3.5-9B 上保持领先；官方称在在线服务质量和智能体基准上未看到显著差异。方法的保证用 Lean 4 与 Mathlib 做了机器检查，并设计了可与推测解码共用噪声的转发，以免破坏草稿接受率。产品侧把水印与遵循 C2PA 的签名元数据一起使用：Vibe 上默认开启（OCR 与语音转写模型除外），API 与 Studio 需按请求或组织开关选择加入；检测提供 API 和公开页面 mistral.ai/verify。",
+          "url": "https://mistral.ai/news/keyrings-textorca-watermark/",
+          "source": "Mistral"
+        }
+      ]
+    },
+    {
+      "level": "P2",
+      "items": [
+        {
+          "title": "EVA-Bench 扩到多语：英语领先的语音智能体在日韩等语言上明显掉分",
+          "why": "ServiceNow AI 把语音智能体基准 EVA-Bench 扩到多语，在全部 213 个场景、9 种语言上评了 6 套系统，包括 Grok Voice 3.0、Gemini 3.8 Live 及其 Extended Thinking（Low）、GPT Realtime 2.1，以及 Cartesia 与 ElevenLabs 的级联系统。官方称每个系统在其余 8 种语言上的得分都低于英语：跨系统、跨语言平均，EVA-A 的 pass@1 比英语低 17 分，EVA-X 低 11 分。相对英语，日语和韩语的准确率下降最大（EVA-A pass@1 平均低 35 和 26 分，且 6 套系统都显著下降），德语最接近英语（平均低 6 分）。英语领先的系统在特定语言上会掉到中游：例如在日语里，英语准确率最高的 Cartesia Managed Agents（0.86）和 ElevenAgents（0.79）分别落到 0.32 和 0.26，落后于 Gemini 3.8 Live Extended Thinking (Low) 的 0.50。",
+          "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+          "source": "Hugging Face"
+        },
+        {
+          "title": "Voice Code Bench 加入 Open ASR Leaderboard，在相近 WER 下拉开关键字段还原差距",
+          "why": "Besimple 的 Voice Code Bench 加入 Hugging Face Open ASR Leaderboard 的英语短句结果。基准包含 300 条人工录制的英语职场音频、1,482 个标注值（命令行参数、文件路径、电话号码、邮箱等），在词错误率之外报告 Critical Token Entity Match，看关键字段能否被精确还原。官方举例：Whisper large-v3 与 NVIDIA Parakeet TDT 0.6B v3 的 WER 都接近 10%，但 Entity Match 分别为 87.31% 和 78.81%。评分用固定的开源权重 Qwen3.8-27B 检查点做评判，模型、数据和评分代码公开。",
+          "url": "https://huggingface.co/blog/voice-code-bench",
+          "source": "Hugging Face"
+        }
+      ]
+    }
+  ],
+  "source_updates": "尝试把智谱 Z.ai 官方技术博客加入信源，但常见 RSS 路径与 https://z.ai/blog 索引页均无法作为可用订阅源（单篇文章页可访问），因此暂未启用；这也是 GLM-5.4 直到今天才补入的原因。"
+}
