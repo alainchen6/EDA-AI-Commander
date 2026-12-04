@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EDA早报 · 2026-12-04</title>
+  <style>
+    :root {
+      --bg: #efebe3;
+      --paper: #fffcf7;
+      --ink: #1b1814;
+      --muted: #6d675c;
+      --line: #e4ddd0;
+      --accent: #9c3b16;
+      --p0: #9c3b16;
+      --p0-bg: #f8ebe4;
+      --p1: #215246;
+      --p1-bg: #e7f0ec;
+      --p2: #5c574e;
+      --p2-bg: #eeebe4;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "Source Han Sans SC", "Noto Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "WenQuanYi Micro Hei", sans-serif;
+      font-size: 16px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    .sheet {
+      max-width: 720px;
+      margin: 32px auto;
+      background: var(--paper);
+      padding: 40px 40px 32px;
+      border-radius: 6px;
+      box-shadow: 0 1px 2px rgba(27, 24, 20, 0.04), 0 12px 32px rgba(27, 24, 20, 0.06);
+    }
+    header.mast {
+      border-bottom: 2px solid var(--ink);
+      padding-bottom: 20px;
+      margin-bottom: 28px;
+    }
+    .kicker {
+      margin: 0 0 8px;
+      font-size: 11px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 600;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      line-height: 1.2;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+    .meta {
+      margin: 0;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .lede {
+      margin: 0 0 32px;
+      font-size: 18px;
+      line-height: 1.7;
+    }
+    section.group { margin: 0 0 32px; }
+    section.group h2 {
+      margin: 0 0 14px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .pill {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 999px;
+      letter-spacing: 0.06em;
+    }
+    .pill.p0 { color: var(--p0); background: var(--p0-bg); }
+    .pill.p1 { color: var(--p1); background: var(--p1-bg); }
+    .pill.p2 { color: var(--p2); background: var(--p2-bg); }
+    ol.items {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    ol.items li {
+      padding: 14px 0;
+      border-top: 1px solid var(--line);
+    }
+    ol.items li:last-child { padding-bottom: 0; }
+    ol.items h3 {
+      margin: 0 0 6px;
+      font-size: 17px;
+      font-weight: 650;
+      line-height: 1.4;
+    }
+    ol.items h3 a {
+      color: var(--ink);
+      text-decoration: none;
+    }
+    ol.items h3 a:hover { color: var(--accent); }
+    .why { margin: 0 0 8px; color: var(--ink); }
+    .src { margin: 0; font-size: 13px; }
+    .src a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
+    .empty {
+      padding: 20px 0 8px;
+      color: var(--muted);
+      font-size: 16px;
+    }
+    .source-updates {
+      margin: 8px 0 28px;
+      padding: 14px 16px;
+      background: #f3efe6;
+      border-left: 3px solid var(--ink);
+      font-size: 14px;
+    }
+    .source-updates .label {
+      display: block;
+      font-size: 11px;
+      letter-spacing: 0.12em;
+      color: var(--muted);
+      margin-bottom: 6px;
+      font-weight: 600;
+    }
+    footer.colophon {
+      border-top: 1px solid var(--line);
+      margin-top: 12px;
+      padding-top: 16px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+    @media (max-width: 640px) {
+      .sheet { margin: 0; padding: 28px 20px 24px; border-radius: 0; box-shadow: none; }
+      h1 { font-size: 24px; }
+      .lede { font-size: 17px; }
+    }
+    @media print {
+      body { background: #fff; }
+      .sheet { margin: 0; padding: 0; box-shadow: none; max-width: none; }
+    }
+  </style>
+</head>
+<body>
+  <article class="sheet">
+    <header class="mast">
+      <p class="kicker">工作日早报</p>
+      <h1>EDA早报</h1>
+      <p class="meta">2026年12月4日 星期五 · 2026-12-03 08:00 – 2026-12-04 08:00（上海时间）</p>
+    </header>
+    <p class="lede">过去 24 小时窗口里，行业稿件多为评论或产品软文，没有达到收录门槛的新动态。补入几条此前未进早报的内容：ADI 于 12 月 2 日发布 Project Solas，把器件、模型、仿真和文档做成可被 AI 编程环境直接调用的 MCP 服务与技能；同日论文里最值得看的是可在晶圆厂防火墙内用本地开源权重模型做模拟版图的 TSUMIKI，以及把 SystemVerilog、UPF、SDC 等多前端落到同一设计图上的 svlang-sdk。</p>
+<section class="group"><h2><span class="pill p0">P0 必读</span></h2>
+<ol class="items">
+<li>
+<h3><a href="https://arxiv.org/abs/2612.03056">TSUMIKI：在晶圆厂防火墙内用本地开源权重模型做模拟版图，代码与模型已公开</a></h3>
+<p class="why">补入（原发布 2026-12-02）。晶圆厂 PDK 保密，用大模型做模拟版图只能走本地开源权重模型；但作者称，27B 开源模型直接脚本化绘制掩模多边形时，20 个 SKY130 电路全部失败。TSUMIKI 让模型只写简短的 Python 版图意图，由确定性编译器与路由器生成 GDS，再用独立检查器只对这份 GDS 评分（DRC、LVS、模拟约束和后仿真）。在 3,428 条经核实的 SKY130 版图与修复上微调后，作者称该 27B 模型在两张消费级 GPU 上、经至多四轮检查器引导，通过 164 个留出叶单元中的 155 个（单轮 66–76%），与两个闭源前沿模型（157、154）在统计上难以区分，并明显好于非 LLM 布局器（54–55）。在 58–110 个器件的子系统上，扁平生成最多只过 16 题中的 4 题；把已通过的子电路组合起来后，本地模型通过 12/16，闭源模型为 15 和 10，未见过的留出集为 6/6。只更换编译器后端、不重新训练，SKY130 检查点被转到保密的商业 65 nm 平面 CMOS（Calibre DRC+LVS+密度 18/32，LVS 28/32）和 16 nm FinFET（在编译器节距缩放 0.35 倍后通过 11/32）。代码、195 项 SKY130 评测和 9B/27B LoRA 开源于 https://github.com/Keio-CSG/tsumiki。上述数字来自论文自述，需用自己的 PDK 和工具链核实。</p>
+<p class="src"><a href="https://arxiv.org/abs/2612.03056">arXiv</a></p>
+</li>
+</ol>
+</section>
+<section class="group"><h2><span class="pill p1">P1 建议看</span></h2>
+<ol class="items">
+<li>
+<h3><a href="https://www.analog.com/en/newsroom/press-releases/2026/12-2-26-project-solas-advancing-ai-native-engineering.html">ADI 发布 Project Solas：用 MCP 和技能把器件与仿真资源接到 AI 编程环境</a></h3>
+<p class="why">补入（原发布 2026-12-02）。ADI 宣布 Project Solas，把器件、模型、软件、仿真和文档从“模型可读”推进到可被智能体直接调用：工程师可在已使用的 Claude Code、Cursor、Copilot 等环境里发现并调用这些资源，同时仍由自己掌控架构、验证和最终结果。首批能力包括可复用的工程技能、结构化知识库，以及让智能体调用受支持工具与技术的 MCP 服务器，并在 build.analog.com 上线 AI Marketplace。官方还提到与 MathWorks、Antmicro 等合作，把资源接到 MATLAB/Simulink 以及 Renode 等开源仿真与部署工具。这改变的是元器件与仿真资源如何进入 AI 辅助设计流程，而不是一条新的 RTL 或版图工具链。一手来源为 ADI 新闻室。</p>
+<p class="src"><a href="https://www.analog.com/en/newsroom/press-releases/2026/12-2-26-project-solas-advancing-ai-native-engineering.html">Analog Devices</a></p>
+</li>
+<li>
+<h3><a href="https://arxiv.org/abs/2612.03431">svlang-sdk：用同一设计图承接 SystemVerilog、UPF、SDC 等多前端的编译器 SDK</a></h3>
+<p class="why">补入（原发布 2026-12-02）。芯片前端常常把同一设计分别交给 SystemVerilog、UPF、SDC、SystemRDL/IP-XACT 和 SystemC 五套解析器，各自维护细化图和缓存，IDE 与智能体又被全芯片重新细化和巨型 JSON 拖慢。svlang-sdk 是一个号称零第三方运行时依赖的 C++23 硬件编译器内核和冻结的 C11 SDK：五套前端挂到同一张密集的 EntityId 设计图上，用类似 Salsa 的增量查询做失效与早停，并以 C11 接口加 Apache Arrow 零拷贝把图导出到 C++、Python、Rust 和 TypeScript，同时提供 LSP、MCP、DAP 等服务。作者称将其链入自有 sv++ 模拟器后删掉 16,351 行重复前端代码，并支撑 436 条静态 lint 规则。在 Apple Silicon 上，注释级修改可在 10 微秒内早停，Arrow 导出 53,005 个实体耗时 0.9 毫秒，约为 JSON 的 37.3 倍。本稿撰写时未找到公开发布的代码仓库，上述数字来自论文自述，需独立核实。</p>
+<p class="src"><a href="https://arxiv.org/abs/2612.03431">arXiv</a></p>
+</li>
+<li>
+<h3><a href="https://arxiv.org/abs/2612.03410">Gradus：用契约引导的路标覆盖难打中的功能覆盖率点</a></h3>
+<p class="why">补入（原发布 2026-12-02）。RTL 功能覆盖收尾往往卡在长尾交叉覆盖：要让耦合的配置状态、先后条件和周期精确事件在同一采样点对齐，仿真和模糊测试很难碰到，深度有界模型检测又容易状态爆炸。Gradus 是一个半形式化的 LLM 智能体框架：它从静态切片后的 RTL 上下文生成轻量契约，发现并化解与 RTL 守卫冲突的路标顺序，用仿真实现较长片段，用局部 BMC 解紧过渡，并把已验证的激励片段写入可复用的 Kernel Memory，再按反例 refinement。作者称其平均闭合 94.4% 的 RISC-V 处理器目标和 92.1% 的 IP 目标，相对已有智能体基线最多减少 48.5% 的 token 和 40.9% 的运行时间。数字来自论文自述，需独立核实。</p>
+<p class="src"><a href="https://arxiv.org/abs/2612.03410">arXiv</a></p>
+</li>
+<li>
+<h3><a href="https://arxiv.org/abs/2612.03273">SynerPart：把物理规划和架构仿真闭包进 2.5D 芯片分区</a></h3>
+<p class="why">补入（原发布 2026-12-02）。芯粒划分既影响制造成本也影响系统性能，但 RTL 模块往往无法直接对应到架构仿真模型，现有方法只好用切割大小、接口位宽等静态指标，抓不住运行时的跨裸片争用和实际几何。SynerPart 自动建立 RTL 到 gem5 的映射，由宏和芯粒的协同布局得到相干链路的裸片到裸片延迟，再用架构仿真看工作负载执行时间，反过来指导划分；搜索则用可在不同芯粒数量间复用评估的贝叶斯优化 CO-SIGNBO。作者称生成的 gem5 模型与 RTL 周期数相关系数为 0.979；在四个多芯粒基准上，相对已有芯粒框架，由 D2D 引入的周期开销几何平均降低 65.5–77.1%，估算生产成本降低 7.5–11.7%。数字来自论文自述，需独立核实。</p>
+<p class="src"><a href="https://arxiv.org/abs/2612.03273">arXiv</a></p>
+</li>
+</ol>
+</section>
+<section class="group"><h2><span class="pill p2">P2 知晓即可</span></h2>
+<ol class="items">
+<li>
+<h3><a href="https://arxiv.org/abs/2612.02497">本地小模型做模拟电路推理时，会在“查到事实再套规则”这一步组合失败</a></h3>
+<p class="why">补入（原发布 2026-11-30）。SPICE 网表是文本，专有设计又常常必须留在本地，因此本地小模型对 EDA 很有吸引力。但这篇论文指出一种具体的组合失败：模型可以检索器件事实，也可以在事实已写明时套用电路规则，却过不了两者必须一起完成的那一步。在受控的直流可达性任务上，作者称 Qwen3-8B 的器件类型检索准确率为 0.924、规则套用为 0.987，两者同时需要时只有 0.585；在人工编写的无源 LTspice 电路上，六个家族、十个本地模型也出现同样的缺口。普通 SPICE 命名可以消掉大部分差距，但一层层次化又会把它带回来。中间推理能补上 Qwen3-8B 的缺口，约一个 GPU 小时的轻量 LoRA 则在人工电路上接近补平。这说明本地网表推理是否可靠，取决于电路事实如何被表示并带入后续推理。数字来自论文自述，需独立核实。</p>
+<p class="src"><a href="https://arxiv.org/abs/2612.02497">arXiv</a></p>
+</li>
+</ol>
+</section>
+<aside class="source-updates"><span class="label">信源变更</span>发现 Analog Devices 官方新闻室有 Project Solas 等产品发布，但新闻室页面暂无可用官方 RSS（Business Wire 公司源当前为空，投资者 RSS 返回 403），故未启用。同时发现 TSUMIKI 开源仓库 https://github.com/Keio-CSG/tsumiki，目前尚无 GitHub Releases，未加入扫描名单。</aside>
+    <footer class="colophon">共用模板 v1 · 请勿改版 · 生成于 2026-12-04 08:13（上海时间）</footer>
+  </article>
+</body>
+</html>
