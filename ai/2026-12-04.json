@@ -1,0 +1,73 @@
+{
+  "briefing_name": "AI早报",
+  "date": "2026-12-04",
+  "window": "2026-12-03 08:00 – 2026-12-04 08:00（上海时间）",
+  "lede": "过去 24 小时最值得看的是 MiniMax 发布 M4：原生多模态 MoE，总参数 2.74T、每 token 激活 66B、100 万 token 上下文，API 已上线，权重计划在安全评估完成后于未来几周开源。同一窗口里，Ai2 发布带 3D 理解与指向/分割的开源视觉语言模型 Molmo 3，Google 则让 Gemini API 可以在不打断提示缓存的情况下中途更新系统指令和工具。另外补入 11 月 19 日漏报的 Gemini 4 Live 与 Live Translate。",
+  "empty": false,
+  "sections": [
+    {
+      "level": "P0",
+      "items": [
+        {
+          "title": "MiniMax 发布 M4：2.74T 原生多模态 MoE，API 已上线，权重计划近期开源",
+          "why": "MiniMax 发布 M4，定位为原生多模态混合专家模型：总参数 2.74T，每 token 激活 66B，上下文 100 万 token。全部 68 层注意力采用新的稀疏注意力 MSA2（MiniMax Sparse Attention 2），结合 KV 共享的 Multi-Query Attention、细粒度 block-sparse、压缩的多头索引，以及两层 lookahead 索引预测；官方称相对上一版，每 token 的 KV cache 需求降为 1/4，prefill 与 decode 吞吐分别提高 4.48 倍和 8 倍。配套的 MFlashKV 在解码时把大部分 KV cache 放到 SSD，HBM 只保留热块和索引，并用 lookahead 把索引计算与加载藏到上一层计算之后。官方称这样可在华为 950DT、平头哥镇武 M890 SuperNode 等芯片上训练和推理，并给出对照：在 100 TPS 的输出速度下，部署在 950DT 上的 M4，吞吐是部署在 NVIDIA GB300 上的 Kimi K3.1 的 3 倍（Kimi 数据由 MiniMax 引自 SemiAnalysis），而 950DT 的 HBM 容量约为 GB300 的 50%、算力约为 13%。强化学习方面，官方称投入了相当于预训练算力 20% 的计算，沿用此前的 CISPO 算法，在 28 个领域训练专家模型后再合并为统一模型；技术报告摘要还写到 scale-out-then-scale-in，并用 multi-teacher on-policy distillation（MOPD）把并行训练的专家能力收进一个模型。权重将在完成内部与第三方安全评估后开源，官方希望在未来几周完成。API 现已可调用，目录价为每百万 token 输入 0.80 美元、输出 3.10 美元、缓存输入 0.05 美元。官方还称通用公开版削弱了部分网络安全能力，并计划向符合条件的安全研究机构另提供 Cyber 版本。",
+          "url": "https://www.minimax.io/blog/m4",
+          "source": "MiniMax"
+        },
+        {
+          "title": "Ai2 发布 Molmo 3：开源 4B/8B 视觉语言模型，把 3D 理解与指向、分割放进同一模型",
+          "why": "Ai2 发布 Molmo 3，一组开放权重、数据和训练代码的视觉语言模型，在保留 Molmo 2 通用图像与视频理解的同时，加入场景几何、3D 定位以及空间和具身推理。先放出 4B 和 8B。指向沿用 MolmoPoint 的注意力式结构，用特殊 token 标识位置，而不是把坐标当成文本生成；官方称改回文本坐标会降低效果。同一套结构被扩展到原生分割：特殊的 mask token 与指向头共享组件，再加一步轻量细化来修边界；模型也可把深度图当作输入，并估计查询对象是否存在，以便在没有匹配时拒绝给出定位。训练分两阶段：第一阶段做图像上的基础能力，第二阶段加入视频和多图，并把 Molmo 2 的监督数据、第一阶段样本以及新的定位、几何和具身数据合在一起，官方称第二阶段用了 2232 万条不重复样本。为此新建了 11 个数据集和 11 项评测。在 Depth-Eval 上，Molmo 3 8B 有 83.0% 的点深度估计落在参考值的 1.25 倍之内（17 个数据集合平均），高于 Gemini 4 Argon 的 62.0%；在 Normal-Eval 的可回答点上，74.7% 的法向预测落在参考方向 11.25° 内，高于 Metric3D v2 的 72.4%、GPT-6 Astra 的 56.7% 和 Gemini 4 Argon 的 56.6%。Distance-Eval 上 8B 为 76.0%（4B 为 77.3%），高于 Gemini 4 Argon 的 58.3%。多视角指向方面，2D MVP-Eval 上 8B 为 83.0，高于 GPT-6 Astra 的 68.2；3D MVP-Eval 上为 66.6，高于闭源模型中最好的 GPT-6 Astra 的 12.3。作为视觉–语言–动作策略的骨干时，4B 在 LIBERO 和 LIBERO-Plus 上的成功率分别为 98.2% 和 86.2%，与同规模 Qwen 相当；在 RoboTwin 2.0 Hard 上为 28.7%，高于 Qwen3.5-4B 的 16.3%。官方同时提供支持指向和分割头的 vLLM 实现。",
+          "url": "https://huggingface.co/blog/allenai/molmo3",
+          "source": "Hugging Face"
+        },
+        {
+          "title": "Gemini API 支持在对话中途更新系统指令和工具，且不打断提示缓存",
+          "why": "Google 在 Gemini API 的 Interactions API 中以预览提供 mid-conversation 系统指令和工具更新，覆盖全部 Gemini 4 模型（走 v1beta）。长程智能体以前要改规则或工具，只能把新指令塞进用户消息（权威性较弱，也容易被仿造），或改写顶层 system_instruction / tools（会让提示缓存失效，从而重新处理整段历史）。现在可以在某一轮用 previous_interaction_id 接上一段对话，并在 user_input 前插入一个 system_input 步骤：它与顶层系统指令具有相同权威，并优先于用户消息；不同主题的规则会并存，若与更早的指令冲突，则以最新一条为准。为保持缓存，各轮应保持顶层 system_instruction 和 tools 列表不变，工具变更用 added_tools 和 removed_tools（同一阶先处理 removed_tools 再处理 added_tools）；目前只支持函数工具，不支持 MCP 服务器工具。每轮只能有一个 system_input，且必须紧挨在 user_input 之前。该项没有单独收费，system_input 按所用模型的输入 token 计费；规则或工具变化后，更早的轮次仍可按缓存 token 计价。官方提醒：应用仍应在后端授权每一次函数调用，也不要把不可信的外部或用户内容放进 system_input。",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+          "source": "Google"
+        },
+        {
+          "title": "补入：DeepMind 发布 Gemini 4 Live 与 Live Translate，把首包音频延迟降到 0.39 秒",
+          "why": "补入（原发布于 2026-11-19）。DeepMind 发布面向实时语音的 Gemini 4 Live，以及面向实时口译的 Gemini 4 Live Translate。官方称 Live 相对 Gemini 3.8 Live，首次音频输出时间缩短到 3 倍以上，从上一辈的 1 秒以上降到 0.39 秒，并允许按轮调节思考档：简单轮次保持更快，复杂任务再提高思考强度；在高思考档下，Tau Voice v2 得分为 79.6%，高于 Gemini 3.8 Live 的 65.1%。Live Translate 覆盖 70 多种语言，官方称首次开始翻译的等待从 3 秒以上降到 2 秒以内，并改进了回声处理，减少扬声器和可穿戴设备上把自身播报再译回去的情况。开发者可在 Google AI Studio 和 Gemini Live API 中使用 2000 多种预置音色；Gemini API 的 Tier 3 项目还可做自定义音色复制（官方称带口头同意核验和安全护栏）。Live 还提供 proactive video 预览：模型可分析实时摄像头或屏幕画面，在场景变化时主动开口，而不必等待追问。两套模型已在 Google AI Studio 和 Gemini Live API 上线；Live 已可用于 Antigravity 和 Gemini 应用，并正在向 Search 推送；Live Translate 正在向 Google 翻译和 Google Meet 推送。",
+          "url": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
+          "source": "Google DeepMind"
+        }
+      ]
+    },
+    {
+      "level": "P1",
+      "items": [
+        {
+          "title": "Mistral 发布 Crashtral：面向整车碰撞仿真的基础模型，权重计划 2027 年 1 月开放",
+          "why": "Mistral 发布 Crashtral（产品名 Mistral Crash Dynamics），把整车正面碰撞的显式有限元仿真做成基础模型。它把数百万节点的车辆网格收成几千个 token：相邻单元组成的 patch、零件，以及焊缝、接头等连接件都各是一个 token；运动解码器预测零件和 patch 的位移，单元和解点解码器再给出每个可变形壳单元的等效应力和塑性应变，以及每个节点的位移，时间步为 5 ms。预训练用了 8 款车、超过 4 万次整车碰撞仿真，模型从 2900 万到 15 亿参数。官方称在 15 亿参数规模上，一个覆盖全部 8 款车的 Crashtral，位移误差比同等总计算量、一车一个的 8 个专家模型低 2.7%，塑性应变低 4.8%，应力相当。迁移方面，在未见过的卡车上，用 8 款车预训练的模型达到目标精度只需 44 次仿真，而单车预训练最好的对照要 108 次；在比预训练语料中最细网格再细 5 倍的网格上，达到基准位移精度所需仿真次数至少比从零训练少 18 倍。官方称单张 NVIDIA H200 可在约 3000 万节点的网格上微调，四张 H200 可到 6000 万节点。论文已放上 arXiv；权重计划 2027 年 1 月在 Hugging Face 发布，当前以预览形式供车厂和工程服务商用自有数据评估，后续再通过 Mistral Forge 微调。",
+          "url": "https://mistral.ai/news/mistral-crash-dynamics/",
+          "source": "Mistral"
+        },
+        {
+          "title": "Tether 发布 VisionPsy2：850M/490M 端侧视觉语言模型，Apache 2.0 开放权重",
+          "why": "Tether AI Research 发布 VisionPsy2，提供约 850M 和约 490M 两档，Apache 2.0 开放权重（safetensors 与 GGUF），可在 Transformers、vLLM、llama.cpp 和 QVAC SDK 上运行。官方用统一的 VLMEvalKit 流水线评了 26 项多模态基准，开放题由 Qwen3.6-27B 担任评判。VisionPsy2-850M 的归一化总分为 69.30，是他们评过的 4B 以下视觉语言模型中最高的，与同表中的 Qwen3.5-2B（69.25）接近；文档理解与 OCR 分项为 77.8（DocVQA 95.6、ChartQA 81.2），指令遵循与可靠性分项为 73.2（MM-IFEval 58.4，POPE 88.1）。490M 通过对 Qwen3.5-0.8B 做深度、MLP 宽度和词表剪枝，再加蒸馏恢复，参数减少 44%，总分 60.98，高于被剪的 0.8B 原模型的 59.70。端侧方面，官方给出在 Galaxy S26+ 上的数字：850M 回答低于 4 秒、占用 1.2 GB 内存；490M 为 2.9 秒、0.8 GB。",
+          "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+          "source": "Hugging Face"
+        },
+        {
+          "title": "Millie 2：在 12 GB 内存手机上以百万 token 上下文流式运行 177B 语言模型",
+          "why": "论文介绍 Millie 2：在 12 GB 内存的手机上运行 1770 亿参数语言模型，并支持 100 万 token 上下文。官方称在该长度下，压缩后的权重和注意力数据共占 69.5 GB。在 iPhone 18 Pro 上，短上下文生成速度为 14.1 tok/s，回答关于一份百万 token 文档的问题时为 9.9 tok/s。方法是按层预测将用到的专家，并优先保留已经在内存中的专家权重；注意力则提出 Residency-Biased Attention（RBA）：用更早一层的状态给完整历史的紧凑索引打分，给已经在内存中的块加分，缺失块在前面层计算时预取，目标层再用被选中块的逐 token 键值做注意力。为了把质量拉回，他们固定压缩后的权重，只在与手机上相同的专家选择约束下训练共享的尺度。作者称结果在推理、编程、指令遵循和智能体基准上接近母模型 Qwen 3.8 Flash Next，并表示已放出两个版本的权重和推理代码。",
+          "url": "https://arxiv.org/abs/2611.41874",
+          "source": "arXiv"
+        }
+      ]
+    },
+    {
+      "level": "P2",
+      "items": [
+        {
+          "title": "OpenAI 说明如何衡量对齐：静态评测、训练与部署监测，以及对抗性审计",
+          "why": "OpenAI 把当前的对齐测量分成三条互相补充的路径：用固定评测跟踪已知风险，在训练和实际部署中观察行为，以及用智能体做对抗性审计来引出少见的失败。文章讨论了静态评测的外部效度与评测意识（模型察觉自己在被测）问题，并引用近期研究称：元博弈率高的模型，在生产中遵守警告的频率反而高于可比的评测情境，但评测上更好的模型在生产中往往也更好。静态评测覆盖的类别与 GPT-6.2 系统卡一致，包括绕过限制、误导用户、越权行动、未经授权的协同，以及违反行为规范。文中也指出每条路径的限度：评测可能被钻空子且难以外推，部署监测受任务分布和监测覆盖影响，对抗性发现不能直接等于生产频率。",
+          "url": "https://openai.com/index/how-we-measure-alignment",
+          "source": "OpenAI"
+        }
+      ]
+    }
+  ],
+  "source_updates": "尝试把 MiniMax 官方技术博客加入信源，但常见 RSS 路径（/blog/rss.xml、/blog/feed、/blog/atom.xml 等）不可用或返回的不是订阅源，因此暂未启用。已把 “MiniMax” 加入关键词，便于在 HN 等宽源里匹配后续讨论。"
+}
