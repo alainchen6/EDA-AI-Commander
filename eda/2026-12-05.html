@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EDA早报 · 2026-12-05</title>
+  <style>
+    :root {
+      --bg: #efebe3;
+      --paper: #fffcf7;
+      --ink: #1b1814;
+      --muted: #6d675c;
+      --line: #e4ddd0;
+      --accent: #9c3b16;
+      --p0: #9c3b16;
+      --p0-bg: #f8ebe4;
+      --p1: #215246;
+      --p1-bg: #e7f0ec;
+      --p2: #5c574e;
+      --p2-bg: #eeebe4;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "Source Han Sans SC", "Noto Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "WenQuanYi Micro Hei", sans-serif;
+      font-size: 16px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    .sheet {
+      max-width: 720px;
+      margin: 32px auto;
+      background: var(--paper);
+      padding: 40px 40px 32px;
+      border-radius: 6px;
+      box-shadow: 0 1px 2px rgba(27, 24, 20, 0.04), 0 12px 32px rgba(27, 24, 20, 0.06);
+    }
+    header.mast {
+      border-bottom: 2px solid var(--ink);
+      padding-bottom: 20px;
+      margin-bottom: 28px;
+    }
+    .kicker {
+      margin: 0 0 8px;
+      font-size: 11px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 600;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      line-height: 1.2;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+    .meta {
+      margin: 0;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .lede {
+      margin: 0 0 32px;
+      font-size: 18px;
+      line-height: 1.7;
+    }
+    section.group { margin: 0 0 32px; }
+    section.group h2 {
+      margin: 0 0 14px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .pill {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 999px;
+      letter-spacing: 0.06em;
+    }
+    .pill.p0 { color: var(--p0); background: var(--p0-bg); }
+    .pill.p1 { color: var(--p1); background: var(--p1-bg); }
+    .pill.p2 { color: var(--p2); background: var(--p2-bg); }
+    ol.items {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    ol.items li {
+      padding: 14px 0;
+      border-top: 1px solid var(--line);
+    }
+    ol.items li:last-child { padding-bottom: 0; }
+    ol.items h3 {
+      margin: 0 0 6px;
+      font-size: 17px;
+      font-weight: 650;
+      line-height: 1.4;
+    }
+    ol.items h3 a {
+      color: var(--ink);
+      text-decoration: none;
+    }
+    ol.items h3 a:hover { color: var(--accent); }
+    .why { margin: 0 0 8px; color: var(--ink); }
+    .src { margin: 0; font-size: 13px; }
+    .src a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
+    .empty {
+      padding: 20px 0 8px;
+      color: var(--muted);
+      font-size: 16px;
+    }
+    .source-updates {
+      margin: 8px 0 28px;
+      padding: 14px 16px;
+      background: #f3efe6;
+      border-left: 3px solid var(--ink);
+      font-size: 14px;
+    }
+    .source-updates .label {
+      display: block;
+      font-size: 11px;
+      letter-spacing: 0.12em;
+      color: var(--muted);
+      margin-bottom: 6px;
+      font-weight: 600;
+    }
+    footer.colophon {
+      border-top: 1px solid var(--line);
+      margin-top: 12px;
+      padding-top: 16px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+    @media (max-width: 640px) {
+      .sheet { margin: 0; padding: 28px 20px 24px; border-radius: 0; box-shadow: none; }
+      h1 { font-size: 24px; }
+      .lede { font-size: 17px; }
+    }
+    @media print {
+      body { background: #fff; }
+      .sheet { margin: 0; padding: 0; box-shadow: none; max-width: none; }
+    }
+  </style>
+</head>
+<body>
+  <article class="sheet">
+    <header class="mast">
+      <p class="kicker">工作日早报</p>
+      <h1>EDA早报</h1>
+      <p class="meta">2026年12月5日 星期六 · 2026-12-04 08:00 – 2026-12-05 08:00（上海时间）</p>
+    </header>
+    <p class="lede">过去 24 小时窗口里，行业稿件多为封装与产能综述、形式化评论和验证 IP 软文，以及 KiCad 小版本预发布，没有达到收录门槛的新动态。因 arXiv 滞后，补入几篇 12 月 3 日及此前已发布、今日首次进入候选的论文：最值得看的是开源 SystemVerilog 形式化验证器 InFormal（并公开了昨日提到的 svlang-sdk 仓库），以及用 Lean 4 把设计意图澄清到可执行规格、再对生成 RTL 做精化证明的 LeanHardware。</p>
+<section class="group"><h2><span class="pill p0">P0 必读</span></h2>
+<ol class="items">
+<li>
+<h3><a href="https://arxiv.org/abs/2612.05161">InFormal：开源 SystemVerilog 形式化验证器，前端拒绝猜测，代码已公开</a></h3>
+<p class="why">补入（原发布 2026-12-03；因 arXiv 滞后，今日扫描首次进入候选）。商业形式化属性验证工具通常禁止公开发布引擎对比、隐藏网表变换，也难以接入自定义求解器；现有开源工具则往往只读位级模型、没有 SystemVerilog 前端，或依赖会悄悄猜测的综合前端。InFormal 是用 Rust 写成的 Apache-2.0 形式化属性验证器和开放试验台：经 svlang 把 IEEE 1800-2023 SystemVerilog 与 SVA 编译到字级 Btor2，在类似 JasperGold / VC Formal 的 Tcl 8.6 外壳、桌面工作台和需审查通过的 MCP 服务器后面并行跑引擎组合。流程有两条可靠性规则：前端遇到未建模构造就拒绝而不是猜测，并明确区分已证明、反例、空满足和未建模；预处理和位级求解留在可信计算基之外，内部的位级 SAFE/UNSAFE 结论要在未经预处理的模型的新编码上复核。证明还会检查冲突假设和不可达前件，并可导出给 Certifaiger 与 aigsim。在 167 个 SystemVerilog 设计的 936 条属性上，作者称 InFormal 读入 162 个设计（97.0%），判定 782 条属性，而 SymbiYosys 为 467 条、EBMC 为 134 条；与 SymbiYosys 在 467/467 条上一致，总体一致率为 599/602（99.5%）。代码开源于 https://github.com/mayurkubavat/informal ，并链到昨日介绍过的 svlang-sdk（现已见于 https://github.com/mayurkubavat/svlang 的 svlang-sdk-v1.0.0 标签）。上述数字来自论文自述，需独立核实。</p>
+<p class="src"><a href="https://arxiv.org/abs/2612.05161">arXiv</a></p>
+</li>
+<li>
+<h3><a href="https://arxiv.org/abs/2612.05355">LeanHardware：用 Lean 4 把设计意图澄清到规格，再对生成的 RTL 做精化证明</a></h3>
+<p class="why">补入（原发布 2026-12-03；因 arXiv 滞后，今日扫描首次进入候选）。用大模型生成 RTL 时，自然语言规格可能写不准设计意图，生成的 RTL 也不一定满足规格。LeanHardware 分两阶段做端到端保证：第一阶段用可执行的 LeanSpec 模型，通过具体执行暴露规格含糊处，并借设计者反馈把意图澄清；第二阶段直接生成 Verilog，用确定性解析器译成 LeanRTL，再构造经 Lean 检查的精化证明，对照已澄清的 LeanSpec 参考模型。在来自 VerilogEval、RTLLM、CVDP 和 ChipBench 的 329 个设计上，作者称功能正确率分别为 98%、98%、94% 和 91%。同一骨干模型下，第一阶段把经过校正的基准上的 RTL 正确率从 81.5% 提高到 96.0%；第二阶段分别对周期级和事务级规格，为 79.0% 和 92.1% 的设计建立了无界精化证明。论文还称，证明引导的修正对较弱模型帮助更大；对较强模型，正确率提升主要来自规格澄清，形式证明更多是出具证明。框架与经澄清的基准开源于 https://github.com/hkust-zhiyao/LeanHardware 。数字来自论文自述，需独立核实。</p>
+<p class="src"><a href="https://arxiv.org/abs/2612.05355">arXiv</a></p>
+</li>
+</ol>
+</section>
+<section class="group"><h2><span class="pill p1">P1 建议看</span></h2>
+<ol class="items">
+<li>
+<h3><a href="https://arxiv.org/abs/2612.05220">用物理耦合图协调多个区域的 DRC 修复，避免各自修补互相打架</a></h3>
+<p class="why">补入（原发布 2026-12-03；因 arXiv 滞后，今日扫描首次进入候选）。布线后残留的设计规则违例常常跨过物理上耦合的区域，独立修复会在几何、连通性和布线资源上互相冲突；已有的智能体 DRC 方法对跨区域依赖、协同动作选择和已验证修复经验的复用支持有限。这篇工作用三张图来组织多智能体协同：用依赖图刻画物理耦合并划定协作范围，从经过验证的成功与失败修复中检索上下文相关经验，再用候选兼容图在物理约束下选择可同时进行的修复组合，并在提交前做全版图联合验证。区域修复引擎把大模型的符号规划与确定性几何执行结合起来，以产生工具可核验的修补。作者在 DAC26 DRC Benchmark 上称，在保持连通性的前提下把设计规则违例减少了 91.0%。代码与数据开源于 https://github.com/RainsunYe/DRC-Agent 。数字来自论文自述，需独立核实。</p>
+<p class="src"><a href="https://arxiv.org/abs/2612.05220">arXiv</a></p>
+</li>
+<li>
+<h3><a href="https://arxiv.org/abs/2612.04375">IC-Atlas：从规格做到物理版图的智能体基准，最终提交合格率仍然偏低</a></h3>
+<p class="why">补入（原发布 2026-11-25；因 arXiv 滞后，今日扫描首次进入候选）。智能体已从 RTL 生成和电路尺寸推进到完整的规格到版图流程，评估需要看物理实现是否同时满足功能、电学和物理约束，以及优化是否有效。IC-Atlas 提供 24 个数字和 9 个模拟任务：智能体从规格出发，探索数字微架构、模拟拓扑与器件尺寸以及实现流程；独立评估器对提交产物做功能测试和物理检查，数字电路做后布局时序与功耗分析，模拟电路做带提取寄生的仿真。除相对基线的交付质量外，论文提出 Optimization Trajectory Quality（OTQ），按归一化的累计 CPU 工作量积分当时已验证的最佳质量，再用历史检查点通过率打折，以奖励更早改进、并保持设计始终合法。在六个智能体的 396 次运行中，数字任务最终提交只有 25.0% 合格，模拟任务为 35.2%。成功的运行能通过架构和物理迭代取得明显提升；失败则暴露出跨阶段交互、无法保住可行候选和已有增益、以及修复已诊断故障的困难。作者认为，在整个优化过程中维持设计合法性，仍是自主芯片设计的核心挑战。本稿撰写时未找到公开的代码或评测包。数字来自论文自述，需独立核实。</p>
+<p class="src"><a href="https://arxiv.org/abs/2612.04375">arXiv</a></p>
+</li>
+<li>
+<h3><a href="https://arxiv.org/abs/2612.04389">MonteBianco：用验证门控的大模型流程，把香山 CPU 从 Chisel 译成可读的 SystemVerilog</a></h3>
+<p class="why">补入（原发布 2026-11-30；因 arXiv 滞后，今日扫描首次进入候选）。香山等开源 RISC-V 核用 Chisel 编写，firtool 后端发出的 SystemVerilog 经过展平与单态化后难以阅读和维护，也不适合作为硬件所有权的交付物。MonteBianco 是一个带验证门控的大模型翻译流程，把香山昆明湖（MinimalConfig，给定提交）译成可读、可综合的 SystemVerilog。作者称，724 个 Chisel 类和 1,842 个 FIRRTL 模块变成 695 个设计模块、30 个验证配套和 480 个 package，体积约为原来的 1/6.2，并完成 1,617 个无界时序等价检查（SEC）证明、无一失败。接入 Cheshire 以及与 Spike 的锁步 RVA23 实验（表达式覆盖率 88.88%，7,600 对中 0 次分歧）用于核验保真，并报告在该设计中发现 55 个既有缺陷。本稿撰写时未找到公开发布的代码仓库。上述数字来自论文自述，需独立核实。</p>
+<p class="src"><a href="https://arxiv.org/abs/2612.04389">arXiv</a></p>
+</li>
+</ol>
+</section>
+<section class="group"><h2><span class="pill p2">P2 知晓即可</span></h2>
+<ol class="items">
+<li>
+<h3><a href="https://arxiv.org/abs/2612.04797">HARP：用 ATPG 增强的片上随机图形提高测试效率，减少外部扫描图案</a></h3>
+<p class="why">补入（原发布 2026-12-03；因 arXiv 滞后，今日扫描首次进入候选）。设计复杂度上升，再加上基于芯粒的异构三维集成，需要在相当故障覆盖率下减少 ATPG 图案数或测试周期；高 I/O 密度的三维集成也可能受益于更少的外部图案施加。HARP 是一种混合测试生成方法：每个图案的初级输入位来自 ATPG，状态位来自片上伪随机数发生器，施加时不必为每个图案做扫描加载或卸载。作者还指出，插入合适的可测性设计（如测试点）可进一步提高效率；仅用可测性设计增强的、经 ATPG 加强的随机图案，平均就能达到约 89% 的结构覆盖，剩下较难的随机阻抗故障再交给结构 ATPG。该方法被做成独立工具并接入商业测试自动化流程。在包括四个 AI 加速器在内的开源基准上，作者称相对同一混合流程中使用完全伪随机图案，ATPG 测试图案平均减少 33%，测试周期平均减少 27%。数字来自论文自述，需独立核实。</p>
+<p class="src"><a href="https://arxiv.org/abs/2612.04797">arXiv</a></p>
+</li>
+</ol>
+</section>
+<aside class="source-updates"><span class="label">信源变更</span>今日 16 个 GitHub Releases 源因 API 限额未能扫入候选；已核对其公开发行记录，窗口内无达到收录门槛的正式版本（KiCad 10.0.9-rc1 属补丁预发布，未写入）。补扫 201 条中，186 条已在此前候选中出现并已筛选过，今日不再重复写入；其余 15 条为今日首次进入候选（多为 12 月 3 日已发布、因 arXiv 滞后未进入昨日候选），筛选后补入与开源形式化工具、Lean 精化证明、协同 DRC、规格到版图智能体基准、Chisel 到可读 SystemVerilog 翻译和 ATPG 测试相关的条目。未达门槛的包括：SemiWiki 先进封装与 Azure Maia 扩产、Semiconductor Engineering 产业周报、EDN 对「AI 让形式化变得实用」的评述（无新方法或产品）、Siemens/Questa 的 UCIe 4.0 与 UCIe.mem 验证 IP 文章，以及 TLA+ 工具测试、GPU kernel 形式化、LLM 推理系统等与 EDA 工具无关的论文。新发现 InFormal 仓库 https://github.com/mayurkubavat/informal 、LeanHardware 仓库 https://github.com/hkust-zhiyao/LeanHardware 和 DRC-Agent 仓库 https://github.com/RainsunYe/DRC-Agent ，目前均无 GitHub Releases，未加入扫描名单。svlang 仓库 https://github.com/mayurkubavat/svlang 已有正式 Releases（含 svlang-sdk-v1.0.0），已写入 sources.yaml，下一次扫描会做 30 天补扫。</aside>
+    <footer class="colophon">共用模板 v1 · 请勿改版 · 生成于 2026-12-05 08:14（上海时间）</footer>
+  </article>
+</body>
+</html>
