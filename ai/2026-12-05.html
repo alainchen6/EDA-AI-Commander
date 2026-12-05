@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI早报 · 2026-12-05</title>
+  <style>
+    :root {
+      --bg: #efebe3;
+      --paper: #fffcf7;
+      --ink: #1b1814;
+      --muted: #6d675c;
+      --line: #e4ddd0;
+      --accent: #9c3b16;
+      --p0: #9c3b16;
+      --p0-bg: #f8ebe4;
+      --p1: #215246;
+      --p1-bg: #e7f0ec;
+      --p2: #5c574e;
+      --p2-bg: #eeebe4;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "Source Han Sans SC", "Noto Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "WenQuanYi Micro Hei", sans-serif;
+      font-size: 16px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    .sheet {
+      max-width: 720px;
+      margin: 32px auto;
+      background: var(--paper);
+      padding: 40px 40px 32px;
+      border-radius: 6px;
+      box-shadow: 0 1px 2px rgba(27, 24, 20, 0.04), 0 12px 32px rgba(27, 24, 20, 0.06);
+    }
+    header.mast {
+      border-bottom: 2px solid var(--ink);
+      padding-bottom: 20px;
+      margin-bottom: 28px;
+    }
+    .kicker {
+      margin: 0 0 8px;
+      font-size: 11px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 600;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      line-height: 1.2;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+    .meta {
+      margin: 0;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .lede {
+      margin: 0 0 32px;
+      font-size: 18px;
+      line-height: 1.7;
+    }
+    section.group { margin: 0 0 32px; }
+    section.group h2 {
+      margin: 0 0 14px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .pill {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 999px;
+      letter-spacing: 0.06em;
+    }
+    .pill.p0 { color: var(--p0); background: var(--p0-bg); }
+    .pill.p1 { color: var(--p1); background: var(--p1-bg); }
+    .pill.p2 { color: var(--p2); background: var(--p2-bg); }
+    ol.items {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    ol.items li {
+      padding: 14px 0;
+      border-top: 1px solid var(--line);
+    }
+    ol.items li:last-child { padding-bottom: 0; }
+    ol.items h3 {
+      margin: 0 0 6px;
+      font-size: 17px;
+      font-weight: 650;
+      line-height: 1.4;
+    }
+    ol.items h3 a {
+      color: var(--ink);
+      text-decoration: none;
+    }
+    ol.items h3 a:hover { color: var(--accent); }
+    .why { margin: 0 0 8px; color: var(--ink); }
+    .src { margin: 0; font-size: 13px; }
+    .src a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
+    .empty {
+      padding: 20px 0 8px;
+      color: var(--muted);
+      font-size: 16px;
+    }
+    .source-updates {
+      margin: 8px 0 28px;
+      padding: 14px 16px;
+      background: #f3efe6;
+      border-left: 3px solid var(--ink);
+      font-size: 14px;
+    }
+    .source-updates .label {
+      display: block;
+      font-size: 11px;
+      letter-spacing: 0.12em;
+      color: var(--muted);
+      margin-bottom: 6px;
+      font-weight: 600;
+    }
+    footer.colophon {
+      border-top: 1px solid var(--line);
+      margin-top: 12px;
+      padding-top: 16px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+    @media (max-width: 640px) {
+      .sheet { margin: 0; padding: 28px 20px 24px; border-radius: 0; box-shadow: none; }
+      h1 { font-size: 24px; }
+      .lede { font-size: 17px; }
+    }
+    @media print {
+      body { background: #fff; }
+      .sheet { margin: 0; padding: 0; box-shadow: none; max-width: none; }
+    }
+  </style>
+</head>
+<body>
+  <article class="sheet">
+    <header class="mast">
+      <p class="kicker">工作日早报</p>
+      <h1>AI早报</h1>
+      <p class="meta">2026年12月5日 星期六 · 2026-12-04 08:00 – 2026-12-05 08:00（上海时间）</p>
+    </header>
+    <p class="lede">过去 24 小时最值得看的是通义千问开源 Qwen4-35B-A3B：与旗舰 Qwen4-Max 同一套混合注意力 MoE 架构，Apache 2.0，原生百万 token 上下文，并支持图像和视频输入；transformers、llama.cpp、vLLM、SGLang 等已提供首日支持。另外补入 11 月 16 日漏报的旗舰 Qwen4-Max。</p>
+<section class="group"><h2><span class="pill p0">P0 必读</span></h2>
+<ol class="items">
+<li>
+<h3><a href="https://huggingface.co/Qwen/Qwen4-35B-A3B">通义千问开源 Qwen4-35B-A3B：与旗舰同构的混合注意力 MoE，Apache 2.0，原生百万 token 上下文</a></h3>
+<p class="why">Qwen 团队放出 Qwen4 开源系列的第一档权重 Qwen4-35B-A3B，许可证为 Apache 2.0。官方模型卡写明：主干 35B 参数、每 token 激活约 3B，另加 20B 的 n-gram embedding 和 2B 的 MTP；上下文原生 1,048,576 token，输入支持文本、图像和视频，输出为文本。结构与旗舰 Qwen4-Max 以及此前预览的 Qwen3.8-Flash-Next 同一套：40 层按 10 组重复「三层 Gated DeltaNet + MoE，再一层 Qwen Sparse Attention（QSA）+ MoE」。QSA 用分组索引，每组 4 个 token，每次最多选 512 组，实际读取最多 2048 个 token，外加未完成组里至多 3 个。MoE 为 256 个专家，每 token 激活 8 个路由专家加 1 个共享专家；层间用 4 路 Gated Residual。第 2 层有 1000 万项的 bigram/trigram 表，每个 token 只读 16 行。推理可调 reasoning_effort（xhigh / high / low / off），默认 high。权重已在 Hugging Face 和 ModelScope 提供，并有 BF16、FP8 和 GGUF 等格式；transformers、llama.cpp、vLLM、SGLang、MLX 等提供首日支持。Hugging Face 在单张 H200 上用配套配方测得：vLLM 单请求约 330 tok/s、首 token 约 90 ms，64 并发时输出约 2660 tok/s；SGLang 分别为约 260 tok/s、约 80 ms 和约 2180 tok/s。官方评测图里，它在 DeepSWE v1.1 上为 61.8，高于 Qwen3.8-Flash-Next 的 58.7 和 Inkling2 Mini 的 48.2；NL2Repo 为 51.7，高于 Flash-Next 的 48.1；HealthBench Professional 为 47.4，高于 Flash-Next 的 34.8 和 Inkling2 Mini 的 45.7。它在 Terminal Bench 4.1（21.2 对 24.2）、FrontierCode-AA 2.0（16.1 对 27.1）和 GPQA（86.9 对 91.7）上低于更大的 Flash-Next。其中 Terminal Bench、FrontierCode-AA、AA-Briefcase 和 AutomationBench-AA 的分数引自 Artificial Analysis，APEX-Agents 引自 Mercor。Qwen Cloud 上模型名为 qwen4-35b-a3b，公开标价为每百万 token 输入 0.06 美元、输出 0.36 美元，隐式缓存输入 0.003 美元。</p>
+<p class="src"><a href="https://huggingface.co/Qwen/Qwen4-35B-A3B">Qwen</a></p>
+</li>
+<li>
+<h3><a href="https://qwen.ai/blog?id=qwen4-max">补入：通义千问发布旗舰 Qwen4-Max，2.4T 超稀疏 MoE，API 已上线</a></h3>
+<p class="why">补入（原发布于 2026-11-16）。阿里巴巴正式发布 Qwen4 系列旗舰 Qwen4-Max：总参数 2.4T，每 token 激活 71B，官方称在同一 2.4T 规模下比 Qwen3.8-Max 少激活 25% 的参数；具备原生视觉能力，上下文 100 万 token。官方称在自建的行业任务基准 Work360 上整体超过 Qwen3.8-Max，在 High 思考档下少用 35% 的 token，平均每任务成本约降 60%。它在 Code Arena 编码榜上排名第 6。模型已在 Qwen Cloud 的 Token Plan 和 API 上线，模型 ID 为 qwen4-max。Qwen Cloud 文档给出的新加坡（International）实时标价为每百万 token 输入 1.50 美元、输出 4.50 美元（思考过程与回答都按输出计），隐式或显式缓存读取 0.075 美元；北京/Global 为输入 1.413 美元、输出 4.24 美元、缓存读取 0.071 美元。当时官方同时表示，较小的 Qwen4 开源权重将随后放出，也就是今天的 35B-A3B。</p>
+<p class="src"><a href="https://qwen.ai/blog?id=qwen4-max">Qwen</a></p>
+</li>
+</ol>
+</section>
+<section class="group"><h2><span class="pill p1">P1 建议看</span></h2>
+<ol class="items">
+<li>
+<h3><a href="https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/">NVIDIA：NIM 自动调参让开源模型每 GPU 输出吞吐最高约 2 倍</a></h3>
+<p class="why">NVIDIA 介绍 NIM 的自动调参：在模型权重、精度、GPU 拓扑和上下文长度不变的前提下，用带测量门控的智能体工作流调整 KV cache 精度、批处理、CUDA graph 和推测解码，使开源模型相对默认开源引擎的每 GPU 输出吞吐最高约达到 2 倍。在 37 个开源模型、以及 B200、H200 和 GB300 NVL72 的 58 组「模型–GPU」组合上，几何平均提升为 1.39 倍；最大的是 Gemma 4 26B 在一块 H200 上的 2.01 倍，以及 Llama 3.1 8B Instruct 在 GB300 上的 1.96 倍。文中给出的对照包括：Gemma 4 26B A4B IT 在一块 H200、BF16、并发 8 时为 2 倍（ITL 14.5 ms、TTFT 1.2 s；基线 vLLM 配方为 258 tok/s/GPU）；Llama-3.1-8B-Instruct 在 GB300 NVL72、NVFP4、并发 32 时为 1.96 倍；Nemotron 3.5 Lightning 30B 在一块 B200 上为 1.88 倍；GPT-OSS-120B 在一块 B200 上用 EAGLE3 为 1.82 倍。比较固定了 checkpoint、精度、张量并行和上下文长度，约束为平均 ITL ≤ 20 ms、平均 TTFT ≤ 10 s，错误率超过 1% 的工作点会被丢掉。这些配置来自 LLM NIM 2.1.6。</p>
+<p class="src"><a href="https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/">NVIDIA</a></p>
+</li>
+<li>
+<h3><a href="https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/">NVIDIA 提出 TFU：用 GPU 遥测近似 MFU，避免手写每 token FLOPs</a></h3>
+<p class="why">NVIDIA 提出 Tensor Flop Utilization（TFU），作为 Model FLOPs Utilization（MFU）的近似：用 Tensor Core 管道忙碌比例，乘以当前 SM 时钟与发布峰值所用参考时钟之比，从而从常规遥测估计达到了峰值算力的多少，而不必再为每个模型手写每 token FLOPs，也不必做开销很大的逐核 profiling。官方称，在 174 个作业上，TFU 与应用自行报告的 MFU 平均相差不到 1 个百分点，相关系数为 0.98；在他们统计的 608 个生产 H100 训练作业里，有 82 个存在 FLOPs 计算错误。对 5480 万 GPU 小时的集群测量显示，一般 LLM 训练的平均 TFU 为 17.2%，调得最好的训练跑到 30–40%；内存瓶颈的推理，以及 rollout 很重的强化学习作业，会低于这个水平。方法详见论文 Instant GPU Efficiency Visibility at Fleet Scale。</p>
+<p class="src"><a href="https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/">NVIDIA</a></p>
+</li>
+</ol>
+</section>
+<section class="group"><h2><span class="pill p2">P2 知晓即可</span></h2>
+<ol class="items">
+<li>
+<h3><a href="https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model">Ash：把 π0.5 压到约 1.5B，在 Jetson 8 GB 上跑起来</a></h3>
+<p class="why">Multiverse Computing 把 CompactifAI 用到 Physical Intelligence 的开源机器人模型 π0.5 上，放出 Ash-Droid（1.51B）和 Ash-Libero（1.46B），分别比原版 3.62B 大约小 58% 和 60%。他们自行对照的数字：Ash-Droid 在未使用 MolmoSpaces 训练数据的设定下，9 项任务均分为 30.8%，高于原版 π0.5 DROID 的 20.5%；Ash-Libero 在 LIBERO-PRO 上为 58.1%，高于原版 53.7%。原版在 Jetson Orin Nano Super 8 GB 上以完整精度装不下，压缩后延迟约 220–230 ms；在树莓派 5 8 GB 的 INT8 设定下，Ash-Droid 为 7.1 秒，约为原版 16.9 秒的 2.4 倍快。文中称，相对原版的大部分提升来自压缩之后的微调，而不是压缩本身。</p>
+<p class="src"><a href="https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model">Hugging Face</a></p>
+</li>
+</ol>
+</section>
+<aside class="source-updates"><span class="label">信源变更</span>今日 GitHub Releases 信源因 API 速率限制未能扫描（PyTorch、Transformers、vLLM、SGLang、llama.cpp、MLX、ggml、Ollama、Shirudo）。尝试把通义千问官方博客加入信源，但 qwen.ai 没有可直接使用的官方 RSS，旧站 qwenlm.github.io 已停更并指向新站，因此暂未启用。</aside>
+    <footer class="colophon">共用模板 v1 · 请勿改版 · 生成于 2026-12-05 08:13（上海时间）</footer>
+  </article>
+</body>
+</html>
