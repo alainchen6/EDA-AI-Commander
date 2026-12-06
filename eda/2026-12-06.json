@@ -1,0 +1,21 @@
+{
+  "briefing_name": "EDA早报",
+  "date": "2026-12-06",
+  "window": "2026-12-05 08:00 – 2026-12-06 08:00（上海时间）",
+  "lede": "周末窗口比较安静。值得看的是开源 SystemVerilog 前端 svlang 发布 0.7.1：项目 changelog 称 Rust 与 C++23 两套前端完成 IEEE 1800-2023 符合性收口，并改进了网表到 Btor2 的降低。",
+  "empty": false,
+  "sections": [
+    {
+      "level": "P1",
+      "items": [
+        {
+          "title": "svlang 0.7.1：Rust 与 C++23 前端称完成 IEEE 1800-2023 符合性收口",
+          "why": "开源 SystemVerilog 编译器 svlang 发布 0.7.1（GitHub 发布时间 2026-12-05 16:06，上海时间）。项目 changelog 称，这次是 IEEE 1800-2023 符合性收口：Rust 与 C++23 两套前端补齐七类构造，包括 unpacked 结构体成员默认初值、多维与稀疏 foreach、covergroup cross 中的函数与类型转换、类型化赋值模式，以及参数化的 SVA 周期延迟与重复；并给 C++23 SDK 报了 32/32 符合性套件和 668/668 条 sv-tests。语义侧增加对给 const 做非阻塞赋值、2-state 内建 net 等非法写法的检查；网表降低增加有界 ROBDD，用来打破误报的组合环，Btor2 增加可配置的 --x-zero。该项目和 svlang-sdk 已在 12 月 4–5 日早报介绍，此次是带版本标签的符合性进展。数字来自项目 changelog，需独立核实。",
+          "url": "https://github.com/mayurkubavat/svlang/releases/tag/v0.7.1",
+          "source": "GitHub"
+        }
+      ]
+    }
+  ],
+  "source_updates": "今日 39 个源全部扫描成功。日常窗口仅 1 条：svlang v0.7.1，已按 changelog 中的 IEEE 1800-2023 符合性收口写入。补扫 217 条中，207 条已在此前候选中出现并已筛选过，今日不再重复写入；其余 10 条为今日首次进入候选，包括昨日因 GitHub API 限额未扫到的 Surelog v1.93 / v1.94（仍为语法、UHDM lint 与诊断补全的连续小版本，未写入），以及昨日新加入的 svlang 源做 30 天补扫得到的 v0.2.0–v0.7.0。其中 v0.7.0（原发布 2026-12-01）主要是已在 12 月 4–5 日早报介绍过的 C++23 SDK 与编辑器/MCP 配套，不再单列；更早的 0.2.0–0.6.2 为编译器、LSP 与 lint 的阶段性迭代，未达单独收录门槛。InFormal、LeanHardware、DRC-Agent 仍无 GitHub Releases，未加入扫描名单。今日无新增或停用信源。"
+}
