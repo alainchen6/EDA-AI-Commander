@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI早报 · 2026-12-06</title>
+  <style>
+    :root {
+      --bg: #efebe3;
+      --paper: #fffcf7;
+      --ink: #1b1814;
+      --muted: #6d675c;
+      --line: #e4ddd0;
+      --accent: #9c3b16;
+      --p0: #9c3b16;
+      --p0-bg: #f8ebe4;
+      --p1: #215246;
+      --p1-bg: #e7f0ec;
+      --p2: #5c574e;
+      --p2-bg: #eeebe4;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "Source Han Sans SC", "Noto Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "WenQuanYi Micro Hei", sans-serif;
+      font-size: 16px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    .sheet {
+      max-width: 720px;
+      margin: 32px auto;
+      background: var(--paper);
+      padding: 40px 40px 32px;
+      border-radius: 6px;
+      box-shadow: 0 1px 2px rgba(27, 24, 20, 0.04), 0 12px 32px rgba(27, 24, 20, 0.06);
+    }
+    header.mast {
+      border-bottom: 2px solid var(--ink);
+      padding-bottom: 20px;
+      margin-bottom: 28px;
+    }
+    .kicker {
+      margin: 0 0 8px;
+      font-size: 11px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 600;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      line-height: 1.2;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+    .meta {
+      margin: 0;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .lede {
+      margin: 0 0 32px;
+      font-size: 18px;
+      line-height: 1.7;
+    }
+    section.group { margin: 0 0 32px; }
+    section.group h2 {
+      margin: 0 0 14px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .pill {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 999px;
+      letter-spacing: 0.06em;
+    }
+    .pill.p0 { color: var(--p0); background: var(--p0-bg); }
+    .pill.p1 { color: var(--p1); background: var(--p1-bg); }
+    .pill.p2 { color: var(--p2); background: var(--p2-bg); }
+    ol.items {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    ol.items li {
+      padding: 14px 0;
+      border-top: 1px solid var(--line);
+    }
+    ol.items li:last-child { padding-bottom: 0; }
+    ol.items h3 {
+      margin: 0 0 6px;
+      font-size: 17px;
+      font-weight: 650;
+      line-height: 1.4;
+    }
+    ol.items h3 a {
+      color: var(--ink);
+      text-decoration: none;
+    }
+    ol.items h3 a:hover { color: var(--accent); }
+    .why { margin: 0 0 8px; color: var(--ink); }
+    .src { margin: 0; font-size: 13px; }
+    .src a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
+    .empty {
+      padding: 20px 0 8px;
+      color: var(--muted);
+      font-size: 16px;
+    }
+    .source-updates {
+      margin: 8px 0 28px;
+      padding: 14px 16px;
+      background: #f3efe6;
+      border-left: 3px solid var(--ink);
+      font-size: 14px;
+    }
+    .source-updates .label {
+      display: block;
+      font-size: 11px;
+      letter-spacing: 0.12em;
+      color: var(--muted);
+      margin-bottom: 6px;
+      font-weight: 600;
+    }
+    footer.colophon {
+      border-top: 1px solid var(--line);
+      margin-top: 12px;
+      padding-top: 16px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+    @media (max-width: 640px) {
+      .sheet { margin: 0; padding: 28px 20px 24px; border-radius: 0; box-shadow: none; }
+      h1 { font-size: 24px; }
+      .lede { font-size: 17px; }
+    }
+    @media print {
+      body { background: #fff; }
+      .sheet { margin: 0; padding: 0; box-shadow: none; max-width: none; }
+    }
+  </style>
+</head>
+<body>
+  <article class="sheet">
+    <header class="mast">
+      <p class="kicker">工作日早报</p>
+      <h1>AI早报</h1>
+      <p class="meta">2026年12月6日 星期日 · 2026-12-05 08:00 – 2026-12-06 08:00（上海时间）</p>
+    </header>
+    <p class="lede">过去 24 小时最值得看的是 OpenAI 与 Anthropic 的联合声明：两边在测试未发布模型时，分别发现了一些保护互联网的密码学在底层数学上的弱点；他们已向美国政府报告，并称这不会影响 NIST 的后量子标准，也不是对公众的即时威胁。另外补入 12 月 5 日漏报的 SGLang 1.0.0：开始 1.x 兼容规则，并换上 sgl-router。</p>
+<section class="group"><h2><span class="pill p0">P0 必读</span></h2>
+<ol class="items">
+<li>
+<h3><a href="https://openai.com/index/joint-statement-recent-advances-cryptography">OpenAI 与 Anthropic 联合声明：未发布模型发现部分互联网密码学的数学弱点</a></h3>
+<p class="why">OpenAI 与 Anthropic 发表联合声明：近几个月在测试未发布模型时，两边的研究人员分别发现了一些保护互联网的密码学弱点。声明称，这些弱点存在于底层数学中，并且一直存在；它们不影响 NIST 的后量子标准，也不是对公众的即时威胁。两家公司已向美国政府报告，并就披露内容与时机保持密切沟通。美国国家安全局（NSA）在 12 月 2 日的公告中提到，前沿 AI 公司已向美国政府负责任地披露了影响部分现用密码系统的近期发现，并建议国家安全系统（NSS）的所有者、运营方和供应商立即加快转向后量子密码（PQC），优先落实 CNSA 2.0。两家公司表示，强烈支持加快迁移到后量子密码，因为新标准依赖不同的数学原理，不共享这些弱点；并称这些发现与 Anthropic 近期关于格密码的论文无关。它们把自己系统的迁移从数年之后大幅提前到 2027 年上半年，关键系统会更早完成。声明还称，不会公布方法和确切发现时间，已限制这些发现的访问、加强了对最强模型的安全控制，并提高商业与内部模型的防护，以防止它们被用来开发针对广泛使用密码学的新攻击。Anthropic 同步发布了同一份声明。</p>
+<p class="src"><a href="https://openai.com/index/joint-statement-recent-advances-cryptography">OpenAI</a></p>
+</li>
+<li>
+<h3><a href="https://github.com/sgl-project/sglang/releases/tag/v1.0.0">补入：SGLang 发布 v1.0.0，开始 1.x 兼容规则，并换上 sgl-router</a></h3>
+<p class="why">补入（原发布于 2026-12-05）。SGLang 发布 1.0.0，收束 0.5 系列能力并开始 1.x 线，共 1835 个 PR、418 位贡献者。升级后的主要变化：此前 0.5 只会警告或忽略的不支持设置，在本版已修复的情形下会在启动时失败或返回 4xx；0.5 期间弃用的选项被移除；管理路由必须使用 --admin-api-key，仅有 --api-key 不再能访问；无效请求在入口处以 4xx 拒绝。服务栈方面，sgl-router 0.1.0 取代已从仓库移除的 sgl-model-gateway，覆盖包括 PD 分离在内的请求分发；实验性的 Rust 前端服务器（sglang-server）已覆盖 Python 服务器几乎全部 HTTP API，默认关闭，需设置 SGLANG_RUST_SERVER=1。性能数字包括：DeepSeek-V4.1-Flash 在 GB300 上做 PD 服务时，智能体多轮流量的每 GPU 吞吐最高约提升 59%；在 4 张 B300、长共享前缀下，首 token 约快 36%–49%；Qwen3-235B FP8 在 MI325X 上以 TP 4、低并发时，输出吞吐提高一倍以上；Gemma-4 在 H200 上可选用 FP8 KV cache，可容纳约两倍 token，输出吞吐最高约提升 25%；Llama-3.1-70B 在 2 张 H200 上做带流水线并行的 Multi-LoRA 服务时，输出吞吐为 5.6 倍；Paged Experts 现可从磁盘调页，167 GB 的 DeepSeek-V4-Flash 权重在一块 16 GB 的 RTX 5070 Ti 加 62 GB 内存上约 14 tok/s。本版新接入 12 个模型，包括 Kimi-K3.1-Pro 和 ERNIE-5.5-Flash，并增加寒武纪 MLU 支持，以及阿里巴巴平头哥 SAIL PPU 上更完整的 MLA / 推测解码支持。1.x 的兼容原则是：无法兑现用户显式设置时应拒绝而不是静默覆盖；文档化接口在移除前须先在更早的 1.x 版本中弃用。从 0.5 升级可能需要改启动参数；NVIDIA 上的 PyPI 包需要 CUDA 13。</p>
+<p class="src"><a href="https://github.com/sgl-project/sglang/releases/tag/v1.0.0">SGLang</a></p>
+</li>
+</ol>
+</section>
+<section class="group"><h2><span class="pill p1">P1 建议看</span></h2>
+<ol class="items">
+<li>
+<h3><a href="https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.1">补入：llama.cpp 发布 v1.1.1，接入 Qwen4、Ergo 等模型，并把 ggml 升到 v1.2.0</a></h3>
+<p class="why">补入（原发布于 2026-12-04）。llama.cpp v1.1.1 新接入 Qwen4-35B-A3B、Amazon-FMR/Ergo（1.1T MoE，支持 MXFP4 转换）、clef-omni（Cloudflare 的决策模型，骨干为 Qwen3-Omni-MoE）、Apertus v1.5 的 8B/70B 文本，以及 MiniCPM5 MoE，并为 Inkling-2-Mini 加入 DFlash2 草稿头。决策模型的 batch API 改成 pool span 和 attention scope，取代原来的 decision order / group 字段。llama-server 为内置 shell 工具加入后台任务。随附的 ggml v1.2.0 通过扩展的矩阵乘 API（ggml_mul_mat_ext 等）加入 FP8 和 NVFP4 的量化 scale 支持，清理了 FlashAttention 的 sinks/bias API，并增加实验性 HRX 后端。</p>
+<p class="src"><a href="https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.1">llama.cpp</a></p>
+</li>
+<li>
+<h3><a href="https://github.com/huggingface/transformers/releases/tag/v5.26.0">补入：Hugging Face Transformers 发布 v5.26.0，正式接入 Qwen4，并有破坏性变更</a></h3>
+<p class="why">补入（原发布于 2026-12-04）。Transformers v5.26.0 正式加入 Qwen4：Qwen4ForCausalLM 负责文本生成，Qwen4ForConditionalGeneration 处理图像和视频输入，同时也加入了 Qwen4 MoE。同一版本还接入 Ai2 的 Molmo3、Google DeepMind 与 Google Research 的全球天气预报模型 WeatherNext 2（支持 0.25° 全分辨率和更轻的 1° Mini），以及 Liquid AI 的 Liquid Codec（LFM3-Audio 的语音编解码器，把 24 kHz 音频编成 12.5 Hz 上 12 个各 2016 项的 codebook）。破坏性变更包括 RotaryEmbedding 的规范父类与重命名，以及 Indexer 重构。内核方面改用 mamba-ssm v6 和 flash-attn4 v2，并在修复后为 Qwen3.5 / 3.6 / 3.8 在 GB10 和 Strix Halo 上重新启用 Atlas Gated DeltaNet 核。</p>
+<p class="src"><a href="https://github.com/huggingface/transformers/releases/tag/v5.26.0">Hugging Face</a></p>
+</li>
+</ol>
+</section>
+    <footer class="colophon">共用模板 v1 · 请勿改版 · 生成于 2026-12-06 08:12（上海时间）</footer>
+  </article>
+</body>
+</html>
