@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI早报 · 2026-12-07</title>
+  <style>
+    :root {
+      --bg: #efebe3;
+      --paper: #fffcf7;
+      --ink: #1b1814;
+      --muted: #6d675c;
+      --line: #e4ddd0;
+      --accent: #9c3b16;
+      --p0: #9c3b16;
+      --p0-bg: #f8ebe4;
+      --p1: #215246;
+      --p1-bg: #e7f0ec;
+      --p2: #5c574e;
+      --p2-bg: #eeebe4;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "Source Han Sans SC", "Noto Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "WenQuanYi Micro Hei", sans-serif;
+      font-size: 16px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    .sheet {
+      max-width: 720px;
+      margin: 32px auto;
+      background: var(--paper);
+      padding: 40px 40px 32px;
+      border-radius: 6px;
+      box-shadow: 0 1px 2px rgba(27, 24, 20, 0.04), 0 12px 32px rgba(27, 24, 20, 0.06);
+    }
+    header.mast {
+      border-bottom: 2px solid var(--ink);
+      padding-bottom: 20px;
+      margin-bottom: 28px;
+    }
+    .kicker {
+      margin: 0 0 8px;
+      font-size: 11px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 600;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      line-height: 1.2;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+    .meta {
+      margin: 0;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .lede {
+      margin: 0 0 32px;
+      font-size: 18px;
+      line-height: 1.7;
+    }
+    section.group { margin: 0 0 32px; }
+    section.group h2 {
+      margin: 0 0 14px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .pill {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 999px;
+      letter-spacing: 0.06em;
+    }
+    .pill.p0 { color: var(--p0); background: var(--p0-bg); }
+    .pill.p1 { color: var(--p1); background: var(--p1-bg); }
+    .pill.p2 { color: var(--p2); background: var(--p2-bg); }
+    ol.items {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    ol.items li {
+      padding: 14px 0;
+      border-top: 1px solid var(--line);
+    }
+    ol.items li:last-child { padding-bottom: 0; }
+    ol.items h3 {
+      margin: 0 0 6px;
+      font-size: 17px;
+      font-weight: 650;
+      line-height: 1.4;
+    }
+    ol.items h3 a {
+      color: var(--ink);
+      text-decoration: none;
+    }
+    ol.items h3 a:hover { color: var(--accent); }
+    .why { margin: 0 0 8px; color: var(--ink); }
+    .src { margin: 0; font-size: 13px; }
+    .src a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
+    .empty {
+      padding: 20px 0 8px;
+      color: var(--muted);
+      font-size: 16px;
+    }
+    .source-updates {
+      margin: 8px 0 28px;
+      padding: 14px 16px;
+      background: #f3efe6;
+      border-left: 3px solid var(--ink);
+      font-size: 14px;
+    }
+    .source-updates .label {
+      display: block;
+      font-size: 11px;
+      letter-spacing: 0.12em;
+      color: var(--muted);
+      margin-bottom: 6px;
+      font-weight: 600;
+    }
+    footer.colophon {
+      border-top: 1px solid var(--line);
+      margin-top: 12px;
+      padding-top: 16px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+    @media (max-width: 640px) {
+      .sheet { margin: 0; padding: 28px 20px 24px; border-radius: 0; box-shadow: none; }
+      h1 { font-size: 24px; }
+      .lede { font-size: 17px; }
+    }
+    @media print {
+      body { background: #fff; }
+      .sheet { margin: 0; padding: 0; box-shadow: none; max-width: none; }
+    }
+  </style>
+</head>
+<body>
+  <article class="sheet">
+    <header class="mast">
+      <p class="kicker">工作日早报</p>
+      <h1>AI早报</h1>
+      <p class="meta">2026年12月7日 星期一 · 2026-12-06 08:00 – 2026-12-07 08:00（上海时间）</p>
+    </header>
+    <p class="lede">过去 24 小时没有新的旗舰模型或 API 发布。最值得看的是一份 LLM 蜜罐报告：对伪装成未鉴权 LiteLLM / vLLM / Ollama 的节点，四周内记录到 42.6 万次请求。另外补入斯坦福 Hazy Research 的表征迁移实验，以及专为单机打磨的 CPU 推理引擎 qe。</p>
+<section class="group"><h2><span class="pill p1">P1 建议看</span></h2>
+<ol class="items">
+<li>
+<h3><a href="https://vectoral.com/blog/llm-honeypot-network">LLM 蜜罐四周记录 42.6 万次请求：多数是盘点，模型替换和管理接口滥用值得留意</a></h3>
+<p class="why">安全公司 Vectoral 在公网部署了 14 台伪装成未鉴权 LiteLLM、vLLM 和 Ollama 的诱饵节点，四周内记录到 426,832 次请求，来自 11,312 个地址；首次恶意请求在 5 小时内到达，一周后每天约 700–1,000 个不同 IP。约 76.5% 的请求是列模型、查版本和健康检查等盘点；7.5% 在找 .env、.git/config 和云凭证；6.4% 是针对 WordPress、Fortinet 或 /etc/passwd 等其他软件的利用；约 5.8% 是未授权的模型调用，1.8% 是越狱或提示词提取（约 33 个 IP），另有 2,161 次请求在探测内部 MCP 或智能体工具服务。Ollama 的创建、复制、删除和下载等管理接口在无鉴权时被实际调用：约 40 次请求试图用 /etc/shadow 等系统文件“创建模型”，还有请求利用下载接口扫描内网。作者认为较新的一类攻击是试图替换正在服务的模型，从而改写工具调用。结论是：这三类推理服务如果对公网开放且没有鉴权，扫描器会在数分钟内找到它们。</p>
+<p class="src"><a href="https://vectoral.com/blog/llm-honeypot-network">Vectoral</a></p>
+</li>
+<li>
+<h3><a href="https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key">补入：斯坦福 Hazy Research 用一次旋转和全局缩放，即可让一个 LLM 使用另一个的表征</a></h3>
+<p class="why">补入（原发布于 2026-11-25）。斯坦福 Hazy Research 验证柏拉图表征假说时发现：不必做梯度下降，只用闭式拟合的旋转（含反射和不同隐层维度之间的半正交映射）加上一次全局缩放，就能让一个 LLM 使用另一个 LLM 的隐状态。实验覆盖 8 个系列、12 个 1.5B–27B 的基础模型、20 个模型对，在事实回忆上把供体在主语处的 key 映射后替换受体对应位置的 key。该映射的迁移准确率中位数为 41%（范围 34%–46%），而把受体自己的另一个事实 key 换进去（self-swap）为 55%，相当于保留了 self-swap 的中位 73%。岭回归、MLP 等更灵活的映射很少明显更好；旋转可以链式传递（A→B→C 保留直连 A→C 中位 99% 的准确率），只用每个模型 256 个主成分仍能保留中位 74%。旋转后的供体状态还能唤醒受体 18% 的“暗记忆”，即权重里有、但原本回忆不出来的事实。</p>
+<p class="src"><a href="https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key">Stanford Hazy Research</a></p>
+</li>
+<li>
+<h3><a href="https://github.com/haschka/qe">补入：qe 是为单机手写的 Qwen3.8-Flash-Next CPU 推理引擎，解码约为 llama.cpp 的两倍</a></h3>
+<p class="why">补入（原发布于 2026-12-05）。qe 不是 llama.cpp 的分支，也没有链接 libggml，而是为单台 Intel Core Ultra 7 265（128 GB DDR5、无 GPU）手写的 Qwen3.8-Flash-Next CPU 推理引擎，GGUF 读取、量化核、路由、注意力 indexer、草稿头和视觉塔都在同一棵源码树里。在该机器上、同一份权重、一次只驻留一个进程时，作者测到：512 token 批次的预填充为 87–93 tok/s，约是 llama.cpp 的 1.7–1.8 倍；贪心解码为 15.3–15.6 tok/s，约是 llama.cpp 7.65 tok/s 的 2.0 倍；640×480 图像编码约 2.1 倍。加速主要来自按这颗 8 个 P 核 + 12 个 E 核的实测来调度，而不是可移植的通用模型：用原子游标而不是均分切片来发活，避免解码一步里约三分之一时间耗在等待最慢的 E 核；启动时把 87.25 GiB 权重量入内存并 mlock，解码一步不再读磁盘；并把稠密矩阵在加载时重量化到更适合该机总线的布局。作者强调这些数字只对这台机器成立，并提供了分阶段计时和对照工具。</p>
+<p class="src"><a href="https://github.com/haschka/qe">qe</a></p>
+</li>
+<li>
+<h3><a href="https://pytorch.org/blog/tlx-ops-bridging-kernel-research-and-real-world-performance/">补入：PyTorch 发布 TLX.ops，把架构专用核收成可复用算子，GEMM 最高约 1.4 倍于厂商库</a></h3>
+<p class="why">补入（原发布于 2026-12-01）。这和 12 月 2 日已报过的 TorchTLX（把 TLX 核接到 TorchInductor）不是同一件事。TLX.ops 是一套可直接调用的内核目录，覆盖 GEMM（含低精度和 grouped）、注意力、MoE、归一化和融合算子，用法类似 from triton.tlx.ops import mm。它按真实工作负载的形状列表做正确性、性能和编译期校验；文中展示的 GEMM 最高约比 cuBLAS / hipBLASLt 快 1.4 倍，并分别讲解了 Blackwell 上 tcgen05 / TMEM 异步交接与 CLC 调度、多 CTA 协作，以及为输出 tile 少于 SM、且 K 很大的形状准备的确定性 Split-K。面向内核工程师、调用方，以及后续的写核智能体。</p>
+<p class="src"><a href="https://pytorch.org/blog/tlx-ops-bridging-kernel-research-and-real-world-performance/">PyTorch</a></p>
+</li>
+</ol>
+</section>
+<section class="group"><h2><span class="pill p2">P2 知晓即可</span></h2>
+<ol class="items">
+<li>
+<h3><a href="https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090">补入：Axel Engine 演示在一块 RTX 4090 上以原精度服务未修改的 748B DeepSeek-V4.1-Flash</a></h3>
+<p class="why">补入（原发布于 2026-12-03）。Axel Labs 用尚未广泛提供的 Axel Engine，在单台机器、一块在用的 24 GB RTX 4090 和一颗 AMD EPYC 9534 上，加载官方发布的未再量化 FP8 + MXFP4 权重（发行包 510.3 GB，进程常驻主机内存 468.1 GiB，无 swap），服务完整的 748B DeepSeek-V4.1-Flash。一次长 SVG 生成产出 6,862 个 token，耗时 91.61 秒，解码约 78.76 tok/s，含 4.50 秒首 token 的端到端约 74.91 tok/s；同一机器上 18 条较短请求（256 token 输出上限）的合计解码平均为 42.81 tok/s。另一次在约 128K token 日志里抽取三个字段、并打开 thinking 时，首 token 约 196.90 秒。这是专有引擎的演示，不是可直接使用的开源发布。</p>
+<p class="src"><a href="https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090">Axel Labs</a></p>
+</li>
+<li>
+<h3><a href="https://mistral.ai/news/content-authenticity/">补入：Mistral 在产品中上线生成内容标记与检测，采用水印和 C2PA 元数据</a></h3>
+<p class="why">补入（原发布于 2026-12-02）。Mistral 在推理层提供生成内容标记和检测：一是把不可感知、可机检的水印写入内容本身，二是按 C2PA 规范为文件输出添加带数字签名和时间戳的元数据。Vibe 对托管的 Mistral 及第三方模型默认开启（OCR 和语音转写除外）；Studio 与 API 可在推理时选择开关，便于下游使用自有方案。同时提供检测 API 和公开验证页面。</p>
+<p class="src"><a href="https://mistral.ai/news/content-authenticity/">Mistral AI</a></p>
+</li>
+</ol>
+</section>
+    <footer class="colophon">共用模板 v1 · 请勿改版 · 生成于 2026-12-07 08:13（上海时间）</footer>
+  </article>
+</body>
+</html>

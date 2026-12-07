@@ -1,0 +1,55 @@
+{
+  "briefing_name": "AI早报",
+  "date": "2026-12-07",
+  "window": "2026-12-06 08:00 – 2026-12-07 08:00（上海时间）",
+  "lede": "过去 24 小时没有新的旗舰模型或 API 发布。最值得看的是一份 LLM 蜜罐报告：对伪装成未鉴权 LiteLLM / vLLM / Ollama 的节点，四周内记录到 42.6 万次请求。另外补入斯坦福 Hazy Research 的表征迁移实验，以及专为单机打磨的 CPU 推理引擎 qe。",
+  "empty": false,
+  "sections": [
+    {
+      "level": "P1",
+      "items": [
+        {
+          "title": "LLM 蜜罐四周记录 42.6 万次请求：多数是盘点，模型替换和管理接口滥用值得留意",
+          "why": "安全公司 Vectoral 在公网部署了 14 台伪装成未鉴权 LiteLLM、vLLM 和 Ollama 的诱饵节点，四周内记录到 426,832 次请求，来自 11,312 个地址；首次恶意请求在 5 小时内到达，一周后每天约 700–1,000 个不同 IP。约 76.5% 的请求是列模型、查版本和健康检查等盘点；7.5% 在找 .env、.git/config 和云凭证；6.4% 是针对 WordPress、Fortinet 或 /etc/passwd 等其他软件的利用；约 5.8% 是未授权的模型调用，1.8% 是越狱或提示词提取（约 33 个 IP），另有 2,161 次请求在探测内部 MCP 或智能体工具服务。Ollama 的创建、复制、删除和下载等管理接口在无鉴权时被实际调用：约 40 次请求试图用 /etc/shadow 等系统文件“创建模型”，还有请求利用下载接口扫描内网。作者认为较新的一类攻击是试图替换正在服务的模型，从而改写工具调用。结论是：这三类推理服务如果对公网开放且没有鉴权，扫描器会在数分钟内找到它们。",
+          "url": "https://vectoral.com/blog/llm-honeypot-network",
+          "source": "Vectoral"
+        },
+        {
+          "title": "补入：斯坦福 Hazy Research 用一次旋转和全局缩放，即可让一个 LLM 使用另一个的表征",
+          "why": "补入（原发布于 2026-11-25）。斯坦福 Hazy Research 验证柏拉图表征假说时发现：不必做梯度下降，只用闭式拟合的旋转（含反射和不同隐层维度之间的半正交映射）加上一次全局缩放，就能让一个 LLM 使用另一个 LLM 的隐状态。实验覆盖 8 个系列、12 个 1.5B–27B 的基础模型、20 个模型对，在事实回忆上把供体在主语处的 key 映射后替换受体对应位置的 key。该映射的迁移准确率中位数为 41%（范围 34%–46%），而把受体自己的另一个事实 key 换进去（self-swap）为 55%，相当于保留了 self-swap 的中位 73%。岭回归、MLP 等更灵活的映射很少明显更好；旋转可以链式传递（A→B→C 保留直连 A→C 中位 99% 的准确率），只用每个模型 256 个主成分仍能保留中位 74%。旋转后的供体状态还能唤醒受体 18% 的“暗记忆”，即权重里有、但原本回忆不出来的事实。",
+          "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+          "source": "Stanford Hazy Research"
+        },
+        {
+          "title": "补入：qe 是为单机手写的 Qwen3.8-Flash-Next CPU 推理引擎，解码约为 llama.cpp 的两倍",
+          "why": "补入（原发布于 2026-12-05）。qe 不是 llama.cpp 的分支，也没有链接 libggml，而是为单台 Intel Core Ultra 7 265（128 GB DDR5、无 GPU）手写的 Qwen3.8-Flash-Next CPU 推理引擎，GGUF 读取、量化核、路由、注意力 indexer、草稿头和视觉塔都在同一棵源码树里。在该机器上、同一份权重、一次只驻留一个进程时，作者测到：512 token 批次的预填充为 87–93 tok/s，约是 llama.cpp 的 1.7–1.8 倍；贪心解码为 15.3–15.6 tok/s，约是 llama.cpp 7.65 tok/s 的 2.0 倍；640×480 图像编码约 2.1 倍。加速主要来自按这颗 8 个 P 核 + 12 个 E 核的实测来调度，而不是可移植的通用模型：用原子游标而不是均分切片来发活，避免解码一步里约三分之一时间耗在等待最慢的 E 核；启动时把 87.25 GiB 权重量入内存并 mlock，解码一步不再读磁盘；并把稠密矩阵在加载时重量化到更适合该机总线的布局。作者强调这些数字只对这台机器成立，并提供了分阶段计时和对照工具。",
+          "url": "https://github.com/haschka/qe",
+          "source": "qe"
+        },
+        {
+          "title": "补入：PyTorch 发布 TLX.ops，把架构专用核收成可复用算子，GEMM 最高约 1.4 倍于厂商库",
+          "why": "补入（原发布于 2026-12-01）。这和 12 月 2 日已报过的 TorchTLX（把 TLX 核接到 TorchInductor）不是同一件事。TLX.ops 是一套可直接调用的内核目录，覆盖 GEMM（含低精度和 grouped）、注意力、MoE、归一化和融合算子，用法类似 from triton.tlx.ops import mm。它按真实工作负载的形状列表做正确性、性能和编译期校验；文中展示的 GEMM 最高约比 cuBLAS / hipBLASLt 快 1.4 倍，并分别讲解了 Blackwell 上 tcgen05 / TMEM 异步交接与 CLC 调度、多 CTA 协作，以及为输出 tile 少于 SM、且 K 很大的形状准备的确定性 Split-K。面向内核工程师、调用方，以及后续的写核智能体。",
+          "url": "https://pytorch.org/blog/tlx-ops-bridging-kernel-research-and-real-world-performance/",
+          "source": "PyTorch"
+        }
+      ]
+    },
+    {
+      "level": "P2",
+      "items": [
+        {
+          "title": "补入：Axel Engine 演示在一块 RTX 4090 上以原精度服务未修改的 748B DeepSeek-V4.1-Flash",
+          "why": "补入（原发布于 2026-12-03）。Axel Labs 用尚未广泛提供的 Axel Engine，在单台机器、一块在用的 24 GB RTX 4090 和一颗 AMD EPYC 9534 上，加载官方发布的未再量化 FP8 + MXFP4 权重（发行包 510.3 GB，进程常驻主机内存 468.1 GiB，无 swap），服务完整的 748B DeepSeek-V4.1-Flash。一次长 SVG 生成产出 6,862 个 token，耗时 91.61 秒，解码约 78.76 tok/s，含 4.50 秒首 token 的端到端约 74.91 tok/s；同一机器上 18 条较短请求（256 token 输出上限）的合计解码平均为 42.81 tok/s。另一次在约 128K token 日志里抽取三个字段、并打开 thinking 时，首 token 约 196.90 秒。这是专有引擎的演示，不是可直接使用的开源发布。",
+          "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+          "source": "Axel Labs"
+        },
+        {
+          "title": "补入：Mistral 在产品中上线生成内容标记与检测，采用水印和 C2PA 元数据",
+          "why": "补入（原发布于 2026-12-02）。Mistral 在推理层提供生成内容标记和检测：一是把不可感知、可机检的水印写入内容本身，二是按 C2PA 规范为文件输出添加带数字签名和时间戳的元数据。Vibe 对托管的 Mistral 及第三方模型默认开启（OCR 和语音转写除外）；Studio 与 API 可在推理时选择开关，便于下游使用自有方案。同时提供检测 API 和公开验证页面。",
+          "url": "https://mistral.ai/news/content-authenticity/",
+          "source": "Mistral AI"
+        }
+      ]
+    }
+  ]
+}
