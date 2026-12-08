@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EDA早报 · 2026-12-08</title>
+  <style>
+    :root {
+      --bg: #efebe3;
+      --paper: #fffcf7;
+      --ink: #1b1814;
+      --muted: #6d675c;
+      --line: #e4ddd0;
+      --accent: #9c3b16;
+      --p0: #9c3b16;
+      --p0-bg: #f8ebe4;
+      --p1: #215246;
+      --p1-bg: #e7f0ec;
+      --p2: #5c574e;
+      --p2-bg: #eeebe4;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "Source Han Sans SC", "Noto Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "WenQuanYi Micro Hei", sans-serif;
+      font-size: 16px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    .sheet {
+      max-width: 720px;
+      margin: 32px auto;
+      background: var(--paper);
+      padding: 40px 40px 32px;
+      border-radius: 6px;
+      box-shadow: 0 1px 2px rgba(27, 24, 20, 0.04), 0 12px 32px rgba(27, 24, 20, 0.06);
+    }
+    header.mast {
+      border-bottom: 2px solid var(--ink);
+      padding-bottom: 20px;
+      margin-bottom: 28px;
+    }
+    .kicker {
+      margin: 0 0 8px;
+      font-size: 11px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 600;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      line-height: 1.2;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+    .meta {
+      margin: 0;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .lede {
+      margin: 0 0 32px;
+      font-size: 18px;
+      line-height: 1.7;
+    }
+    section.group { margin: 0 0 32px; }
+    section.group h2 {
+      margin: 0 0 14px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .pill {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 999px;
+      letter-spacing: 0.06em;
+    }
+    .pill.p0 { color: var(--p0); background: var(--p0-bg); }
+    .pill.p1 { color: var(--p1); background: var(--p1-bg); }
+    .pill.p2 { color: var(--p2); background: var(--p2-bg); }
+    ol.items {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    ol.items li {
+      padding: 14px 0;
+      border-top: 1px solid var(--line);
+    }
+    ol.items li:last-child { padding-bottom: 0; }
+    ol.items h3 {
+      margin: 0 0 6px;
+      font-size: 17px;
+      font-weight: 650;
+      line-height: 1.4;
+    }
+    ol.items h3 a {
+      color: var(--ink);
+      text-decoration: none;
+    }
+    ol.items h3 a:hover { color: var(--accent); }
+    .why { margin: 0 0 8px; color: var(--ink); }
+    .src { margin: 0; font-size: 13px; }
+    .src a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
+    .empty {
+      padding: 20px 0 8px;
+      color: var(--muted);
+      font-size: 16px;
+    }
+    .source-updates {
+      margin: 8px 0 28px;
+      padding: 14px 16px;
+      background: #f3efe6;
+      border-left: 3px solid var(--ink);
+      font-size: 14px;
+    }
+    .source-updates .label {
+      display: block;
+      font-size: 11px;
+      letter-spacing: 0.12em;
+      color: var(--muted);
+      margin-bottom: 6px;
+      font-weight: 600;
+    }
+    footer.colophon {
+      border-top: 1px solid var(--line);
+      margin-top: 12px;
+      padding-top: 16px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+    @media (max-width: 640px) {
+      .sheet { margin: 0; padding: 28px 20px 24px; border-radius: 0; box-shadow: none; }
+      h1 { font-size: 24px; }
+      .lede { font-size: 17px; }
+    }
+    @media print {
+      body { background: #fff; }
+      .sheet { margin: 0; padding: 0; box-shadow: none; max-width: none; }
+    }
+  </style>
+</head>
+<body>
+  <article class="sheet">
+    <header class="mast">
+      <p class="kicker">工作日早报</p>
+      <h1>EDA早报</h1>
+      <p class="meta">2026年12月8日 星期二 · 2026-12-07 08:00 – 2026-12-08 08:00（上海时间）</p>
+    </header>
+    <p class="lede">过去 24 小时没有达到收录门槛的新行业或工具动态。补入一篇 12 月 4 日发布的论文 AION：在开源 IHP SG13G2 130 nm 流程里，大模型只负责把设计专用标准单元写成版图生成器，是否收录只由开源 DRC、LVS 和可布线性检查决定。</p>
+<section class="group"><h2><span class="pill p1">P1 建议看</span></h2>
+<ol class="items">
+<li>
+<h3><a href="https://arxiv.org/abs/2612.07261">AION：大模型只画设计专用标准单元，是否收录由开源 DRC/LVS 决定</a></h3>
+<p class="why">补入（原发布 2026-12-04；今日扫描首次进入候选）。EPFL 提出 AION（AI-Optimized Netlist-to-Layout），一条完全开源的 RTL-to-GDS 流程，用来按目标设计扩展开放 IHP SG13G2 130 nm PDK 的标准单元库。该 PDK 只有 84 个单元、49 种功能，通用库往往要把一个复杂门拆成一串普通单元。流程先用 PDK 单元综合；功能驱动步骤按网表中的布尔函数排序，补上库里缺少或映射不好的函数并重新综合，让映射器决定新单元用在哪里；模式驱动步骤再挖掘映射后网表里反复出现的单元簇，用合并单元替换，并用 kepler-formal 证明改写前后等价。后一步绕过映射器，因此可以加入映射器选不中的多输入多输出单元。新单元的版图不直接画多边形，而是让大模型基于 KLayout Python 接口、用正确构造的原语写一个短的 Python 生成器。智能体只能改这一个文件；是否接受只看宿主机运行的 DRC、LVS 和可布线性检查，不采信模型对自己工作的陈述。通过后的单元由 Magic 提取寄生、ngspice 表征为多角 NLDM Liberty，并与它所替代的 PDK 单元比较；之后整条流程可以不再调用模型而重跑。论文称，在有日志的运行中，Claude Opus 5.5 画出的每个单元都在循环第一轮通过验证，中位数 5.7 分钟、每单元约 3.2 万输出 token，按 API 标价约 1.31 美元；所试的开源权重模型（Kimi-K2.7-Code、Qwen3.5-397B-A17B、gpt-oss-120b）没有画出一个 DRC 且 LVS 干净的单元。一个双精度 posit ALU 被做到 Tiny Tapeout 的 IHP tile，2026 年 9 月送交流片：相对同一 die 上仅用 PDK 单元的基线，标准单元面积下降 8.37%，布线后线长下降 11.50%，且签核干净。在 CVE2 RISC-V 核和 SHA-256 核上，标准单元面积分别下降 4.64% 和 4.68%，线长分别下降 5.25% 和 9.93%。作者说明，时序和功耗上的改善要等新单元的表征得到验证后再量化。流程、智能体配置（提示、技能说明和钩子）和标准单元工具开源于 https://github.com/esl-epfl/aion_framework 。数字来自论文自述，需独立核实。</p>
+<p class="src"><a href="https://arxiv.org/abs/2612.07261">arXiv</a></p>
+</li>
+</ol>
+</section>
+<aside class="source-updates"><span class="label">信源变更</span>今日 39 个源全部扫描成功。日常窗口 7 条均未达收录门槛：LibreLane 3.1.0rc1 仍是 3.1.0 的候选版本，相对此前已筛过的开发预发布，可见变更以 lint 工具切换、STA 报告最高时钟频率、ECO 二极管和 IO 引脚厚度等增量为主；Semiconductor Engineering《What Happened To High-Level Synthesis?》是 HLS 兴衰与 AI 的评论，没有新方法或产品；EE Times 的 PCB 信号与电源完整性工作流是 Cadence 署名、需填表才能阅读的设计指南；Siemens Verification Horizons 是对 Harry Foster 标准工作的颁奖回顾，文中提到的 IEEE Std 3537（3Dblox）已于 2026-11-04 获批，超出 30 天补扫窗口；SemiWiki 的 Microelectronics US 是会议推广；Expedera 谈投机解码属于 AI 芯片架构，Indium 镓基合金属于热界面材料，均不涉及 EDA 工具或流程。补扫 211 条中，205 条已在此前候选中出现并已筛选过，今日不再重复写入；其余 6 条为今日首次进入候选，筛选后只补入 AION。未写入的首次候选是 RRAM-in-HBM 推理架构、神经 ODE 安全验证、存内计算激活采样、FPGA 电源网络隐蔽信道，以及逻辑哲学，均不改变 EDA 工具或流程。AION 仓库 https://github.com/esl-epfl/aion_framework 可访问，但没有 GitHub Releases，未加入扫描名单。今日无新增或停用信源。</aside>
+    <footer class="colophon">共用模板 v1 · 请勿改版 · 生成于 2026-12-08 08:16（上海时间）</footer>
+  </article>
+</body>
+</html>
