@@ -1,0 +1,55 @@
+{
+  "briefing_name": "AI早报",
+  "date": "2026-12-09",
+  "window": "2026-12-08 08:00 – 2026-12-09 08:00（上海时间）",
+  "lede": "过去 24 小时最值得看的是 vLLM 发布 v0.35.0：发布镜像默认从 Python 3.12 升到 3.14、默认 CUDA 从 13.0 升到 13.2.1，接入 Kimi K3.1 Pro、腾讯 HY4 等模型，并移除了 Mamba1 和 lm-format-enforcer 等。同一窗口里，Google 发布更强调分层编辑的图像模型 Nano Banana 3，Ai2 发布面向科学论文和专利检索的嵌入模型 SPECTER3；Hugging Face 将在今天 17:00（上海时间）轮换 Git、Spaces 和 Jobs 的 SSH 主机密钥。另外补入 12 月 7 日的 vLLM sleep 博文：共置强化学习里，推理进程休眠后留在 GPU 上的显存从 16,730 MiB 降到 3 MiB。",
+  "empty": false,
+  "sections": [
+    {
+      "level": "P0",
+      "items": [
+        {
+          "title": "vLLM 发布 v0.35.0：默认 Python 3.14 与 CUDA 13.2，并有多项移除",
+          "why": "GitHub 发布时间为 2026-12-08 19:07（上海时间）。发布说明写这一版有 1,709 个提交、571 位贡献者。新模型方面，Kimi K3.1 Pro 可在 NVIDIA Blackwell 和 AMD MI355X 上端到端服务，覆盖专用 decode、DCP、预填充/解码分离和 GQA DSpark 草稿；腾讯 HY4 与 HY4 Flash 支持文本和多模态，以及检查点原生的 DFly 推测解码和 ROCm MI355X；Thinking Machines Inkling 2 Small（594B 总参数 / 17B 激活，最长 100 万 token 上下文）和 Inkling 2 Mini 扩展到 Blackwell、Hopper、Ada、Ampere 和 Rubin；另有 NVIDIA Nemotron Shortcut、Nemotron Labs Diffusion 3B/8B，以及 DeepSeek-V4.1 在 A100（SM80）和 H100（SM90）上的支持。运行时方面，CUDA、ROCm、XPU、CPU 的发布 Docker 镜像默认从 Python 3.12 升到 Python 3.14；默认 CUDA 构建从 13.0 升到 13.2.1，并带 FlashInfer 0.7.6.post1；ROCm 发布镜像和 wheel 升到 ROCm 10.1。破坏性变更包括：移除 Mamba1 模型与核、lm-format-enforcer 结构化输出后端，以及 --mamba-cache-mode、--log-config-file 和 --disable-cascade-attn；移除 DBRX、TeleChat2/3、TeleFLM、OpenPangu-VL 和 JinaEmbeddingsV5Model；embedding/lm_head LoRA 改为需显式开启。legacy grpc_server、api_server、run_batch 和 TorchAO 量化后端标为弃用，计划在 v0.37.0 删除。发布说明还写有 24 个安全相关 PR，其中包括修复鉴权中间件的 --root-path 绕过。",
+          "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
+          "source": "vLLM"
+        }
+      ]
+    },
+    {
+      "level": "P1",
+      "items": [
+        {
+          "title": "Google 发布 Nano Banana 3：可按物体拆图层、输出透明背景和 SVG",
+          "why": "Google DeepMind 发布 Nano Banana 3（页面时间为 2026-12-08 17:00 UTC，即上海时间 12 月 9 日 01:00），定位为更强调精确编辑的图像模型，已在 Gemini 应用、Google AI Studio 和 Gemini API 付费档开放。新能力包括：用点击、涂鸦或文字提示按像素边界隔离单个物体，其余画面不动；把平面图拆成背景、物体和文字图层，并补上被遮挡的部分；用指定 hex 色值重上色，或按字体名改文字；生成透明背景。API 或 Google Flow 可请求 SVG，使文字和部分场景效果可以继续编辑。官方还称多轮编辑和跨场景的主体一致性更好，原生输出 1K 和 2K，可放大到 4K 和 8K。每张由该模型生成或编辑的图带 SynthID 水印和 C2PA Content Credentials。博文没有给出结构、训练细节或对照评测数字。",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+          "source": "Google"
+        },
+        {
+          "title": "Ai2 发布 SPECTER3：科学论文与专利检索嵌入，全文最长 32,000 token",
+          "why": "Ai2 发布 SPECTER3 嵌入模型族和评测集 SPECTER-Bench，面向科学论文和专利检索。四档分别从现成嵌入模型微调：SPECTER3-small 和 SPECTER3-base 来自 Microsoft 的 270M 与 0.6B Harrier，SPECTER3-large 来自 Octen-Embedding-4B，SPECTER3-late 来自 Perplexity 的 pplx-embed-v2-late-0.6b，后者用 late interaction，按 token 比较向量。相对 SPECTER2 最多 512 token，SPECTER3 可读最长 32,000 token 的全文；SPECTER2 用任务适配器切换表示，SPECTER3 改用任务指令。训练采用 InfoNCE 对比学习、按任务的提示，以及对 reranker zerank-2 的蒸馏，并用交叉编码器过滤可能其实相关的假负例。SPECTER-Bench 含 11 个训练任务、28 个开发集和 54 个测试集。54 个测试集的排序上，SPECTER3-base 平均 nDCG@10 为 0.828，SPECTER2 为 0.721，起始模型 Harrier-0.6B 为 0.792。48 个足够大的测试集上做全库检索时，SPECTER3-base 平均 Recall@100 为 82.4%，SPECTER2 为 67.1%，Harrier-0.6B 为 79.6%；SPECTER3-large 为 83.8%，是文中嵌入模型里最高的。截断到 256 维时，各 SPECTER3 模型在排序上仍高于同尺寸、未做这次微调的起始模型。",
+          "url": "https://huggingface.co/blog/allenai/specter3",
+          "source": "Hugging Face"
+        },
+        {
+          "title": "Hugging Face 将于今天 17:00（上海时间）轮换 SSH 主机密钥，并加入后量子主机密钥",
+          "why": "Hugging Face 在 12 月 8 日的说明里写：2026 年 12 月 9 日 09:00 UTC，也就是上海时间 17:00，轮换 hf.co（Git over SSH）、ssh.hf.space（Spaces）和 ssh.hf.jobs（Jobs）的主机密钥，新密钥组包含后量子主机密钥。受影响的是用 SSH 连接 Hub 的本机和 CI：git remote 以 git@hf.co: 开头的需要处理；HTTPS 和 token 不受影响。同一时刻，这三个端点拒绝 SHA-1 的 RSA 签名（ssh-rsa）。OpenSSH 7.2（2016）起的客户端用 SHA-2 签 RSA，不受影响；只有更老的客户端，或总是用 SHA-1 签名的库，会受影响。DSA（ssh-dss）不再接受。服务器提供混合后量子密钥交换 mlkem768x25519-sha256（自 12 月 3 日），自 12 月 7 日可在账户中添加 ssh-mldsa44-ed25519 用户密钥。轮换之后，下一次经 SSH 的 git pull 或 git push，或下一次连到 Space、Job，会提示 REMOTE HOST IDENTIFICATION HAS CHANGED。若 CI 钉了主机密钥，应在轮换前把新旧 known_hosts 条目都放上。服务器不支持 OpenSSH 的 UpdateHostKeys，客户端不会自行换成新密钥。",
+          "url": "https://huggingface.co/blog/ssh-post-quantum",
+          "source": "Hugging Face"
+        },
+        {
+          "title": "补入：vLLM sleep 把共置强化学习里休眠后占用的显存从 16,730 MiB 降到 3 MiB",
+          "why": "补入（原发布于 2026-12-07）。在共置强化学习里，vLLM 在两次 rollout 之间休眠，好让训练进程使用 GPU；休眠时它留在 GPU 上的显存，训练就拿不到。vLLM 与 NVIDIA、阿里云在 DeepSeek-V4.1-Flash、DP4EP4、一台 GB300 节点（驱动 610）上，把 level-1 sleep 时最忙 GPU 上的占用从 16,730 MiB 降到 3 MiB。level 1 把权重备份在主机内存，并丢掉 KV cache。第一步去掉 API server 创建的 CUDA context，并用 cudaHostAlloc 分配主机侧权重备份，降到 4,887 MiB。第二步用 CUDA 驱动的进程 checkpoint，把 worker 剩下的 GPU 内存拷到主机，之后按原地址放回，已捕获的 CUDA graph 可以继续用；指向其他进程、GPU 或 NIC 的链接必须先释放，恢复后再重建。此后 nvidia-smi 显示 3 MiB，但没有进程占用它，那是驱动里 UVM 的状态。部分 GPU 还会多出约 128 MiB 的 UVM 残留，文中用 pinned staging、NUMA 绑定，以及加载 nvidia_uvm 时设置 uvm_disable_sam_migration=1 来去掉。同一组四张 GPU 上，用 FSDP2 训练一个 46B 稠密模型时，vLLM 休眠占用降到 12.6 GiB 或更少后，micro-batch 可以从 1 提到 2，吞吐高 6–7%；再往下释放，增加不到 1%。首次周期之后，sleep 为 3–6 秒，wake 为 4–7 秒，准确率不变。需要注意：main 上已合入的 checkpoint executor 只覆盖单节点张量并行，并且要关掉 custom all-reduce；文中 DP+EP 和跨节点的结果依赖尚未全部合并的分支补丁和 NCCL 补丁。",
+          "url": "https://vllm.ai/blog/2026-12-07-sleep-whole-gpu",
+          "source": "vLLM"
+        },
+        {
+          "title": "LoopMax：为循环 Transformer 做推测解码，平均加速 9.9 倍",
+          "why": "循环 Transformer 反复使用同一叠 Transformer block，解码延迟高于参数量相近的普通 Transformer。LoopMax 复用目标模型自己的预训练权重和最终循环的前缀 KV cache，在较浅的深度上并行起草多个 token，并在循环深度之间做推测验证，使一次全深度验证可以覆盖多个草稿块。在三个循环 Transformer、七个基准上，相对自回归解码平均加速 9.9 倍，加速幅度是 DFlash 的 1.9 倍、LoopSpec 的 2.8 倍；平均接受长度超过 16 个 token，分别是 DFlash 和 LoopSpec 的 2.8 倍和 3.5 倍。",
+          "url": "https://huggingface.co/papers/2612.11533",
+          "source": "Hugging Face Papers"
+        }
+      ]
+    }
+  ]
+}
