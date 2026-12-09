@@ -1,0 +1,33 @@
+{
+  "briefing_name": "EDA早报",
+  "date": "2026-12-09",
+  "window": "2026-12-08 08:00 – 2026-12-09 08:00（上海时间）",
+  "lede": "过去 24 小时值得看的是开源 SystemVerilog 编译器 svlang 0.8.0：补上源码位置、多编译单元工作区和语义层，并让 SV-RNM / nettype 前端对齐。另补入两篇此前漏报的论文：DualSize 用单张消费级 GPU 做布局后的门尺寸调整、阈值电压分配和缓冲插入；另一篇实测表明，开源 RTL-to-GDS 在输入固定时可以复现，但改种子、信号名或模块顺序这类等价扰动，就能让有效时钟周期波动到与文献里常见改进同一量级。",
+  "empty": false,
+  "sections": [
+    {
+      "level": "P1",
+      "items": [
+        {
+          "title": "svlang 0.8.0：补上源码位置、多编译单元工作区与 SV-RNM / nettype 前端",
+          "why": "开源 SystemVerilog 编译器 svlang 发布 0.8.0（GitHub 发布时间 2026-12-08 14:34，上海时间）。项目 changelog 把这次写成 SDK 限制收口：在声明、语句和表达式上增加 AST SourceSpan；加入 filelist 解析（-f、-F、+incdir+、+define+ 等）和 CompilationGraph，以及挂在 AnalysisHost 上的多编译单元 WorkspaceDriver；新增 sv::sema 层，处理包与类体 import、interface class / implements、extern 方法和调用绑定。同一版本还为 C++23 的 svlang-sdk 补上 SV-RNM 与 nettype 前端，包括 nettype ... with <resolve_fn>、interconnect、wreal、shortreal，以及实数数学常量折叠。对要在编译器前端上做检查、语言服务，或接入实数建模的工具开发者，这些是可直接依赖的前端能力。GitHub 发布说明本身几乎只有对比链接，上述内容来自仓库 CHANGELOG 的 0.8.0 一节（该节标注日期 2026-12-07）。",
+          "url": "https://github.com/mayurkubavat/svlang/releases/tag/v0.8.0",
+          "source": "GitHub"
+        },
+        {
+          "title": "DualSize：单卡 GPU 批量做布局后尺寸调整与缓冲插入，竞赛综合得分与 ISPD 2026 第一名持平",
+          "why": "补入（原发布 2026-12-07；今日扫描首次进入候选）。布局后的缓冲插入、门尺寸调整和多阈值电压分配，仍常常是物理综合里的慢 CPU 循环。在 ISPD 2026 的八个公开 ASAP7 基准上（约 1.46 万到 138 万输入实例，含软阻塞和 37 到 220 个 SRAM 宏），OpenROAD Resizer 与前三名竞赛程序合计运行 1.59 到 4.44 小时。DualSize 把布局后的尺寸调整和多 Vth 分配写成可在 GPU 上按拓扑层级批量执行的连续原对偶拉格朗日松弛，并配合感知 SDC 的缓冲插入和 C++17 站点合法化器。它只索引 ASAP7 的 378 个组合 NLDM 模板，使最多约 151 万个缓冲后实例能放进一张 24 GiB RTX 4090。输出用未改动的 ISPD 2026 OpenROAD 全局布线和 5/5 形式等价脚本检查。作者称，八个公开设计的平均竞赛得分 111.48，用时 377.4 秒，对照第一名 IRISLab 的 111.47 和 15,989.7 秒；但该竞赛得分含运行时间项。去掉运行时间项后，IRISLab 的纯质量仍领先（112.68 对 110.81）。两个百万门、宏密集的设计仍有残余电容或摆率违例，四个未公开的隐藏竞赛设计没有测试。代码与验证日志以 MIT 许可发布于 https://github.com/krisselberg/DualSize 。数字来自论文自述，需独立核实。",
+          "url": "https://arxiv.org/abs/2612.10129",
+          "source": "arXiv"
+        },
+        {
+          "title": "开源 RTL-to-GDS 可复现但不稳健：等价输入扰动就能让有效时钟周期波动到 8.7%",
+          "why": "补入（原发布 2026-12-06；今日扫描首次进入候选）。开源 RTL-to-GDS 流程（OpenROAD-flow-scripts 与 LibreLane）常被用来比较物理设计方法，研究者往往假定：固定工具版本、PDK、RTL、约束、配置和种子，单次运行就可以当作可复现结果。这篇实证研究用两条流程、五个 PDK（SKY130、NanGate45、ASAP7、GF180MCU、IHP SG13G2）和四个主设计，约 1,900 次运行检验这个假定。在所测配置里，一次只改一个隐藏因素（重复运行、进程状态、线程数、工具构建、CPU）没有改变指标。但保持设计语义不变的等价输入——新种子、新信号名、新模块顺序——在 11 次一组的运行里，可把有效时钟周期推动最多 8.7%（罕见种子下到 32%），布线后线长最多 47%。在 21 个 ORFS 用例中有 18 个，这种噪声至少不小于目标时钟 2% 的变化，靠近裕量时足以改变时序通过或失败。一个什么都不改、只保留 10 次等价运行中最好结果的“空调节器”，也能得到最多 5.1% 的表观时钟改进。作者检查的 28 个已发表结果里，有 7 个无法与这种噪声区分。结论是：固定种子给出可复现的一次结果，但不给出可靠的方法比较；增益应和该用例的噪声一起报告，并与等价运行做成对比较。框架以 MIT 许可开源于 https://github.com/soclab-polimi/open-eda-repro ，全部运行数据在 https://doi.org/10.5281/zenodo.24771993 。数字来自论文自述，需独立核实。",
+          "url": "https://arxiv.org/abs/2612.09567",
+          "source": "arXiv"
+        }
+      ]
+    }
+  ],
+  "source_updates": "今日 39 个源全部扫描成功。早先扫描中 Surelog、GHDL、svlang 的 GitHub Releases 因 API 速率限制失败，重跑后已补上。日常窗口 11 条：收录 svlang 0.8.0。其余未达门槛：Synopsys 第四季度及 2026 财年业绩是财务披露，没有新的工具能力；PQShield 的 PQInsight 是企业后量子迁移评估平台；Keysight 有机中介层能否通过 32 GT/s UCIe 是网络研讨会推广；Semiconductor Engineering 的检测计量、X 射线计量、光子学量产测试、制造多模态分析，以及 PDF Solutions Exensio Aurora，属于制造与测试数据分析；《Beyond the Silicon Age》是制造方式评论；《Agentic AI Accelerates Test And Data Analytics》是测试会议观点综述，没有新的 DFT 或 ATPG 产品与方法。补扫 220 条中，201 条已在此前候选中出现并已筛选过，今日不再重复写入；其余 19 条为今日首次进入候选，筛选后补入 DualSize 与开源 RTL-to-GDS 可复现性论文。未写入的首次候选包括：四次综合尝试里用面积和延迟反馈选择配方（相对固定配方组合的增益区间不确定）、EvoSVA 与 HierAssert 的断言生成、LibEnc 标准单元编码器、MFL-HLS 的多保真 QoR 预测、面向大网表的 GNN 逆向、SiliconEye 多模态基准、SiliconCoder、ThermoAgent 三维布图、hls4ml 的片上训练扩展，以及若干与 EDA 工具无关的推理加速和材料计算论文。今日无新增或停用信源。"
+}
