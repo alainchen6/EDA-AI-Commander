@@ -1,0 +1,49 @@
+{
+  "briefing_name": "AI早报",
+  "date": "2026-12-10",
+  "window": "2026-12-09 08:00 – 2026-12-10 08:00（上海时间）",
+  "lede": "过去 24 小时没有新的旗舰模型或 API 发布。最值得看的是 AmphionLive：开源全双工语音交互智能体，代码和权重为 Apache 2.0，同时放出 55,800 小时双通道多语对话数据，以及可接到 Claude Code、Codex CLI、Pi 和 DeepSeek Harness 的语音 harness。同一窗口里，Hugging Face 发布 recall-eval，用真实编程智能体会话衡量记忆工具能否找回答案；Dharma-AI 写了一套跑在单台 GB10 上的本地网关，按页判断内容能否外发，并用影子 LoRA 做持续学习。",
+  "empty": false,
+  "sections": [
+    {
+      "level": "P1",
+      "items": [
+        {
+          "title": "AmphionLive 开源全双工语音交互智能体：数据、0.6B 到 9B 模型和语音 harness",
+          "why": "GitHub 仓库的 News 写技术报告于 2026-12-09 上到 arXiv；arXiv 摘要页记为 2026 年 12 月 8 日提交。AmphionLive 把一个一直在线的口语前端，和异步的后端 LLM 智能体配在一起：前端按 80 ms 一帧做轮次和打断判断，用户可以边听边打断、改任务，或插入文字、代码和标识符；较长的工作交给后端，后端可以是 Claude Code、Codex CLI、Pi 或 DeepSeek Harness。训练数据 EmiliaDuplex 为 55,800 小时双通道对话，十种语言，覆盖日常对话、任务委派、工具调用、打断和真实声学环境。模型 AmphionLive-1.0 有四档：9B 基于 MiMo-V2.6-Distill-Qwen-9B，4B、1.7B、0.6B 基于对应的 Qwen3；四档共用一个 Talker。训练从公开文本 LLM 出发，分投影对齐、ASR 训练和 LoRA 微调三步。代码和模型权重为 Apache 2.0。论文称在 Full-Duplex-Bench、τ-Voice、VoiceBench 和 OpenAudioBench 上，9B 延迟低、轮次自然，并在工具使用上领先所比较的开源全双工模型；页面没有给出这些对照的具体分数。",
+          "url": "https://github.com/AmphionTeam/AmphionLive",
+          "source": "AmphionLive"
+        },
+        {
+          "title": "Hugging Face 发布 recall-eval：衡量记忆工具能否从编程智能体的历史会话里找回答案",
+          "why": "Hugging Face 博客日期为 2026 年 12 月 9 日。作者认为 LongMemEval 来自聊天记录，而编程智能体的会话主要是工具调用和工具结果，所以另做了 huggingface/recall-eval。数据集有 676 个问题，分六个集合，语言为英语、中文和葡萄牙语：四个集合来自真实编程智能体会话（Claude Code、Codex、pi、OpenCode、Cursor、Gemini CLI 等），两个 sharegpt 集合没有工具调用，作为聊天对照。问题按几周后会怎么问来写，并且不与含答案的消息共享连续四个词（中文为六个字）；答案若在后文被复述，找到任一处都算命中。评分看前 8 条命中里是否出现标准消息（found@8），同时报 hit@1、hit@5、MRR 和回复长度，避免靠把整段会话塞回上下文抬高召回。基线是单条消息的 BM25，再用交叉编码器重排 BM25 的前 30 条。在编程智能体会话上，BM25 的前 30 条会漏掉 19% 到 33% 的问题，重排救不回这些漏掉的答案。他们自己的开源记忆工具 funes 1.14.0 把语义检索和 BM25 融合，并给命中附上该轮对话的开头提示、助手收尾和下一条提示；文中写，即使关掉重排，这种交换框架在四个编程智能体集合上的 found@8 也有 71% 到 86%。文中也写明 funes 是在这套数据上调过的。数据集许可为 Apache 2.0。",
+          "url": "https://huggingface.co/blog/recall-eval",
+          "source": "Hugging Face"
+        },
+        {
+          "title": "Dharma-AI：单台 GB10 上的本地网关，按页决定内容能否外发，并用影子 LoRA 持续学习",
+          "why": "Hugging Face 博客日期为 2026 年 12 月 9 日，记录的是 11 月 28–29 日在联想与 NVIDIA 黑客松上、单台 ThinkStation PGX（GB10，128 GB 统一内存）里搭的系统。请求先在本地由 DharmaOCR V2 读附件，再由决策模型按页分成不敏感、可匿名化、不可匿名化；任一页不可匿名化，整次请求留在本地。可匿名化的内容由匿名器把敏感值换成占位符，占位符映射留在本机保险库，回答回来后再还原。系统失败即关闭：匿名器或保险库不可用时不外发，本地模型不可用时返回错误，不会静默改走云端。匿名器是 Qwen3.5-2B 加 rank-16 LoRA，只抽出敏感值和 19 类标签，占位符由代码生成。决策模型是 d1-600M 的微调，不生成文本，只输出各选项的概率，文中写一次决策约 60 ms。决策模型在合成测试上页级敏感度准确率 98.5%，到真实流量降到 68.0%；一夜持续学习后到 87.6%，没有人工标注，也没有停服务。持续学习用空闲时的 Nemotron 当评判，旁边放一个从当前生产模型复制出来的影子 LoRA，按时间顺序先打分再训练；影子要在审计过的金标集上通过配对 bootstrap 才替换生产适配器，且不重启服务。",
+          "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+          "source": "Hugging Face"
+        }
+      ]
+    },
+    {
+      "level": "P2",
+      "items": [
+        {
+          "title": "Google AI Ultra 试点：订阅额度可在 Amp、OpenCode、Pi 等第三方编程智能体里调用 Gemini 4",
+          "why": "Google 博客日期为 2026 年 12 月 9 日。个人 Google AI Ultra 订阅者在试点期内，可在 Amp、Vercel 的 fx、Hermes Agent、omp、OpenClaw、OpenCode 和 Pi 里连接自己的 Ultra 方案，使用 Gemini 4 Neon、Carbon、Hydrogen 和 Gemini 3.5 Flash-Lite。这份第三方月度额度与 Antigravity、Gemini 应用和 AI Studio 的用量分开计算。试点到 2027 年 1 月 9 日。连接只授予这些应用推理权限，不包括 Gmail、Drive 或 Gemini API 密钥。家庭组共享成员、AI Pro/Plus，以及 Workspace、教育和企业版 Ultra 在试点中不符合资格。",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+          "source": "Google"
+        },
+        {
+          "title": "IBM 为开源智能体框架 CUGA 加上事件和频道：按定时、webhook 或轮询启动，结果发到团队聊天",
+          "why": "Hugging Face 博客日期为 2026 年 12 月 9 日。CUGA 新增两层、且放在模型之外的服务：事件服务接收定时（CRON）、外部变更（PUSH，42 个内置触发或任意 webhook）和轮询（POLL），校验事件并决定是否启动一次运行，等待时不调用模型；频道把回答送进 Discord、Slack、Telegram 或 WhatsApp 的原线程。示例是只读的 GitHub Watcher，用三个 YAML 文件声明智能体、工具和自动化，子智能体使用 watsonx.ai 上的 gpt-oss-120b。无变化的检查文中写不到 2 秒，且可以不经过 LLM。",
+          "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+          "source": "Hugging Face"
+        }
+      ]
+    }
+  ]
+}
