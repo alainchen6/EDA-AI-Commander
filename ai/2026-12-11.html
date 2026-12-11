@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI早报 · 2026-12-11</title>
+  <style>
+    :root {
+      --bg: #efebe3;
+      --paper: #fffcf7;
+      --ink: #1b1814;
+      --muted: #6d675c;
+      --line: #e4ddd0;
+      --accent: #9c3b16;
+      --p0: #9c3b16;
+      --p0-bg: #f8ebe4;
+      --p1: #215246;
+      --p1-bg: #e7f0ec;
+      --p2: #5c574e;
+      --p2-bg: #eeebe4;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "Source Han Sans SC", "Noto Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "WenQuanYi Micro Hei", sans-serif;
+      font-size: 16px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    .sheet {
+      max-width: 720px;
+      margin: 32px auto;
+      background: var(--paper);
+      padding: 40px 40px 32px;
+      border-radius: 6px;
+      box-shadow: 0 1px 2px rgba(27, 24, 20, 0.04), 0 12px 32px rgba(27, 24, 20, 0.06);
+    }
+    header.mast {
+      border-bottom: 2px solid var(--ink);
+      padding-bottom: 20px;
+      margin-bottom: 28px;
+    }
+    .kicker {
+      margin: 0 0 8px;
+      font-size: 11px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 600;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      line-height: 1.2;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+    .meta {
+      margin: 0;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .lede {
+      margin: 0 0 32px;
+      font-size: 18px;
+      line-height: 1.7;
+    }
+    section.group { margin: 0 0 32px; }
+    section.group h2 {
+      margin: 0 0 14px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .pill {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 999px;
+      letter-spacing: 0.06em;
+    }
+    .pill.p0 { color: var(--p0); background: var(--p0-bg); }
+    .pill.p1 { color: var(--p1); background: var(--p1-bg); }
+    .pill.p2 { color: var(--p2); background: var(--p2-bg); }
+    ol.items {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    ol.items li {
+      padding: 14px 0;
+      border-top: 1px solid var(--line);
+    }
+    ol.items li:last-child { padding-bottom: 0; }
+    ol.items h3 {
+      margin: 0 0 6px;
+      font-size: 17px;
+      font-weight: 650;
+      line-height: 1.4;
+    }
+    ol.items h3 a {
+      color: var(--ink);
+      text-decoration: none;
+    }
+    ol.items h3 a:hover { color: var(--accent); }
+    .why { margin: 0 0 8px; color: var(--ink); }
+    .src { margin: 0; font-size: 13px; }
+    .src a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
+    .empty {
+      padding: 20px 0 8px;
+      color: var(--muted);
+      font-size: 16px;
+    }
+    .source-updates {
+      margin: 8px 0 28px;
+      padding: 14px 16px;
+      background: #f3efe6;
+      border-left: 3px solid var(--ink);
+      font-size: 14px;
+    }
+    .source-updates .label {
+      display: block;
+      font-size: 11px;
+      letter-spacing: 0.12em;
+      color: var(--muted);
+      margin-bottom: 6px;
+      font-weight: 600;
+    }
+    footer.colophon {
+      border-top: 1px solid var(--line);
+      margin-top: 12px;
+      padding-top: 16px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+    @media (max-width: 640px) {
+      .sheet { margin: 0; padding: 28px 20px 24px; border-radius: 0; box-shadow: none; }
+      h1 { font-size: 24px; }
+      .lede { font-size: 17px; }
+    }
+    @media print {
+      body { background: #fff; }
+      .sheet { margin: 0; padding: 0; box-shadow: none; max-width: none; }
+    }
+  </style>
+</head>
+<body>
+  <article class="sheet">
+    <header class="mast">
+      <p class="kicker">工作日早报</p>
+      <h1>AI早报</h1>
+      <p class="meta">2026年12月11日 星期五 · 2026-12-10 08:00 – 2026-12-11 08:00（上海时间）</p>
+    </header>
+    <p class="lede">过去 24 小时最值得看的是 Google DeepMind 发布两个语音转文字模型：面向实时流式的 Gemini Transcribe Live 1 和面向长音频批量转写的 Gemini Transcribe 1，已通过 Gemini API 和 Google AI Studio 开放。同一窗口里，Tether 开源了 Apache 2.0 的多语种语音识别模型 TranscribePsy2，NVIDIA 公开了 Nemotron 3 与 3.5 系列背后的 72 个训练数据集，Ai2 披露了在 TPU 上预训练的下一代 Olmo（MoE，总参数 72.6B、每 token 激活 4.1B），目标 2027 年初发布。另补入 11 月 19 日漏报的 DaisyRose-27B：基于 Qwen3.8-27B 的长程智能体强化学习后训练，权重为 Apache 2.0。</p>
+<section class="group"><h2><span class="pill p0">P0 必读</span></h2>
+<ol class="items">
+<li>
+<h3><a href="https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/">Google DeepMind 发布 Gemini Transcribe Live 1 与 Gemini Transcribe 1 两个语音转文字模型，Gemini API 已可用</a></h3>
+<p class="why">DeepMind 博客日期为 2026 年 12 月 10 日。Gemini Transcribe Live 1 面向实时流式的级联语音智能体和 8 kHz 电话音频，支持 88 种语言；Gemini Transcribe 1 面向最长 8 小时的预录音频批量转写，支持 93 种语言，提供词级时间戳，15 分钟以内的录音最多区分 8 个说话人，处理速度比 Gemini 3.5 Transcribe 快约 30%。两个模型都支持在单次请求里传入最多 1,000 个领域术语做识别偏置，并自动返回音频的语言标签。评测方面，文中写 Gemini Transcribe Live 1 在 Voice Arena 的流式词错率和实体准确率上排第一；在 Artificial Analysis 上，它的流式词错率为 2.6%，Gemini Transcribe 1 的非流式词错率为 2.2%，此前的 Gemini 3.5 Transcribe 为 2.6%。开发者可在 Gemini API 和 Google AI Studio 使用。</p>
+<p class="src"><a href="https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/">Google DeepMind</a></p>
+</li>
+</ol>
+</section>
+<section class="group"><h2><span class="pill p1">P1 建议看</span></h2>
+<ol class="items">
+<li>
+<h3><a href="https://huggingface.co/blog/qvac/transcribepsy2">Tether 开源 TranscribePsy2 语音识别模型：0.6B 覆盖 25 种欧洲语言，Apache 2.0，提供 GGUF</a></h3>
+<p class="why">Hugging Face 博客日期为 2026 年 12 月 10 日。共两档：TranscribePsy2-0.6B（627M 参数，25 种语言，默认逐字转写，另有可选的整理模式）和 TranscribePsy2-250M-EU-sub（254M 参数，8 种语言）。0.6B 从 NVIDIA Parakeet-TDT-0.6B-v3 微调而来，训练数据用 Nemotron-3.5-Transcribe-30B-A4B 和 thewhisper-large-v3-turbo 重新标注；250M 从第一代同尺寸模型出发，由 0.6B 蒸馏。按 Open ASR Leaderboard 协议（截至 12 月 2 日），0.6B 在全部 25 个测试集上优于 Parakeet-TDT-0.6B-v3，英语错误少 19%，多语种少 17%；250M 比第一代英语错误少 27%。运行方式：NeMo（PyTorch）、TensorRT（fast-gpu-asr，文中写 0.6B 比 NeMo 快 2.5 到 3.3 倍），以及通过 qvac-fabric-speech.cpp 在手机和笔记本上跑的 GGUF（16 位到 4 位）。权重为 Apache 2.0，完整技术报告尚未发布。</p>
+<p class="src"><a href="https://huggingface.co/blog/qvac/transcribepsy2">Hugging Face</a></p>
+</li>
+<li>
+<h3><a href="https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models">NVIDIA 公开 Nemotron 3 与 3.5 背后的训练数据：七个模型共用 72 个 Hugging Face 数据集</a></h3>
+<p class="why">Hugging Face 博客日期为 2026 年 12 月 10 日。文中写 Nemotron 3 Nano 和 3 Super 预训练约 25 万亿 token，3 Ultra 约 20 万亿；公开的预训练语料包括来自 Common Crawl 的英文网页 Nemotron-CC（占 3 Ultra 配比的 9.1 万亿 token）、Nemotron-Pretraining-Code、Nemotron-CC-Math 等。后训练方面，SFT 数据汇总在 Nemotron-Post-Training 集合；对 Nano、Super、Ultra 和 3.5 Lightning 公开了基于 NeMo Gym 的强化学习训练配比，仅 3 Ultra 的七个公开配比就约有 33.8 万个提示。合成数据由 DeepSeek、GLM、gpt-oss、Kimi、Mistral、phi-4、Qwen 和 Nemotron 等开源模型生成，经过结构检查、编译器或数值校验等自动验证，以及针对性过滤。公开的只是训练所用数据的一部分，图像只放出标注和来源指向。</p>
+<p class="src"><a href="https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models">Hugging Face</a></p>
+</li>
+<li>
+<h3><a href="https://huggingface.co/blog/allenai/google-cloud-neurips">Ai2 披露下一代 Olmo：TPU 上预训练的 MoE，总参数 72.6B、激活 4.1B，目标 2027 年初发布</a></h3>
+<p class="why">Hugging Face 博客日期为 2026 年 12 月 10 日，是 NeurIPS 上的早期披露，模型尚未发布。架构为 MoE：每个 MoE 层把 token 路由到 256 个专家中的 8 个，另有一个所有 token 共用的共享专家。注意力沿用 Olmo Hybrid 的混合方式，每八层有一层全注意力，其余层用 Kimi Delta Attention 线性注意力；Ai2 与 Google Cloud 一起对专家粒度和 7:1 的混合注意力比例做了消融。还用了让专家按领域（如数学、代码）分组专精的 EMO；预训练进行到第六天时，他们把文档级的专家池选择改成只依据该 token 之前的文本，以消除训练与推理不一致。训练在一片 3,072 颗 Cloud TPU v4 上用 JAX、MaxText 完成，14 万亿 token 用时 17.8 天，422 小时里 96.3% 用于训练步，峰值 MFU 约 30%；此前已确认 Olmo-core 与 MaxText 两个训练器的损失曲线一致。初步评测中，它与 Olmo 3 32B 持平或更好，训练算力少约 70%。后训练仍在进行，目前只向非商业研究开放早期访问。</p>
+<p class="src"><a href="https://huggingface.co/blog/allenai/google-cloud-neurips">Hugging Face</a></p>
+</li>
+<li>
+<h3><a href="https://openai.com/index/reconstructing-molecular-structures-with-ai">OpenAI 与 Ligo Biosciences 发布 CryoAnalysisBench：100 个冷冻电镜结构解析任务，检验智能体能否独立完成分析</a></h3>
+<p class="why">OpenAI 页面日期为 2026 年 12 月 10 日，附预印本。CryoAnalysisBench 的 100 个任务中，50 个是密度图重建，30 个是从密度图搭建原子模型，10 个是从原始影像到原子模型的完整流程，10 个是局部分辨率提升；复合物质量从 40 kDa 到 3.4 MDa，覆盖所有点群对称类型。智能体在无网络的隔离容器里运行，可使用科学计算库，是否提供 RELION 等专用软件由设置决定，输出与专家结构对照评分。文中写 GPT-6.2 Astra 在三个标准样品上的半图分辨率与已发表结果相差不超过 0.1 Å（apoferritin 1.50 Å、β-半乳糖苷酶 1.76 Å、20S 蛋白酶体 2.03 Å）；在 80% 以上的复合物中，它搭建的主链与已发表结构接近（Cα lDDT 至少 0.85）。这些结果是在标准 Codex harness、不用专用工具的条件下得到的，它会自己写 GPU 版的运动校正、分类和精修代码。文中也写明，Astra 主要在较简单的复合物上达到专家水平，失败案例多源于早期判断失误且没有回头修正。</p>
+<p class="src"><a href="https://openai.com/index/reconstructing-molecular-structures-with-ai">OpenAI</a></p>
+</li>
+<li>
+<h3><a href="https://pytorch.org/blog/meta-and-nvidia-accelerate-a-muse-spark-open-pretraining-workload-4x-on-vera-rubin-nvl72-with-torchtitan/">PyTorch 与 NVIDIA：TorchTitan 在 Vera Rubin NVL72 上训练 Muse Spark Open 816B，吞吐最高为 GB300 初始基线的 4 倍</a></h3>
+<p class="why">PyTorch 博客日期为 2026 年 12 月 11 日（上海时间）。在单机架 64 张 GPU、32K 序列长度、每步约 210 万 token 的设置下，MXFP8 训练最高达到 GB300 NVL72 初始基线的 4 倍，BF16 约 3 倍；其中在 GB300 上优化 TorchTitan 带来约 2 倍，换到 Vera Rubin 再带来约 2 倍。软件手段包括 FSDP2、上下文并行和跨 64 张 GPU 的专家并行组合，Dist-MoE 的不丢 token MoE 融合内核（CuTe DSL，MXFP8/NVFP4 混合精度，CUDA Graphs），激活卸载，FlashAttention 4，以及把优化器状态经 NVLink-C2C 卸载到 CPU 内存，使 816B 参数的模型放进一个机架。需要注意：优化后的运行使用强制均衡的专家路由，初始基线使用学习到的路由。相关改进已合入 PyTorch 和 TorchTitan 上游；两条 816B 基准配方在草稿 PR pytorch/torchtitan#6346 中。</p>
+<p class="src"><a href="https://pytorch.org/blog/meta-and-nvidia-accelerate-a-muse-spark-open-pretraining-workload-4x-on-vera-rubin-nvl72-with-torchtitan/">PyTorch</a></p>
+</li>
+<li>
+<h3><a href="https://huggingface.co/papers/2612.15097">腾讯 WeMM-Embedding-Omni：0.9B 到 35B-A3B 的全模态嵌入模型，权重和代码已公开</a></h3>
+<p class="why">Hugging Face Daily Papers 收录于本窗口，论文发布于 12 月 9 日。该系列把文本、图像、视觉文档、单独的音频，以及带原始音轨的视频映射到同一向量空间，支持任意交错输入，输出维度可调。各档都经三阶段训练：大规模全模态对齐、多教师蒸馏，以及把闭集决策任务纳入同一双编码器的联合训练。文中写 35B-A3B 在 MMEB-v3 上得 65.4 分，0.9B 也超过多数更大的基线；在音频基准 MAEB 和音视频基准 MVEB 上领先现有基线近 10 分。代码在 github.com/Tencent/WeMM-Embedding。</p>
+<p class="src"><a href="https://huggingface.co/papers/2612.15097">Hugging Face Papers</a></p>
+</li>
+<li>
+<h3><a href="https://huggingface.co/papers/2612.13801">MiniMax Code 论文：同一 M4 模型在八个编程 harness 上，单任务 token 成本相差近三倍</a></h3>
+<p class="why">Hugging Face Daily Papers 收录于本窗口，论文发布于 12 月 8 日。作者用同一个 M4 检查点，在八个主流编程 harness 上跑 230 个任务，发现头部 harness 的得分接近，但单任务 token 成本相差近三倍。论文把整体效率定义为在质量不劣于对照的前提下，每单位稀缺资源完成的被采纳工作，并分三层优化：减少上下文的二次重复读取，用非对称的模型协作减少开发者在多个窗口间的监督，以及把验证过的工作流封装成可复用的技能、插件和 MiniApp。文中写 MiniMax Code 与 Claude Code 的质量相当，token 少用 57%，并以 MIT 许可开源。</p>
+<p class="src"><a href="https://huggingface.co/papers/2612.13801">Hugging Face Papers</a></p>
+</li>
+<li>
+<h3><a href="https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin">补入：RadixArk 发布 DaisyRose-27B，用约 1,200 个长程智能体任务做强化学习后训练</a></h3>
+<p class="why">补入（原发布于 2026-11-19）。DaisyRose-27B 基于 Qwen3.8-27B，保留原架构、分词器、图像理解和 256K 上下文，用 RadixArk 的开源强化学习框架 Miles 以全异步方式训练：128 张 H200 跑智能体推理，16 张负责训练。训练集是与 Eigent AI 合作筛选的约 1,200 个任务，每个任务针对原模型会犯的错误设计，单次尝试最长 1.5 小时、超过 100 次工具调用；更长的训练会话通过 harness 摘要拆成多段轨迹。训练共 18 天、约 63,000 GPU 小时。文中写 Terminal-Bench 4.1 的 pass@1 从 5.6% 升到 12.0%，Terminal Bench 2.1 从 73.0% 到 75.5%，DeepSWE v1.1 从 42.2% 到 46.2%。提供 BF16、FP8、NVFP4 检查点，许可为 Apache 2.0。</p>
+<p class="src"><a href="https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin">Hugging Face</a></p>
+</li>
+</ol>
+</section>
+<section class="group"><h2><span class="pill p2">P2 知晓即可</span></h2>
+<ol class="items">
+<li>
+<h3><a href="https://github.com/QwenLM/Qwen-SVG">Qwen 发布 Qwen-SVG 技术报告：用 SVG 代码统一表示图像、视频、文字和音频</a></h3>
+<p class="why">Hacker News 在本窗口收录了该 GitHub 仓库。Qwen-SVG 把图像和视频写成路径、渐变和动画变换，把文字写成排版文本或字形轮廓，把音频写成量化的余弦系数和频带能量，由 JavaScript 解码还原波形；报告在九类任务上展示了这种统一的代码生成方式。仓库目前只有技术报告和 README，没有放出模型权重或代码。</p>
+<p class="src"><a href="https://github.com/QwenLM/Qwen-SVG">QwenLM GitHub</a></p>
+</li>
+<li>
+<h3><a href="https://huggingface.co/papers/2612.13385">小米 MiMo 论文：把循环结构扩展到 700B MoE，只共享专家的循环仅增加 0.74% 参数</a></h3>
+<p class="why">论文在 HySparse2 架构的 700B MoE 上，让自解码器中一个 22 层的块多跑一遍，并在智能体轨迹上微调。三种循环里最好的是只在两遍之间共享专家的版本，参数只增加 0.74%，验证损失最低，在三个智能体基准上与参数增加 38% 的深度扩展持平；通过率比不循环的模型高 8.5 到 20.9 个百分点，每次 rollout 生成的 token 少 11% 到 36%。</p>
+<p class="src"><a href="https://huggingface.co/papers/2612.13385">Hugging Face Papers</a></p>
+</li>
+<li>
+<h3><a href="https://huggingface.co/papers/2612.14376">AuthorityKV：防止 KV cache 压缩悄悄改变模型服从哪条指令</a></h3>
+<p class="why">论文发现，在三个指令微调模型和 H2O、K-norm、StreamingLLM 三种压缩方法上，压缩让 7,200 个原本判断正确的决策中有 2,055 个转而服从低优先级的冲突指令。AuthorityKV 是无需训练的规则，在同样的缓存预算下优先保留受保护片段、优先淘汰被降级片段，只用对话角色和来源信息就能消除 91% 的这类反转；基于 NVIDIA KVPress 实现。作者称已被 EACL 2027 接收。</p>
+<p class="src"><a href="https://huggingface.co/papers/2612.14376">Hugging Face Papers</a></p>
+</li>
+<li>
+<h3><a href="https://huggingface.co/papers/2612.13265">MoE 专家路由的可预测性：下一个 token 约 90% 可预测，64 步后降到约 18%</a></h3>
+<p class="why">论文在十六个 MoE 模型上测量未来解码步的专家路由有多可预测。下一个 token 约 90% 的专家激活可预测，64 步后只剩约 18%；训练出的预测器能恢复下一步可预测部分的一半左右。在专家经慢速链路卸载的单用户场景里，按 token 窗口规划缓存可节省 12% 到 14% 的模拟解码时间。代码已公开。</p>
+<p class="src"><a href="https://huggingface.co/papers/2612.13265">Hugging Face Papers</a></p>
+</li>
+<li>
+<h3><a href="https://huggingface.co/blog/phonon-15-languages">Gradium 的端侧 TTS 模型 Phonon 新增 10 种语言，共 15 种，每种约 40M 参数</a></h3>
+<p class="why">每种语言一个约 40M 参数的模型，可在 CPU 上运行；文中写在 M5 Pro 单核上约 35 倍实时，首段音频约 5 ms 后输出。许可为 CC BY-NC 4.0，仅限研究和非商业用途，Transformers 5.21 及以上可直接加载。</p>
+<p class="src"><a href="https://huggingface.co/blog/phonon-15-languages">Hugging Face</a></p>
+</li>
+<li>
+<h3><a href="https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/">SynthID Detector 同时检查 C2PA 内容凭证，Google Cloud 的 Verify AI API 对图像正式可用</a></h3>
+<p class="why">SynthID Detector 现在在检查 SynthID 水印之外，还会检查上传的图像、视频和音频里的 C2PA Content Credentials。Google Cloud 同时让面向图像的 Verify AI API 正式可用，把 C2PA 凭证和更广的 AI 图像检测放在同一个 API 里。</p>
+<p class="src"><a href="https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/">Google</a></p>
+</li>
+<li>
+<h3><a href="https://pytorch.org/blog/pytorch-profiler-integration-with-spyre/">PyTorch 新增 REGISTER_PRIVATEUSE1_PROFILER，树外加速器后端可自行注册 Kineto 性能分析器</a></h3>
+<p class="why">以前第三方加速器要接入 torch.profiler，得把后端代码提交进 Kineto；新宏让树外后端用很少的代码注册分析器。IBM Spyre 的 torch-spyre 是首个实现，约 1,480 行 Spyre 专用代码从 Kineto 移回了后端仓库，可以用 ProfilerActivity.PrivateUse1 和 CUDA 一样导出时间线。</p>
+<p class="src"><a href="https://pytorch.org/blog/pytorch-profiler-integration-with-spyre/">PyTorch</a></p>
+</li>
+</ol>
+</section>
+    <footer class="colophon">共用模板 v1 · 请勿改版 · 生成于 2026-12-11 08:10（上海时间）</footer>
+  </article>
+</body>
+</html>
