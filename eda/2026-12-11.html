@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EDA早报 · 2026-12-11</title>
+  <style>
+    :root {
+      --bg: #efebe3;
+      --paper: #fffcf7;
+      --ink: #1b1814;
+      --muted: #6d675c;
+      --line: #e4ddd0;
+      --accent: #9c3b16;
+      --p0: #9c3b16;
+      --p0-bg: #f8ebe4;
+      --p1: #215246;
+      --p1-bg: #e7f0ec;
+      --p2: #5c574e;
+      --p2-bg: #eeebe4;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "Source Han Sans SC", "Noto Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "WenQuanYi Micro Hei", sans-serif;
+      font-size: 16px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    .sheet {
+      max-width: 720px;
+      margin: 32px auto;
+      background: var(--paper);
+      padding: 40px 40px 32px;
+      border-radius: 6px;
+      box-shadow: 0 1px 2px rgba(27, 24, 20, 0.04), 0 12px 32px rgba(27, 24, 20, 0.06);
+    }
+    header.mast {
+      border-bottom: 2px solid var(--ink);
+      padding-bottom: 20px;
+      margin-bottom: 28px;
+    }
+    .kicker {
+      margin: 0 0 8px;
+      font-size: 11px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 600;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      line-height: 1.2;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+    .meta {
+      margin: 0;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .lede {
+      margin: 0 0 32px;
+      font-size: 18px;
+      line-height: 1.7;
+    }
+    section.group { margin: 0 0 32px; }
+    section.group h2 {
+      margin: 0 0 14px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .pill {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 999px;
+      letter-spacing: 0.06em;
+    }
+    .pill.p0 { color: var(--p0); background: var(--p0-bg); }
+    .pill.p1 { color: var(--p1); background: var(--p1-bg); }
+    .pill.p2 { color: var(--p2); background: var(--p2-bg); }
+    ol.items {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    ol.items li {
+      padding: 14px 0;
+      border-top: 1px solid var(--line);
+    }
+    ol.items li:last-child { padding-bottom: 0; }
+    ol.items h3 {
+      margin: 0 0 6px;
+      font-size: 17px;
+      font-weight: 650;
+      line-height: 1.4;
+    }
+    ol.items h3 a {
+      color: var(--ink);
+      text-decoration: none;
+    }
+    ol.items h3 a:hover { color: var(--accent); }
+    .why { margin: 0 0 8px; color: var(--ink); }
+    .src { margin: 0; font-size: 13px; }
+    .src a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
+    .empty {
+      padding: 20px 0 8px;
+      color: var(--muted);
+      font-size: 16px;
+    }
+    .source-updates {
+      margin: 8px 0 28px;
+      padding: 14px 16px;
+      background: #f3efe6;
+      border-left: 3px solid var(--ink);
+      font-size: 14px;
+    }
+    .source-updates .label {
+      display: block;
+      font-size: 11px;
+      letter-spacing: 0.12em;
+      color: var(--muted);
+      margin-bottom: 6px;
+      font-weight: 600;
+    }
+    footer.colophon {
+      border-top: 1px solid var(--line);
+      margin-top: 12px;
+      padding-top: 16px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+    @media (max-width: 640px) {
+      .sheet { margin: 0; padding: 28px 20px 24px; border-radius: 0; box-shadow: none; }
+      h1 { font-size: 24px; }
+      .lede { font-size: 17px; }
+    }
+    @media print {
+      body { background: #fff; }
+      .sheet { margin: 0; padding: 0; box-shadow: none; max-width: none; }
+    }
+  </style>
+</head>
+<body>
+  <article class="sheet">
+    <header class="mast">
+      <p class="kicker">工作日早报</p>
+      <h1>EDA早报</h1>
+      <p class="meta">2026年12月11日 星期五 · 2026-12-10 08:00 – 2026-12-11 08:00（上海时间）</p>
+    </header>
+    <p class="lede">过去 24 小时最值得看的是 Synopsys 发布下一代 TCAD 平台 Sentaurus II：把器件到封装的多物理场、物理 AI 代理模型和智能体工作流放进同一套平台。另有四篇补入论文，涉及 RTL 覆盖率闭合到底保证了什么、用编码智能体做 FPGA 加速器、晶圆级并行 RTL 仿真，以及面向深度学习硬核的开源 FPGA 编译。</p>
+<section class="group"><h2><span class="pill p1">P1 建议看</span></h2>
+<ol class="items">
+<li>
+<h3><a href="https://news.synopsys.com/2026-12-10-Synopsys-Announces-Next-Generation-TCAD-Platform-to-Advance-Semiconductor-R-D-and-Manufacturing">Synopsys 发布下一代 TCAD 平台 Sentaurus II</a></h3>
+<p class="why">Synopsys 在 2026-12-10 发布 Sentaurus II，定位为下一代 TCAD 平台，目前对早期客户开放，首批能力计划 2027 年初全面可用。平台建立在可扩展的 Python 框架上，把 Synopsys 的工艺与器件仿真和 Ansys 多物理场分析接在一起，覆盖从器件到封装的电、热、力和光学相互作用，并加入新的直接求解器、网格器和 GPU 加速。它还引入基于 Autopilot 的 TCAD 智能体工作流，以及用晶圆厂验证过的 TCAD 仿真训练的物理 AI 代理模型。公司称代理模型可把设计空间探索扩大约 100 倍，智能体工作流叠加代理模型可把出结果时间加快约 10 倍；这些倍数来自厂商自述，对照基准是未启用 Sentaurus II 能力的 Synopsys TCAD，需要独立核实。对工具开发者，值得看的是 TCAD 正在从单点求解器变成可脚本化、可编排、并和封装级多物理场连起来的平台。</p>
+<p class="src"><a href="https://news.synopsys.com/2026-12-10-Synopsys-Announces-Next-Generation-TCAD-Platform-to-Advance-Semiconductor-R-D-and-Manufacturing">Synopsys</a></p>
+</li>
+<li>
+<h3><a href="https://arxiv.org/abs/2612.14358">100% 功能覆盖率到底保证了什么：RTL 验证里的闭合健全性</a></h3>
+<p class="why">补入（原发布 2026-12-09；今日扫描首次进入候选）。RTL 验证签核通常以 covergroup 达到 100% 为闭合，LLM 激励生成也常把填满这些 bin 当作奖励。论文指出，100% 只说明每个 bin 被打到过，并不说明哪些缺陷因此不可能漏掉。作者定义闭合健全性：有多少故障落在“揭示性”bin 里，即该 bin 中每一个合法测试都能暴露该故障。bin 按真正决定硬件行为的映射来划分：固件把用户描述符下放到寄存器时，用编译器回拉得到寄存器级区间；参数直接进入 RTL 时，用基于 2QBF 的 kill-region partitioning。在三个开源模块的 45 个去重非平凡变异体上，一维 covergroup 对留出的 axi_addr 故障一个都不能保证；KRP 在两个模块上保证 92.3%–100.0% 和 85.7%–100.0%，第三个模块为 54.5%–63.6%。在含 135 万种配置、750 个随机缺陷的合成 tiling 编译器上，机械回拉用 1.18 万个 bin 保证 62.8% 的混合寄存器缺陷，而最多 3.06 万个 bin 的用户空间交叉最多保证 44.8%。论文称代码和数据全部公开。数字来自论文自述。</p>
+<p class="src"><a href="https://arxiv.org/abs/2612.14358">arXiv</a></p>
+</li>
+<li>
+<h3><a href="https://arxiv.org/abs/2612.15051">GENIE：用编码智能体在 FPGA shell 上生成可部署加速器</a></h3>
+<p class="why">补入（原发布 2026-12-09；今日扫描首次进入候选）。ETH Zurich 的 GENIE 假设 shell 和智能体互补：shell 把设计空间限制在一组预定义接口里，智能体在这些接口上写应用逻辑。系统建立在开源 Coyote v2 shell 上，把英文应用意图变成可部署加速器，并在沙箱里用贴近 shell 的仿真和性能反馈迭代，同时约束正确性、吞吐、时序、资源占用和主机兼容。评估覆盖四个数据中心任务，比较了开源与闭源权重模型、厂商原生与开源智能体框架，以及 RTL 和 HLS 两种实现语言。在使用 Claude 模型的 75 次设计会话中，91% 得到能在 FPGA 上正确工作的加速器，72% 达到吞吐目标的 10% 以内，单次会话成本最多几十美元。这些比例来自论文自述。对 FPGA 工具链，它展示的是把 shell 接口当作智能体的硬边界，而不是让智能体直接面对完整的板级设计空间。</p>
+<p class="src"><a href="https://arxiv.org/abs/2612.15051">arXiv</a></p>
+</li>
+<li>
+<h3><a href="https://arxiv.org/abs/2612.14096">WaferSim：把周期精确 RTL 仿真映射到晶圆级空间架构</a></h3>
+<p class="why">补入（原发布 2026-12-09；今日扫描首次进入候选）。周期精确 RTL 仿真仍然是验证周转的主要成本之一，但多核 CPU 很难吃下这种细粒度并行。WaferSim 把 RTL 仿真映射到第二代 Cerebras Wafer-Scale Engine：在寄存器和存储块边界切开电路，每个状态单元放到一个处理单元上，由它计算下一拍状态，再通过片上网格把新值组播给依赖它的单元。放置和依赖路由复用开源 FPGA 布局布线流程 VPR，不必另写一套空间编译器。论文把它定位为并行 RTL 仿真和 FPGA 逻辑仿真之间的混合：拿到空间并行，又避开多 FPGA 流程很长的编译时间。相对 Verilator，最高加速 18.5 倍。该数字来自论文自述，且依赖晶圆级硬件，不能直接等同于通用仿真器升级。</p>
+<p class="src"><a href="https://arxiv.org/abs/2612.14096">arXiv</a></p>
+</li>
+</ol>
+</section>
+<section class="group"><h2><span class="pill p2">P2 知晓即可</span></h2>
+<ol class="items">
+<li>
+<h3><a href="https://arxiv.org/abs/2612.13880">ATLAS：面向深度学习硬核的可重定向 FPGA 编译框架</a></h3>
+<p class="why">补入（原发布 2026-12-09；今日扫描首次进入候选）。面向深度学习的 FPGA 正在加入点积、矩阵向量和矩阵乘硬核，但现有 ML-to-FPGA 流程如 hls4ml 通常落到常规逻辑资源上，要用上这些硬核往往得手写 RTL。ATLAS 从高层深度学习模型描述生成使用自定义硬核的实现，用户不必手写 RTL，也不必显式实例化硬核。论文在三种粒度上评估：DSP 的点积累加模式、矩阵向量引擎 MVE，以及 Tensor Slice。在完整的 MLP、CNN 和 Transformer 模型上，相对 hls4ml 基线效率提升 2.1 到 7.8 倍，并达到手写 RTL 效率的约 90%。ATLAS、MVE 硬核和评估用的 FPGA 架构已开源：https://github.com/itsruthwik/atlas 。效率数字来自论文自述。</p>
+<p class="src"><a href="https://arxiv.org/abs/2612.13880">arXiv</a></p>
+</li>
+<li>
+<h3><a href="https://semiengineering.com/closing-the-silicon-photonics-verification-gap/">硅光验证缺口：从最终多边形识别波导结构再做几何测量</a></h3>
+<p class="why">波导即使连通且满足间距规则，仍可能因为路径长度、弯曲半径或宽度不对而相位错误、损耗过大或产生反射。流片后的 GDSII/OASIS 只留下离散后的多边形，原来的中心线、宽度规律和解析曲线往往丢失，普通连通性检查看不出画出来的光路是否符合紧凑模型。文章梳理了现有做法：基于方程的曲线 DRC、增强的光子 LVS，以及和源 PCell 或合格图形比对的形状匹配 LVS。它介绍的补充路径是先在最终版图里识别弯曲、圆弧和光栅耦合器等结构，再测量几何路径长度、弯曲半径和宽度，供规则检查使用。这不能代替光学仿真，也不计算考虑工艺的光程。文章由 Siemens 作者撰写，属于对既有物理验证能力在硅光签核上的用法说明，不是新产品发布。</p>
+<p class="src"><a href="https://semiengineering.com/closing-the-silicon-photonics-verification-gap/">Semiconductor Engineering</a></p>
+</li>
+</ol>
+</section>
+<aside class="source-updates"><span class="label">信源变更</span>今日扫描 39 个源，全部成功。日常窗口 14 条中收录 Synopsys Sentaurus II（官方稿与 EE Journal 转载只留官方一手来源），以及硅光验证方法一文。未收录：Siemens 关于 CXL 4.0 与 UCIe 3.0 的验证博客，主体是 Avery VIP 方案介绍；Vinci CTO 访谈是初创公司对物理仿真产品的自述，没有新的方法、实验或可核对的发布；其余为 AI 开支、视频预处理 IP、HBM、数据中心互连、近数据处理、FP8 指令和存储架构，不改变 EDA 工具或流程。补扫 220 条中，208 条已在此前候选中出现并已筛选过，今日不再重复写入；其余 12 条为今日首次进入候选，筛选后补入覆盖率闭合健全性、GENIE、WaferSim 和 ATLAS。未写入的首次候选为相似搜索 CAM、Lean 形式化审计、GPU 上的 HBM/HBF 编译与推理、SSD 长上下文解码、TPU 内核形式验证、氧化镓材料，以及模拟存内计算上的大模型推理，均不改变 EDA 工具或流程。今日无新增或停用信源。</aside>
+    <footer class="colophon">共用模板 v1 · 请勿改版 · 生成于 2026-12-11 08:07（上海时间）</footer>
+  </article>
+</body>
+</html>
