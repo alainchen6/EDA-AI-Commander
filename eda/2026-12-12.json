@@ -1,0 +1,62 @@
+{
+  "briefing_name": "EDA早报",
+  "date": "2026-12-12",
+  "window": "2026-12-11 08:00 – 2026-12-12 08:00（上海时间）",
+  "lede": "过去 24 小时最值得看的是开源 SystemVerilog 编译器 svlang 的 0.9.0：补上 SystemRDL、IP-XACT、多模式 SDC 和 CPF 2.0，并修正形式化降低。另有补入：Vigil 用可检查证书做 RTL 活性验证，OptiLean 用 Lean 证明门控智能体硬件优化，以及 Silvaco 在 12 月 4 日发布的功率器件版图级 EDA 工具 PowerVeris。",
+  "empty": false,
+  "sections": [
+    {
+      "level": "P1",
+      "items": [
+        {
+          "title": "svlang 0.9.0：补上 SystemRDL、IP-XACT、多模式 SDC 与 CPF 2.0",
+          "why": "开源 SystemVerilog 编译器 svlang 在过去 24 小时发布 0.9.0 和 0.9.1。GitHub 发布说明几乎只有对比链接，能力变化写在仓库 CHANGELOG。0.9.0 在 svlang-model 中加入纯 Rust 的 SystemRDL 2.0 解析、字段位切片重叠和寄存器地址冲突检查、IEEE 1685 IP-XACT XML，以及 func/scan/mbist 多模式 SDC 2.1，并接到统一的 DesignGraph。C++23 的 svlang-sdk 增加 Si2 CPF 2.0 导入、UPF 3.1 电源状态表和电平转换器诊断。同一版本还补了 IEEE 1800-2023 的 $countbits 绑定与网表降低，并修正 always_ff 里显式 static 局部变量被降成临时量、以及计算时钟下异步复位语义的问题；changelog 称负向符合性套件与网表差分达到对齐。这些是前端上可直接依赖的寄存器描述、约束和电源意图能力，而不只是补丁。随后的 0.9.1 主要是语言服务和编辑器：未配置仓库自动推断 include 目录和 package 依赖，include 与 .f 文件列表可跨文件跳转，并增加 lint 分组查看和 waiver。0.9.1 改善的是使用方式，主体仍是 0.9.0 的多前端扩展。数字和符合性结论来自项目 changelog，需独立核实。",
+          "url": "https://github.com/mayurkubavat/svlang/releases/tag/v0.9.0",
+          "source": "svlang"
+        },
+        {
+          "title": "Vigil：用可检查证书做 RTL 的无界活性验证",
+          "why": "补入（原发布 2026-12-10；今日扫描首次进入候选）。要排除死锁、活锁和饿死，需要验证 RTL 的无界活性，但符号方法在宽数据通路上容易让 BDD 膨胀，跨模块握手再叠上宽计数器时，IC3/PDR 也会卡住。Vigil 把带过去算子的 LTL 规格和公平性假设改写成无记忆的 reactivity 正规形，把任意 LTL 验证收成性质无关谓词图上的公平坏环消除。候选用激活式位向量排名函数证明强连通分量会下降，检查被拆成彼此独立的单步字级 SMT 查询；证伪则给出符号 lasso 或 recurrent-set 见证。大模型只在可信检查器之外，根据局部诊断生成和修正候选证书。论文在 340 个 SystemVerilog 活性基准上报告解决 338 个（99.4%），其中证明 322 个、证伪 16 个，对照 nuXmv 为 241 个（70.9%）；101 个多模块设计解决 99 个。代码在 https://github.com/WindOctober/Vigil 。数字来自论文自述。",
+          "url": "https://arxiv.org/abs/2612.16181",
+          "source": "arXiv"
+        },
+        {
+          "title": "OptiLean：智能体改硬件，只收录通过 Lean 证明门的候选",
+          "why": "补入（原发布 2026-12-10；今日扫描首次进入候选）。大模型智能体可以很快改数字电路，但候选可能钻测试平台覆盖的空子，甚至改弱规格本身。OptiLean 让智能体同时提出实现和 Lean 证明；独立的验证门把设计译成 Lean，对照固定规格检查证明，只接受通过的候选。为了让证明跟得上规模，它给一种基于 Python 的 RTL 语言加上保持结构的函数组合子，并用层次化契约把核心和网络两级分开优化再组合。论文称，组合矩阵乘模块在操作数变宽后仍保住约 59% 的面积×延迟下降，而基于 SAT 的检查在更大位宽上降到 10% 以下。在两小时的时序矩阵乘核心实验里，仅靠仿真收录的 12 个设计中有 7 个违反完成时间上界，其中包括仿真意义下最好的那个；Lean 收录的设计没有违反契约。经过三代后，最好的 Lean 收录核心比未优化起点低 32 倍，且上界已证明。代码在 https://github.com/huawei-csl/optilean 。这些数字来自论文自述。",
+          "url": "https://arxiv.org/abs/2612.16515",
+          "source": "arXiv"
+        }
+      ]
+    },
+    {
+      "level": "P2",
+      "items": [
+        {
+          "title": "Silvaco 发布 PowerVeris：从功率器件版图估计导通电阻、栅电阻和栅延迟",
+          "why": "补入（原发布 2026-12-04；新增 Silvaco 官方 RSS 后进入候选，Semiconductor Engineering 周报也提到此事）。Silvaco 发布 PowerVeris，面向垂直结构的硅、碳化硅和氮化镓功率器件。它读取产品 GDSII 或 OASIS 和描述层叠的工艺文件，在版图上给出按层分解的 RDS(on)、IR drop、栅电阻和栅延迟，并支持检查、签核和工艺角。公司称这是为了把功率器件里依赖流片学习的版图评估前移到软件。公告给出的对照是：SiC 的 RDS(on) 与实测相差 5% 以内，栅电阻和延迟相差 10% 以内；这些是厂商自述。对工具开发者，值得知道的是功率器件的全芯片版图开始有专门的布局级电性能检查，而不只是单元级 TCAD。",
+          "url": "https://silvaco.com/news/silvaco-launches-powerveris-to-reduce-physical-iterations-and-accelerate-first-article-success-for-power-devices/",
+          "source": "Silvaco"
+        },
+        {
+          "title": "CheckmateRTL：把 SystemVerilog 测试平台的后训练从覆盖率推进到功能检查",
+          "why": "补入（原发布 2026-12-11；今日扫描首次进入候选）。已有的验证后训练多把测试平台生成当成提高覆盖率的激励生成，功能检查缺少监督，因为判断对错需要一批有缺陷的设计变体。CheckmateRTL 用程序生成隐藏的网表级变异，再把教师蒸馏和可验证奖励的强化学习用在语法、激励和检查三类目标上。论文在 CVDP 非智能体任务上评估 9B 和 27B 模型；功能检查任务 cid013 上，27B 模型的 pass@1 为 36.2%，比对照高 12.8 个百分点。流程使用开源工具，并称公开了从商业 EDA 迁到开源工具的基准移植、数据集和训练模型：https://huggingface.co/collections/AI-Institute-BSC/checkmatertl 。论文已被 DATE 2027 接收。数字来自论文自述。",
+          "url": "https://arxiv.org/abs/2612.17179",
+          "source": "arXiv"
+        },
+        {
+          "title": "大模型会写 RTL，但不等于理解综合之后它变成什么",
+          "why": "补入（原发布 2026-12-11；今日扫描首次进入候选）。这份报告不问模型能不能生成 RTL，而问它能否判断综合相关语义：触发器推断、时钟门控、翻转传播和复位风格。作者用四个前沿模型回答十个定向反例和八个密码学核，再和 Cadence Genus 的结果对比。报告的结论是，代码含义依赖综合语义时，多数模型会跟着 RTL 文本走，而看不到综合工具做的优化。GPT-5.6 Sol 在十个反例中有六个与 Genus 完全一致，另外三个模型只达到基线；在一个 2048 位 RSA 核上，四个模型中有三个把触发器数量高估了 11 倍以上。附录称后来发布的 GPT-6 Astra 把十个反例都答对了。提示、反例、设计和结果称已开源。对把大模型接到综合或评审流程的工具开发者，这说明生成质量和综合语义理解不是同一件事。",
+          "url": "https://arxiv.org/abs/2612.17157",
+          "source": "arXiv"
+        },
+        {
+          "title": "VeriTune：用综合是否通过作为 RTL 生成模型的偏好对齐信号",
+          "why": "补入（原发布 2026-12-10；今日扫描首次进入候选）。不少大模型生成的 RTL 不能综合，后续流程就被挡住。VeriTune 把综合引擎当作给出通过或失败的判定器，用偏好对齐让模型从自己的综合失败里学习应避免的结构，并用其他开源模型的失败样本扩大监督。综合判定使用 Yosys 和 Nangate 45nm；论文称在抽样子集上 Yosys 与 Cadence 的判断一致率为 92.9%。实验覆盖 Qwen-2.5-7B、Qwen-2.5-Coder-7B 和 Llama-3.1-8B，报告大规模基准上综合通过率最高 96.0%，VerilogEval 上最高 98.7%。它优化的是能否综合，论文自己也把功能正确性留作后续目标。数字来自论文自述。",
+          "url": "https://arxiv.org/abs/2612.15841",
+          "source": "arXiv"
+        }
+      ]
+    }
+  ],
+  "source_updates": "今日扫描 40 个源，全部成功。新增 Silvaco 官方站点 RSS（https://silvaco.com/feed/），用于收录其一手 EDA 产品发布。日常窗口 6 条中收录 svlang 0.9.0，并在同一条里说明同日的 0.9.1 语言服务更新。未收录：硅光白皮书落地页是 Siemens Calibre 流程的厂商介绍，且与昨日已报的硅光验证文章主题重复；周报里的 Sentaurus II 昨日已报；封装和 Panther Lake 不改变 EDA 工具或流程。补扫中今日首次进入候选的条目，筛选后补入 Vigil、OptiLean、PowerVeris、CheckmateRTL、RTL 综合语义报告和 VeriTune。未写入的首次候选包括高带宽闪存上的推理、光线追踪 GPU 仿真器校准、量子系综划分，以及与 EDA 无关的形式化分类。"
+}
