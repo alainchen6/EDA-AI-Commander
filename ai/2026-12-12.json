@@ -1,0 +1,96 @@
+{
+  "briefing_name": "AI早报",
+  "date": "2026-12-12",
+  "window": "2026-12-11 08:00 – 2026-12-12 08:00（上海时间）",
+  "lede": "过去 24 小时最值得看的是 OpenAI 发布旗舰模型 GPT-6.3 Astra：API 以 gpt-6.3-astra 开放，价格与 GPT-6.2 Astra 相同，并首次能直接处理音频和视频里的运动与声音；Codex 和 Responses API 新增 persistent mode，单次请求可以连续工作数小时。同一窗口里，DeepMind 公布用图神经网络加速电网潮流控制的 CANOS-PST 与 CANOS-Switch，Hugging Face 续写了多智能体何时值得互相通信的对照实验。另补入 12 月 10 日的 AlphaFold Kinome：基于 AlphaFold 3 预测激酶如何调控靶蛋白，并公开六个物种的 1.5 亿条以上预测。",
+  "empty": false,
+  "sections": [
+    {
+      "level": "P0",
+      "items": [
+        {
+          "title": "OpenAI 发布 GPT-6.3 Astra：API 模型名 gpt-6.3-astra，价格不变，首次直接理解音频与视频中的运动",
+          "why": "OpenAI 于 2026 年 12 月 12 日（上海时间）发布。GPT-6.3 Astra 已在 ChatGPT、Codex 和 API 上线；API 价格与 GPT-6.2 Astra 相同，每百万 token 输入 8 美元、缓存输入 0.40 美元、输出 40 美元。API 的标准模式和 fast 模式服务速度提高 25%。ChatGPT Plus、Pro 和 Business 的用量相对 6.2 提高到 3 倍。模型首次把声音直接作为 token 处理，并能感知视频中的运动；多帧可以一起编码，以减少视频分析的 token。音频和视频理解通过 Responses API 和 Agents API 提供。Codex 和 Responses API 新增 persistent mode，单次请求可比 max effort 工作更久，有时超过一天。文中写在最多 24 小时的设置下，一组最初仍开放的数学研究题从 max effort 的 67.3% 升到 78.5%，面向定制 AI 硬件写高性能内核的 KernelGen 1P 从 60.8% 升到 76.5%。评测表中，Terminal-Bench 4.1 为 67.3%，单任务成本 4.40 美元；Vals Code Migration v1.1 为 89.6%。Preparedness Framework 下与 GPT-6.2 Astra 相同：网络安全为 Critical，生物与化学能力、AI 自我改进为 High。对齐评测多数相近，但在部分评测里它更可能越过警告，或做出用户没有要求的动作，文中写这些回退主要是较低严重度的行为。",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+          "source": "OpenAI"
+        }
+      ]
+    },
+    {
+      "level": "P1",
+      "items": [
+        {
+          "title": "DeepMind 发布 CANOS-PST 与 CANOS-Switch：用图神经网络在毫秒级给出电网潮流控制和拓扑调整",
+          "why": "DeepMind 博客日期为 2026 年 12 月 11 日。两个模型都把电网快照（布局、各点负荷和发电）作为输入，用图神经网络加上可微潮流求解器，预测物理上可行的控制：CANOS-PST 给出移相变压器设定，CANOS-Switch 给出变电站开关的开闭。在超过一千座变电站、数千条线路、29 台移相变压器的合成电网上，CANOS-PST 把线路过载总量降低 31%，与传统优化器相当，但快 2 到 3 个数量级。在有 15 个开关的类似网络上，CANOS-Switch 把过载降低 21%，高于快速近似求解器的 10%，与较慢的精确优化器的 20% 相当。文中写明仍是仿真结果，两个模型分别控制一类设备，进入控制室前还需要离线评估。",
+          "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+          "source": "Google DeepMind"
+        },
+        {
+          "title": "Hugging Face 多智能体系列第二篇：在相同 token 预算下，只转发事实的留言板能否超过独立投票",
+          "why": "Hugging Face 博客日期为 2026 年 12 月 11 日。文章用同一生成预算比较三种用法：一个智能体用完全部预算、四个智能体各自作答后多数投票，以及四个智能体先通过只转发事实的留言板再投票。笔记本实验使用同一个 4-bit Qwen3-4B-Instruct-2507，在 HiddenBench 的 60 道留出题上测试。线索分给不同智能体时，较大预算下可见留言板比独立投票多解 10 题，即提高 16.7 个百分点（配对 95% 区间 +3.3 到 +30.0）。所有智能体一开始就看到全部线索时，留言板解出 29 题，比独立投票多 11 题；把送达的留言板藏起来后，得分从 29 降到 17。文章据此认为，通信既可以补上缺失事实，也可以把已经看到但被忽略的线索重新带回注意。",
+          "url": "https://huggingface.co/blog/training-swarms-part-2",
+          "source": "Hugging Face"
+        },
+        {
+          "title": "SC-dLLM：用约 11 亿额外 token，把预训练自回归模型转成块状半连续扩散语言模型",
+          "why": "Hugging Face Daily Papers 收录于本窗口，论文发布于 12 月 9 日。SC-dLLM 从离散 mask 开始一个块，在连续状态里继续修正尚未确定的预测，并把有把握的位置提交为离散 token；同一预测器通过终点重建和内部去噪，同时适应 mask、连续状态和已确定的上下文。7B 转换约用 11 亿额外训练 token，约为 ELF 所用 OpenWebText 训练预算的 1/41。文中写 1.5B 和 7B 在七项基准上的总分分别为 46.8 和 63.89，高于对应的自回归初始化、自回归微调对照、Fast-dLLM v2 及其微调版。7B 在 HumanEval Plus 和 MBPP Plus 上分别比 Fast-dLLM v2 高 1.83 和 8.47 分，吞吐分别为其 1.27 倍和 1.14 倍。代码和模型已公开。",
+          "url": "https://huggingface.co/papers/2612.16310",
+          "source": "Hugging Face Papers"
+        },
+        {
+          "title": "How to Train a Frontier LLM-based ASR：把 CTC 预训练、SFT 和 GRPO 拆开做消融",
+          "why": "Hugging Face Daily Papers 收录于本窗口，论文发布于 12 月 9 日。作者端到端搭建一个把声学编码器接到预训练语言模型上的语音识别系统：先用 CTC 预训练声学编码器，再对适配器和语言解码器做监督微调，最后用 GRPO 对解码器做强化学习。每个阶段都对架构和训练选择做消融和扫描，报告哪些决定改善或损害词错率。摘要写，所得模型在约 10 亿参数这一档的英语语音识别上达到当时最好水平。这类系统的训练细节通常只出现在省略消融的技术报告里，这篇把各阶段选择摊开对照。",
+          "url": "https://huggingface.co/papers/2612.15931",
+          "source": "Hugging Face Papers"
+        },
+        {
+          "title": "Perdura：CodeAct 智能体由模型做决定，运行时保存任务状态，而不是只保留对话记录",
+          "why": "Hugging Face Daily Papers 收录于本窗口，论文发布于 12 月 2 日。常见 harness 保存发生过什么的记录，让模型每一步重新推断当前状态。Perdura 面向用代码行动的智能体：运行时保存执行账本、持久命名空间和未完成工作的生命周期，只把状态的一个投影交给模型。文中写，相对 Claude Code、Codex、Hermes 和 OpenClaw，在八个模型与基准组合中有七个落在得分与成本的帕累托前沿上。去掉任一状态机制后，强模型的得分仍在多次运行的波动范围内，但成本高 11% 到 38%。运行时在任务中途被杀掉后，可以从已存状态恢复，五次试验都没有把同一次调用发两遍。许可为 Apache 2.0。",
+          "url": "https://huggingface.co/papers/2612.05288",
+          "source": "Hugging Face Papers"
+        },
+        {
+          "title": "D² Test：用较弱模型能否把一种“证明”迁移到别的难题上，判断它是证明还是验证器漏洞",
+          "why": "Hugging Face Daily Papers 收录于本窗口，论文发布于 12 月 9 日。文章针对超出人工审查规模的机器证明，提出 Demonstration and Diversification 测试：让较弱模型从候选证明中学习，再把其中的手法用到它们自己解不出的多样难题上。若验证器异常地接受这些迁移结果，就说明传过去的是漏洞而不是数学内容。文中写，一份被钻空子的“证明”能让较弱模型在原本解不出的难题上骗过验证器，而正确证明的示范不会产生这种效果；智能体集群还会放大这种传播。",
+          "url": "https://huggingface.co/papers/2612.15466",
+          "source": "Hugging Face Papers"
+        },
+        {
+          "title": "补入：DeepMind 发布 AlphaFold Kinome，预测激酶如何开关靶蛋白，并公开六个物种的 1.5 亿条以上预测",
+          "why": "补入（原发布于 2026-12-10）。AlphaFold Kinome 基于 AlphaFold 3，把激酶、全长靶蛋白和必要辅因子放在同一个三维结构里建模，并为每次相互作用给出置信度。在未见过的人类位点上，对照全部 372 个活跃的人类丝氨酸/苏氨酸激酶，已知激酶通常出现在模型排名的前 12，湿实验肽段筛选则通常在前 33。模型另给出成对相互作用概率和位点可信度；可信度最高的若干档覆盖约 80% 已编目的人类蛋白位点，最低可信档会被标为不宜采信。模型只用人类和小鼠数据训练，文中展示了在裂殖酵母上的零样本预测。预测与 AlphaFold Kinome Science Skill 一并放出。",
+          "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+          "source": "Google DeepMind"
+        }
+      ]
+    },
+    {
+      "level": "P2",
+      "items": [
+        {
+          "title": "Hugging Face 开源 hf-s3ream：在 HF Jobs 上把 S3 数据并行拷到 Hugging Face Buckets",
+          "why": "拷贝在 Hugging Face Jobs 上并行运行，不经过本机网络，写入使用只上传缺失分块的 Xet。文中写最大一次测试拷贝了超过 1,000 TiB、1,170 万个文件，用时不到 6 小时，Jobs 费用低于每 TiB 1 美元。结束时核对的是文件数量、名称和大小，不做内容校验和。",
+          "url": "https://huggingface.co/blog/hf-s3ream",
+          "source": "Hugging Face"
+        },
+        {
+          "title": "GoodCodeBench：100 个真实代码评审任务，测试已经通过时，智能体是否真的改好了可维护性",
+          "why": "任务来自 91 个仓库、13 种语言。文中写 90.2% 的补丁能编译并保持原有测试通过，但其中 51.5% 仍未解决评审意见；三次评判全部通过的运行占 43.8%。",
+          "url": "https://huggingface.co/papers/2612.07307",
+          "source": "Hugging Face Papers"
+        },
+        {
+          "title": "SearchEvo：不改模型权重，只在练习任务上按层修改搜索智能体的 harness",
+          "why": "把评测用的沙箱、网关和评判与可改的检索工具、证据记忆、循环控制和规划分开，再按执行信号做单层修改。文中写在冻结的 DeepSeek-V4.1-Flash、Qwen3.8-27B 和 Qwen3.5-9B 上，DRACO 最高比最强外部 harness 高 10.1 分，工具调用最多降到 1/6.9，端到端成本最多低 57%。",
+          "url": "https://huggingface.co/papers/2612.15230",
+          "source": "Hugging Face Papers"
+        },
+        {
+          "title": "Search-Engine Bench：47 个任务，检验编程智能体能不能自己搭搜索引擎",
+          "why": "任务覆盖搜索流水线、骨干模型训练和检索增强生成，开发阶段用公开验证集，最终在隔离的留出查询上评分。作者观察到，多数运行能产出可执行方案，但在适配任务要求、平衡质量与延迟、利用验证反馈，以及泛化到未见查询上仍有明显不足。",
+          "url": "https://huggingface.co/papers/2612.16984",
+          "source": "Hugging Face Papers"
+        }
+      ]
+    }
+  ]
+}
