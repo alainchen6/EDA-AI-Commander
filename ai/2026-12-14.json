@@ -1,0 +1,20 @@
+{
+  "briefing_name": "AI早报",
+  "date": "2026-12-14",
+  "window": "2026-12-13 08:00 – 2026-12-14 08:00（上海时间）",
+  "lede": "过去 24 小时没有新的模型、API 或重要开源发布。唯一值得一提的是 Simon Willison 对 GPT-6.3 Astra 的实测，拆解了它不用视频生成模型、而是靠生成参考图加写代码来做动画视频的做法。过去 30 天的候选里没有值得补入的漏报条目。",
+  "empty": false,
+  "sections": [
+    {
+      "level": "P2",
+      "items": [
+        {
+          "title": "Simon Willison 实测 GPT-6.3 Astra 的视频与 3D 生成：先生成参考图，再写 C++ 动画引擎合成视频",
+          "why": "GPT-6.3 Astra 本身已在 12 月 12 日早报报道，这篇是发布后的用法拆解。作者在 ChatGPT 的 Work 会话里用 Ultra 模式生成一段 30 秒动画：模型先用 image_gen 生成六张参考图，每张是三联画式的三格画面，再写一个自定义 C++ 动画引擎做动画，包括模拟眼泪的流体引擎、用代码生成旋转硬币和飘动纸币，以及从图像中抠出腿部再变形来表现骑车；旁白用 CMU Flite，配乐用 Python 经 ctypes 调用 FluidSynth，字幕用 Node 脚本渲染。按模型自己的说法，代码共约 1,635 行 C++、660 行 Python 和 158 行 JavaScript，构建脚本已由作者放到 GitHub。另一项 Blender 实验里，模型生成的鹦鹉只有镜头内可见的部分被建模，播放时脸部动作与身体不衔接。",
+          "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+          "source": "Simon Willison"
+        }
+      ]
+    }
+  ]
+}
