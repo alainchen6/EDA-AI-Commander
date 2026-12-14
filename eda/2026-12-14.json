@@ -1,0 +1,21 @@
+{
+  "briefing_name": "EDA早报",
+  "date": "2026-12-14",
+  "window": "2026-12-13 08:00 – 2026-12-14 08:00（上海时间）",
+  "lede": "过去 24 小时没有必读级的新工具或流程发布。值得知道的是 SemiWiki 对初创公司 Cadstrom 的访谈：它把原理图检查做成随编辑进行的持续校验，并称 Underline 已进入公开测试，可在 Altium、KiCad 和 OrCAD X Capture 里标出问题。官方公开测试文章的日期是 2026-12-07，不是今天。",
+  "empty": false,
+  "sections": [
+    {
+      "level": "P2",
+      "items": [
+        {
+          "title": "Cadstrom 访谈：Underline 把基于数据手册的原理图检查放进编辑过程",
+          "why": "SemiWiki 在 12 月 13 日刊出对 Cadstrom 的 CEO 访谈。Cadstrom 做 PCB 原理图的持续校验：把原理图编成电源轨、驱动、接收和总线的电气模型，再用确定性检查对照从数据手册抽出的绝对最大额定值、推荐工作条件、逻辑阈值和引脚功能，每条发现附上测得值、限值和出处。访谈称 Underline 已进入公开测试，在原理图编辑器里检查每一次放置和连线，并直接在图上标出过压、反馈网络配置不当等问题。官方发布文章写明公开测试开始于 2026-12-07，支持 Altium Designer、KiCad 和 OrCAD X Capture，并称不必预先配置规则。这些能力描述来自公司访谈和自家发布文章，没有可独立核对的检出率或对照实验。对原理图和 PCB 工具开发者，值得知道的是校验正在从设计完成后的 ERC/DRC 和人工评审，前移到编辑当下的、带数据手册证据的行内提示。",
+          "url": "https://www.cadstrom.io/resources/introducing-underline",
+          "source": "Cadstrom"
+        }
+      ]
+    }
+  ],
+  "source_updates": "今日首次扫描时 arxiv-cs-ar 返回 HTTP 429，arxiv-cs-lo 与 arxiv-cs-lg 读取超时；稍后重跑，40 个源全部成功。日常窗口 6 条中收录 Cadstrom 访谈所介绍的原理图持续校验，一手链接用官方 Underline 公开测试文章。未收录：Semiconductor Engineering 转载的 WaferSim 论文已在 12 月 11 日早报写过；svlang 0.10.1 的发布说明是 Logic4 / RTL 中间表示修复和 IP-XACT UTF-8 安全，属于补丁；InfiniNode 访谈主体是 NoC 与缓存一致性 IP，不是 EDA 工具或流程变化；高带宽闪存用于单卡推理、TSMC 绿色空运不改变 EDA 工具。补扫条目均已在此前候选中出现并已筛选过，今日不再重复写入。Cadstrom 官网资源页目前没有可用的官方 RSS，因此未加入信源。今日无新增或停用信源。"
+}
