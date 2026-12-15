@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI早报 · 2026-12-15</title>
+  <style>
+    :root {
+      --bg: #efebe3;
+      --paper: #fffcf7;
+      --ink: #1b1814;
+      --muted: #6d675c;
+      --line: #e4ddd0;
+      --accent: #9c3b16;
+      --p0: #9c3b16;
+      --p0-bg: #f8ebe4;
+      --p1: #215246;
+      --p1-bg: #e7f0ec;
+      --p2: #5c574e;
+      --p2-bg: #eeebe4;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "Source Han Sans SC", "Noto Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "WenQuanYi Micro Hei", sans-serif;
+      font-size: 16px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    .sheet {
+      max-width: 720px;
+      margin: 32px auto;
+      background: var(--paper);
+      padding: 40px 40px 32px;
+      border-radius: 6px;
+      box-shadow: 0 1px 2px rgba(27, 24, 20, 0.04), 0 12px 32px rgba(27, 24, 20, 0.06);
+    }
+    header.mast {
+      border-bottom: 2px solid var(--ink);
+      padding-bottom: 20px;
+      margin-bottom: 28px;
+    }
+    .kicker {
+      margin: 0 0 8px;
+      font-size: 11px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 600;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      line-height: 1.2;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+    .meta {
+      margin: 0;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .lede {
+      margin: 0 0 32px;
+      font-size: 18px;
+      line-height: 1.7;
+    }
+    section.group { margin: 0 0 32px; }
+    section.group h2 {
+      margin: 0 0 14px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .pill {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 999px;
+      letter-spacing: 0.06em;
+    }
+    .pill.p0 { color: var(--p0); background: var(--p0-bg); }
+    .pill.p1 { color: var(--p1); background: var(--p1-bg); }
+    .pill.p2 { color: var(--p2); background: var(--p2-bg); }
+    ol.items {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    ol.items li {
+      padding: 14px 0;
+      border-top: 1px solid var(--line);
+    }
+    ol.items li:last-child { padding-bottom: 0; }
+    ol.items h3 {
+      margin: 0 0 6px;
+      font-size: 17px;
+      font-weight: 650;
+      line-height: 1.4;
+    }
+    ol.items h3 a {
+      color: var(--ink);
+      text-decoration: none;
+    }
+    ol.items h3 a:hover { color: var(--accent); }
+    .why { margin: 0 0 8px; color: var(--ink); }
+    .src { margin: 0; font-size: 13px; }
+    .src a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
+    .empty {
+      padding: 20px 0 8px;
+      color: var(--muted);
+      font-size: 16px;
+    }
+    .source-updates {
+      margin: 8px 0 28px;
+      padding: 14px 16px;
+      background: #f3efe6;
+      border-left: 3px solid var(--ink);
+      font-size: 14px;
+    }
+    .source-updates .label {
+      display: block;
+      font-size: 11px;
+      letter-spacing: 0.12em;
+      color: var(--muted);
+      margin-bottom: 6px;
+      font-weight: 600;
+    }
+    footer.colophon {
+      border-top: 1px solid var(--line);
+      margin-top: 12px;
+      padding-top: 16px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+    @media (max-width: 640px) {
+      .sheet { margin: 0; padding: 28px 20px 24px; border-radius: 0; box-shadow: none; }
+      h1 { font-size: 24px; }
+      .lede { font-size: 17px; }
+    }
+    @media print {
+      body { background: #fff; }
+      .sheet { margin: 0; padding: 0; box-shadow: none; max-width: none; }
+    }
+  </style>
+</head>
+<body>
+  <article class="sheet">
+    <header class="mast">
+      <p class="kicker">工作日早报</p>
+      <h1>AI早报</h1>
+      <p class="meta">2026年12月15日 星期二 · 2026-12-14 08:00 – 2026-12-15 08:00（上海时间）</p>
+    </header>
+    <p class="lede">过去 24 小时最值得看的是 DeepSeek 把 V4.1 Flash 更新到 DeepSeek-V4.1-Flash-1214：API 调用名和价格不变，权重以 MIT 许可放出，重点提升了编码智能体和电脑操作能力。同一窗口里，OpenAI 在 macOS 版 ChatGPT 桌面应用推出实时电脑操作功能 Skydive，IBM Research 发布把请求编译成带自检程序的推理方法 Programmatic Inference，通义千问开源了图像生成与编辑模型 Qwen-Image-2.1。另外补入 12 月 6 日 Ollama v0.40.22 的会话分页功能。</p>
+<section class="group"><h2><span class="pill p0">P0 必读</span></h2>
+<ol class="items">
+<li>
+<h3><a href="https://api-docs.deepseek.com/zh-cn/updates/">DeepSeek 更新 V4.1 Flash 至 DeepSeek-V4.1-Flash-1214，权重以 MIT 许可开源</a></h3>
+<p class="why">DeepSeek API 更新日志（2026-12-14）写明，V4.1 Flash 迭代到 1214 版，官方网页端、APP 与 API 已同步切换；API 仍用 deepseek-flash 调用，价格不变。官方称该模型由英伟达 GPU 与昇腾 950DT 联合训练。与 1017 版相比：Terminal-Bench 4.1 从 39.2 升到 61.1，Terminal-Bench Science 0.1 从 11.3 升到 46.5，SWE-sweep 从 4.9 升到 13.1，OSWorld V2.1（官方无网子集 82 题）从 74.9 升到 83.3，THU-ResearchMath 从 42.7 升到 65.7；编码智能体分数在 Claude Code 框架下测得。官方称总输出长度与前代相近，靠并行工具调用减少等待工具返回的轮次，从而缩短端到端耗时。重点强化了自主操作电脑的长程任务能力，可在 DeepSeek Harness、Codex、Claude Code、OpenCode 等框架中调用。Hugging Face 仓库标注 763B 参数，许可 MIT，推荐上下文 100 万 token；仓库同时提供 encoding 目录下的提示编码参考实现，以及 Rust 编写、带 Python 绑定的 deepseek-recipe，用于在 Messages、Chat Completions、Responses 三种请求格式与 DeepSeek 提示之间转换并解析输出。</p>
+<p class="src"><a href="https://api-docs.deepseek.com/zh-cn/updates/">DeepSeek API 文档</a></p>
+</li>
+</ol>
+</section>
+<section class="group"><h2><span class="pill p1">P1 建议看</span></h2>
+<ol class="items">
+<li>
+<h3><a href="https://openai.com/index/meet-skydive">OpenAI 推出 Skydive：ChatGPT 实时看屏幕、操作 Mac，改为持续视频流输入</a></h3>
+<p class="why">Skydive 在 macOS 版 ChatGPT 桌面应用中让模型实时查看并操作电脑，支持文字或语音指令，并可在屏幕上叠加标注。实现上不再沿用“截图—发给模型—再截图”的循环，而是把整个桌面的实时视频流持续送给模型，语音则以音频 token 流直接输入；官方称因此模型能感知时间流逝。测速方面，官方称对屏幕变化作出点击的响应时间，默认档比同一模型（GPT-6.1 Terra）在原有 ChatGPT 电脑操作中快 17 倍，最快档快 26 倍；OSWorld 2.1 上准确率与原有功能相近，但每题约 2 分钟，此前约 11 分钟。目前面向欧洲经济区、英国、瑞士以外的 Pro 用户和全球 Business Premium 用户开放，Windows 版尚未推出。</p>
+<p class="src"><a href="https://openai.com/index/meet-skydive">OpenAI</a></p>
+</li>
+<li>
+<h3><a href="https://huggingface.co/blog/ibm-research/programmatic-inference">IBM Research 发布 Programmatic Inference：把请求编译成带检查与局部修复的程序</a></h3>
+<p class="why">Programmatic Inference（ProgInf）分两部分：Program Generator 为每个请求写一段 Python 程序，把请求中明示或隐含的要求写成 Python 检查或模型判断；Executor 执行程序里的模型调用，检查失败时带反馈重试对应调用，重试次数有上限。示例用 Granite 4.1：生成器只训练一个 LoRA，执行器用未加适配器的基座模型，程序基于开源库 Mellea，在受限沙箱中运行，返回结果同时附带程序和执行轨迹。官方在 3B 和 8B 两档上测七个指令遵循基准，平均分分别提高 4.7 和 5.3 分；3B 加 ProgInf 的平均分 42.1，略高于直接作答的 8B（41.0）。</p>
+<p class="src"><a href="https://huggingface.co/blog/ibm-research/programmatic-inference">Hugging Face Blog / IBM Research</a></p>
+</li>
+<li>
+<h3><a href="https://huggingface.co/Qwen/Qwen-Image-2.1">通义千问开源 Qwen-Image-2.1：统一文生图、图像编辑与透明图生成</a></h3>
+<p class="why">Qwen-Image-2.1 把文生图、单图与多图编辑、透明（RGBA）图生成放进同一个模型，视觉生成部分为 7B 参数（32 层单流 DiT）。技术报告称使用潜空间对齐的 RGB 与 RGBA VAE，在 RGB 潜空间训练的模型可以不重新训练就换用 RGBA 解码器；后训练把面向普通图像的强化学习和面向透明度的继续训练分开进行，再用在策略蒸馏合并。推理上采用混合粒度因果注意力：文本 token 按 token 级因果掩码，图像 token 按块级因果掩码，使输入图像和编辑指令可以预先算成静态 KV cache，在所有去噪步复用；在 1024×1024、带 8 张同分辨率参考图的设置下，端到端比全注意力基线快 6.70 倍。Hugging Face 模型页标注许可为 qwen-research。</p>
+<p class="src"><a href="https://huggingface.co/Qwen/Qwen-Image-2.1">Hugging Face / Qwen</a></p>
+</li>
+<li>
+<h3><a href="https://github.com/zach0028/oxil">OXIL：面向 Apple Silicon 的 Qwen4 推理引擎，约百万 token 上下文冷启动恢复约 24 秒</a></h3>
+<p class="why">OXIL 是用 Rust、C++20 和自写 Metal 内核、直接基于 libmlx 实现的推理引擎，v0.1 面向 Qwen4-35B-A3B 这类混合 MoE 架构，Apache-2.0。作者在 2021 款 M1 Max（64 GB）上报告：约 1M（986.4K）token 的上下文重启服务后从 NVMe 恢复需 24.08 秒，进程占用约 43.2 GB 内存；编码解码 102–135 tok/s，冷 prefill 717 tok/s。架构文档说明了三层上下文缓存：内存中的 4 槽会话池、针对混合线性注意力的非前缀中段缓存（拼接后用漂移检测，超限就回退到精确重算），以及 NVMe 持久化；KV 用 Walsh-Hadamard 旋转加 4-bit 量化压缩，长上下文用 Quest 式稀疏注意力，并在块扩散草稿与 MTP 草稿之间自适应切换做无损推测解码。数据为作者自测。</p>
+<p class="src"><a href="https://github.com/zach0028/oxil">GitHub / OXIL</a></p>
+</li>
+<li>
+<h3><a href="https://arxiv.org/abs/2612.13771">论文 Async Attention：把注意力移出解码关键路径</a></h3>
+<p class="why">长上下文解码时，各层要等注意力读完不断增长的 KV cache。这篇论文提出异步注意力：延后若干步再使用注意力输出，使注意力可以与后续层并行计算、跨相邻 token 合批以共享 KV 读取，或在 CPU 上对卸载到内存的 KV cache 做稀疏注意力或检索，同时让 GPU 显存占用保持不变；prefill 和序列并行训练不会因此加速。作者在约 12B 参数 MoE、约 3.5T 训练 token 的规模上做对照实验，平均准确率下降 0.3 个百分点；在 128k 到 10M 上下文长度上，注意力解码延迟分别降低 1.9–4.9 倍（GPU 稠密）、3.3–7.5 倍（GPU 稀疏）和至少 52–124 倍（CPU 稀疏）。</p>
+<p class="src"><a href="https://arxiv.org/abs/2612.13771">arXiv</a></p>
+</li>
+<li>
+<h3><a href="https://huggingface.co/papers/2612.09384">论文 SiliconCoder：面向半导体设计流程的 27B 代码模型</a></h3>
+<p class="why">SiliconCoder 基于 Qwen3.8-27B，针对 RTL、VHDL、Python 硬件描述语言、SPICE 网表和设计规则脚本等半导体工程代码。方法是把设计流程的六个阶段对应到 21 个开源软件包，按软件包功能建立知识树；根据模型在留出的知识树任务上的表现找出能力缺口，多轮定向收集并合成可自动验证的编码任务。训练先蒸馏经校验的教师回答，增益停滞后再用模型自身经校验的回答训练；某任务全部样本都未通过校验时，用标准答案辅助诊断并生成修复轨迹。论文称在 10 个硬件相关编码基准上平均分从基座的 52.47% 升到 70.93%，平均输出 token 减少 37.2%；与 2.8T 参数的蒸馏教师 Kimi K3（70.97%）基本持平。作者在论文页说明已开源。</p>
+<p class="src"><a href="https://huggingface.co/papers/2612.09384">Hugging Face Papers</a></p>
+</li>
+</ol>
+</section>
+<section class="group"><h2><span class="pill p2">P2 知晓即可</span></h2>
+<ol class="items">
+<li>
+<h3><a href="https://github.com/ollama/ollama/releases/tag/v0.40.23-rc0">Ollama 发布 v0.40.23-rc0（预发布）</a></h3>
+<p class="why">预发布版本。MLX 运行时新增 Qwen MoE 路由专家的 Metal 内核，以及面向 Qwen4 和 3.8 flash next 稀疏注意力的 QSA 融合 Metal 内核，并把这两种模型的 PLE 行改为在 MLX 线程之外从主机文件预取；另加入 Inkling 2 Small 和 Nemotron Bolt 支持。</p>
+<p class="src"><a href="https://github.com/ollama/ollama/releases/tag/v0.40.23-rc0">GitHub / Ollama</a></p>
+</li>
+<li>
+<h3><a href="https://github.com/gradiated/grad">Grad：面向开发者的开源后训练工具栈（测试版）</a></h3>
+<p class="why">Grad 用命令行管理小模型（100M–27B）的后训练任务，可从 Langfuse、LangSmith、Braintrust、PostHog 等导入线上调用记录，内置用于训练路由、决策模型或强化学习的配方，产物为 LoRA 适配器，可自行用 vLLM 或 SGLang 部署；支持本地运行或在 Kubernetes 上自托管。项目仍处于 beta，接口可能变动。</p>
+<p class="src"><a href="https://github.com/gradiated/grad">GitHub / Grad</a></p>
+</li>
+<li>
+<h3><a href="https://developer.nvidia.com/blog/discover-reusable-mip-algorithms-with-coding-agents-and-nvidia-cuopt/">NVIDIA 发布 cuOpt 的 MIP 算法发现 skill，让编码智能体自动做求解实验</a></h3>
+<p class="why">该 skill 给编码智能体一套研究流程：在同一问题族的少量开发实例上反复试验重新建模、调参、自定义启发式或组合多次 cuOpt 求解，产出可复用的 Python 程序，再用研究循环之外的留出实例检验。NVIDIA 称在 FrontierOR 的一个生产计划任务上，给三小时研究预算后，所得程序在四个留出实例上把平均最优性差距降到 0.67%，比默认 cuOpt 设置低两个数量级以上，单实例求解时限同为 10 分钟。</p>
+<p class="src"><a href="https://developer.nvidia.com/blog/discover-reusable-mip-algorithms-with-coding-agents-and-nvidia-cuopt/">NVIDIA Developer Blog</a></p>
+</li>
+<li>
+<h3><a href="https://arxiv.org/abs/2612.14598">论文 VistaSpec：缓解长程多模态智能体中推测解码加速随轮次衰减的问题</a></h3>
+<p class="why">作者发现特征级草稿模型直接用于长程多模态智能体时，加速比会随交互轮次增加而下降，原因是未裁剪的草稿缓存带来旋转位置间隔，以及目标模型隐藏特征中过去图像的偏移。VistaSpec 无需重新训练且保持无损：按轮次裁剪草稿缓存中较早的轮次并压成连续位置，再用视觉门控的低秩残差校正偏移的目标特征。论文称在三种目标架构、七种草稿模型上，最高比自回归解码快 5.79 倍，比原生草稿模型快 2.29–2.86 倍，贪心输出完全一致。</p>
+<p class="src"><a href="https://arxiv.org/abs/2612.14598">arXiv</a></p>
+</li>
+<li>
+<h3><a href="https://github.com/ollama/ollama/releases/tag/v0.40.22">补入：Ollama v0.40.22 为 MLX 运行时加入会话分页</a></h3>
+<p class="why">补入（原发布于 2026-12-06）。Ollama 的 MLX 运行时会把不活跃的会话分页写入磁盘，之后再回来时，即使模型已被卸载、换过模型或 Ollama 重启，也从上次保存的检查点继续，不必重新处理提示。分页自动进行且有上限：未使用的会话 24 小时后过期，最多占用文件系统的 10%，并至少保留 5% 的磁盘空闲；大小、过期时间和位置可调，也可关闭。同一版本还在 Apple 硬件上加入 DeepSeek V4.1 Flash 的本地支持，官方称至少需要 300 GB 显存。</p>
+<p class="src"><a href="https://github.com/ollama/ollama/releases/tag/v0.40.22">GitHub / Ollama</a></p>
+</li>
+</ol>
+</section>
+    <footer class="colophon">共用模板 v1 · 请勿改版 · 生成于 2026-12-15 08:06（上海时间）</footer>
+  </article>
+</body>
+</html>
