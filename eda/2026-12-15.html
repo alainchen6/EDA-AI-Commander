@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EDA早报 · 2026-12-15</title>
+  <style>
+    :root {
+      --bg: #efebe3;
+      --paper: #fffcf7;
+      --ink: #1b1814;
+      --muted: #6d675c;
+      --line: #e4ddd0;
+      --accent: #9c3b16;
+      --p0: #9c3b16;
+      --p0-bg: #f8ebe4;
+      --p1: #215246;
+      --p1-bg: #e7f0ec;
+      --p2: #5c574e;
+      --p2-bg: #eeebe4;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "Source Han Sans SC", "Noto Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "WenQuanYi Micro Hei", sans-serif;
+      font-size: 16px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    .sheet {
+      max-width: 720px;
+      margin: 32px auto;
+      background: var(--paper);
+      padding: 40px 40px 32px;
+      border-radius: 6px;
+      box-shadow: 0 1px 2px rgba(27, 24, 20, 0.04), 0 12px 32px rgba(27, 24, 20, 0.06);
+    }
+    header.mast {
+      border-bottom: 2px solid var(--ink);
+      padding-bottom: 20px;
+      margin-bottom: 28px;
+    }
+    .kicker {
+      margin: 0 0 8px;
+      font-size: 11px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 600;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      line-height: 1.2;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+    .meta {
+      margin: 0;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .lede {
+      margin: 0 0 32px;
+      font-size: 18px;
+      line-height: 1.7;
+    }
+    section.group { margin: 0 0 32px; }
+    section.group h2 {
+      margin: 0 0 14px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .pill {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 999px;
+      letter-spacing: 0.06em;
+    }
+    .pill.p0 { color: var(--p0); background: var(--p0-bg); }
+    .pill.p1 { color: var(--p1); background: var(--p1-bg); }
+    .pill.p2 { color: var(--p2); background: var(--p2-bg); }
+    ol.items {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    ol.items li {
+      padding: 14px 0;
+      border-top: 1px solid var(--line);
+    }
+    ol.items li:last-child { padding-bottom: 0; }
+    ol.items h3 {
+      margin: 0 0 6px;
+      font-size: 17px;
+      font-weight: 650;
+      line-height: 1.4;
+    }
+    ol.items h3 a {
+      color: var(--ink);
+      text-decoration: none;
+    }
+    ol.items h3 a:hover { color: var(--accent); }
+    .why { margin: 0 0 8px; color: var(--ink); }
+    .src { margin: 0; font-size: 13px; }
+    .src a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
+    .empty {
+      padding: 20px 0 8px;
+      color: var(--muted);
+      font-size: 16px;
+    }
+    .source-updates {
+      margin: 8px 0 28px;
+      padding: 14px 16px;
+      background: #f3efe6;
+      border-left: 3px solid var(--ink);
+      font-size: 14px;
+    }
+    .source-updates .label {
+      display: block;
+      font-size: 11px;
+      letter-spacing: 0.12em;
+      color: var(--muted);
+      margin-bottom: 6px;
+      font-weight: 600;
+    }
+    footer.colophon {
+      border-top: 1px solid var(--line);
+      margin-top: 12px;
+      padding-top: 16px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+    @media (max-width: 640px) {
+      .sheet { margin: 0; padding: 28px 20px 24px; border-radius: 0; box-shadow: none; }
+      h1 { font-size: 24px; }
+      .lede { font-size: 17px; }
+    }
+    @media print {
+      body { background: #fff; }
+      .sheet { margin: 0; padding: 0; box-shadow: none; max-width: none; }
+    }
+  </style>
+</head>
+<body>
+  <article class="sheet">
+    <header class="mast">
+      <p class="kicker">工作日早报</p>
+      <h1>EDA早报</h1>
+      <p class="meta">2026年12月15日 星期二 · 2026-12-14 08:00 – 2026-12-15 08:00（上海时间）</p>
+    </header>
+    <p class="lede">过去 24 小时最值得看的是开源前端 Surelog 2.1：在 2.0 引入 VHDL 之后补上库与分别编译，并把从 ANTLR 文法生成的递归下降解析器设为默认，解析速度明显提升。另有美国对背面供电相关专用设计软件新增出口许可要求，以及三篇此前漏掉的论文作为补入。</p>
+<section class="group"><h2><span class="pill p1">P1 建议看</span></h2>
+<ol class="items">
+<li>
+<h3><a href="https://github.com/chipsalliance/Surelog/releases/tag/v2.1">Surelog 2.1：VHDL 库与分别编译，递归下降解析器成为默认</a></h3>
+<p class="why">开源前端 Surelog 在 12 月 13 日早报写过的 2.0（VHDL-2019 与混合语言，Alpha）之后发布 2.1。发布说明列出 VHDL 库（--work、&lt;lib&gt;@&lt;entity&gt;）和分别编译，包按导入顺序编译；预编译 Synopsys 包到 ieee 库；-synth 保留断言和 display，丢掉 VHDL 不可综合构造。混合语言方面补了 configuration、跨 SV/VHDL 边界的包、defparam、bind、位置 generic 覆盖、无约束端口，以及绑定到 VHDL generic type 的 SV 类型。另一处变化是解析器：PR #4563 从现有 SV 和 VHDL 的 ANTLR 文法生成递归下降解析器并默认启用，称生成的语法树与 ANTLR 完全相同，预处理和被新解析器拒绝的文件仍交给 ANTLR 报错；可用 -nordparser 或 SURELOG_RDPARSER 切回。项目给出的对比是 UVM 1800.2-2020 解析从 33.0 秒降到 0.70 秒，全回归语料从 593 秒降到 182 秒，VHDL 套件从 410 秒降到 76 秒，并称 40,879 个文件两边语法树一致，CVA6、OpenTitan otbn_core 等大核的 UHDM 逐字节相同。这些数字来自项目自己的 PR 描述。对开源前端和混合语言流程的开发者，2.1 既推进了 VHDL 的工程化用法，也换掉了默认解析器，升级后值得用 -rdparser-check 对照一次。</p>
+<p class="src"><a href="https://github.com/chipsalliance/Surelog/releases/tag/v2.1">GitHub · chipsalliance/Surelog</a></p>
+</li>
+<li>
+<h3><a href="https://arxiv.org/abs/2612.18767">补入：Axilicon 在 Lean 4 里把 RTL、门级和布线后网表连成一条可检查的证明</a></h3>
+<p class="why">补入（原发布 2026-12-12；今日扫描首次进入候选）。流片前的检查清单里，仿真覆盖、属性检查、RTL 到门级等价、CDC、时序和版图检查各自只对设计的某一种形态给出通过，没有工具把它们合成“网表满足规格”这一个结论。Axilicon 在 Lean 4 证明助手里证明这个结论：它与开源 LibreLane 流程并行运行，编译器 Lean Chip Engine 把 Yosys 网表在 RTL 和 sky130 门级分别译成可执行的 Lean 模型，每个单元一条固定规则；Yosys 留下未定义值的地方，模型得到一个自由输入，没有精确规则的单元会被拒绝。层与层之间用精化证明连接，因此对 RTL 证明的规格，对每一个精化它的门级网表也成立。每个时钟和异步复位是单独的事件，跨时钟域采样的寄存器可以捕获新旧位的任意组合，所以关于跨域的证明对亚稳态的每一种分辨方式都成立。每条证明由 Lean 内核检查，SAT 步骤还信任 Lean 编译器。论文在三个开源设计上应用：2x2 脉动乘法器从 RTL 到 sky130 门级再到布线后网表整条链成立；双时钟 FIFO 的 RTL 模型满足按其文档写出的十二条性质；2,244 个触发器的 AXI4-Lite 交叉开关用来测试精化证明的规模。对做形式验证和开源流程的开发者，这是把分散的检查结果收成一个机器可查结论的一种做法。</p>
+<p class="src"><a href="https://arxiv.org/abs/2612.18767">arXiv</a></p>
+</li>
+<li>
+<h3><a href="https://arxiv.org/abs/2612.18509">补入：用变异测试衡量 LLM 生成的 RTL 断言到底覆盖了多少</a></h3>
+<p class="why">补入（原发布 2026-12-11；今日扫描首次进入候选）。大模型能很快为 RTL 写出断言，但形式检查通过并不说明断言充分表达了设计意图。论文给出三部分框架：变异测试暴露断言覆盖的缺口并指导修改；用 RTL 结构在求解前给出求解器建议；检查失败时由大模型起草对失败轨迹的解释，再由工程师对照证据核对。在一个 SPI 控制器上，两轮测试平台修改把有效变异杀死率从 66.7% 提高到 88.9%，额外的变异还暴露出设计与规格不一致。十三个设计中有九个在各自的变异测试下达到 85% 的目标；对存活变异的诊断区分了测试平台不足、变异集合本身的局限和验证条件的局限。求解器选择使运行时间相差 50 倍以上。对把断言生成接进形式验证流程的开发者，这提供了一个不依赖“检查通过”本身、而用变异杀死率衡量断言质量的办法。</p>
+<p class="src"><a href="https://arxiv.org/abs/2612.18509">arXiv</a></p>
+</li>
+</ol>
+</section>
+<section class="group"><h2><span class="pill p2">P2 知晓即可</span></h2>
+<ol class="items">
+<li>
+<h3><a href="https://semiwiki.com/semiconductor-manufacturers/intel/377483-what-new-backside-power-delivery-export-controls-mean-for-chip-designers-and-foundries/">美国对背面供电相关的专用芯片设计软件新增全球许可要求</a></h3>
+<p class="why">SemiWiki 梳理美国商务部工业与安全局（BIS）的新规：对用于开发或制造背面供电（backside power delivery）芯片的某些软件和技术，新增全球范围的出口许可要求。新设 ECCN 3D007，覆盖专门为开发带背面供电结构的集成电路而设计、且未在别处列明的电子设计软件；文章指出，判断落在“软件是专门为何设计”，专门支持背面供电设计的工具比流程中顺带用到的通用工具更直接涉及。ECCN 3E005 覆盖相关开发与生产技术，明确包括工艺配方。受控的出口、再出口和外国境内转移需逐案审查许可，对 A:5 国家组的合格目的地有有限例外；成品芯片仍按既有硬件分类。对 EDA 厂商和跨国设计团队，值得知道的是出口管制开始按某一种设计结构去界定专用设计软件，而不只是管制成品芯片。</p>
+<p class="src"><a href="https://semiwiki.com/semiconductor-manufacturers/intel/377483-what-new-backside-power-delivery-export-controls-mean-for-chip-designers-and-foundries/">SemiWiki</a></p>
+</li>
+<li>
+<h3><a href="https://arxiv.org/abs/2612.18739">补入：四个 AI 模型驱动开源 EDA，完成一颗 sky130 VCO ΔΣ ADC 的设计、版图和签核</a></h3>
+<p class="why">补入（原发布 2026-12-12；今日扫描首次进入候选）。论文介绍一颗 1.8 V 二阶连续时间 VCO ΔΣ ADC，在 SkyWater 130 nm 上完成，称在极少人工指导下由四个 AI 模型（Gemini 4 Neon、MiniMax M4、Claude Opus 5.5、Claude Fable 5.2）驱动开源 EDA 流程，在 Git 下完成设计、版图和签核，没有用 GUI 手工画版图。芯片放在一个 Tiny Tapeout 1x2 模拟单元内（0.036 mm²），并称公开了代码、GDS 和原理图。全晶体管 BSIM4 后仿真结果为 SNDR 77.2–79.5 dB，调制器功耗 301 µW，通过 DRC、LVS、时序和 Tiny Tapeout 预检查。这些是论文自述，且结果来自后仿真而非硅测。对关注模拟开源流程的工具开发者，这是一个由模型驱动、可对照公开产物的模拟设计案例。</p>
+<p class="src"><a href="https://arxiv.org/abs/2612.18739">arXiv</a></p>
+</li>
+</ol>
+</section>
+<aside class="source-updates"><span class="label">信源变更</span>今日扫描 40 个源，全部成功。日常窗口 15 条中收录 Surelog 2.1 和背面供电设计软件的出口管制梳理。未收录：AMIQ CTO 访谈提到的 DVT IDE 内置 SystemVerilog 仿真器是 2026-11-17 的发布，访谈本身没有新的能力变化；Siemens 关于 DFT 后 CDC 分析的文章是既有 Questa CDC 与 Tessent 流程的介绍；Innova 网络研讨会预告、SemiEngineering 转载的存储与加速器论文、CEA-Leti 混合键合和氮化硼介质等属于器件或封装研究，不改变 EDA 工具或流程。补扫中有 10 条此前候选里没有出现过，其中收录 Axilicon、LLM 断言质量的形式验证，以及 AI 模型驱动开源 EDA 的模拟 ADC 三篇论文，其余为架构、加速器或通用智能体治理，未收录。AMIQ 官网的 /feed/、/blog/feed/、/press-releases/feed/ 和 /rss.xml 均返回 404，没有可用的官方 RSS，因此未加入信源。今日无新增或停用信源。</aside>
+    <footer class="colophon">共用模板 v1 · 请勿改版 · 生成于 2026-12-15 08:08（上海时间）</footer>
+  </article>
+</body>
+</html>
