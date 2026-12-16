@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EDA早报 · 2026-12-16</title>
+  <style>
+    :root {
+      --bg: #efebe3;
+      --paper: #fffcf7;
+      --ink: #1b1814;
+      --muted: #6d675c;
+      --line: #e4ddd0;
+      --accent: #9c3b16;
+      --p0: #9c3b16;
+      --p0-bg: #f8ebe4;
+      --p1: #215246;
+      --p1-bg: #e7f0ec;
+      --p2: #5c574e;
+      --p2-bg: #eeebe4;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "Source Han Sans SC", "Noto Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "WenQuanYi Micro Hei", sans-serif;
+      font-size: 16px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    .sheet {
+      max-width: 720px;
+      margin: 32px auto;
+      background: var(--paper);
+      padding: 40px 40px 32px;
+      border-radius: 6px;
+      box-shadow: 0 1px 2px rgba(27, 24, 20, 0.04), 0 12px 32px rgba(27, 24, 20, 0.06);
+    }
+    header.mast {
+      border-bottom: 2px solid var(--ink);
+      padding-bottom: 20px;
+      margin-bottom: 28px;
+    }
+    .kicker {
+      margin: 0 0 8px;
+      font-size: 11px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 600;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      line-height: 1.2;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+    .meta {
+      margin: 0;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .lede {
+      margin: 0 0 32px;
+      font-size: 18px;
+      line-height: 1.7;
+    }
+    section.group { margin: 0 0 32px; }
+    section.group h2 {
+      margin: 0 0 14px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .pill {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 999px;
+      letter-spacing: 0.06em;
+    }
+    .pill.p0 { color: var(--p0); background: var(--p0-bg); }
+    .pill.p1 { color: var(--p1); background: var(--p1-bg); }
+    .pill.p2 { color: var(--p2); background: var(--p2-bg); }
+    ol.items {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    ol.items li {
+      padding: 14px 0;
+      border-top: 1px solid var(--line);
+    }
+    ol.items li:last-child { padding-bottom: 0; }
+    ol.items h3 {
+      margin: 0 0 6px;
+      font-size: 17px;
+      font-weight: 650;
+      line-height: 1.4;
+    }
+    ol.items h3 a {
+      color: var(--ink);
+      text-decoration: none;
+    }
+    ol.items h3 a:hover { color: var(--accent); }
+    .why { margin: 0 0 8px; color: var(--ink); }
+    .src { margin: 0; font-size: 13px; }
+    .src a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
+    .empty {
+      padding: 20px 0 8px;
+      color: var(--muted);
+      font-size: 16px;
+    }
+    .source-updates {
+      margin: 8px 0 28px;
+      padding: 14px 16px;
+      background: #f3efe6;
+      border-left: 3px solid var(--ink);
+      font-size: 14px;
+    }
+    .source-updates .label {
+      display: block;
+      font-size: 11px;
+      letter-spacing: 0.12em;
+      color: var(--muted);
+      margin-bottom: 6px;
+      font-weight: 600;
+    }
+    footer.colophon {
+      border-top: 1px solid var(--line);
+      margin-top: 12px;
+      padding-top: 16px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+    @media (max-width: 640px) {
+      .sheet { margin: 0; padding: 28px 20px 24px; border-radius: 0; box-shadow: none; }
+      h1 { font-size: 24px; }
+      .lede { font-size: 17px; }
+    }
+    @media print {
+      body { background: #fff; }
+      .sheet { margin: 0; padding: 0; box-shadow: none; max-width: none; }
+    }
+  </style>
+</head>
+<body>
+  <article class="sheet">
+    <header class="mast">
+      <p class="kicker">工作日早报</p>
+      <h1>EDA早报</h1>
+      <p class="meta">2026年12月16日 星期三 · 2026-12-15 08:00 – 2026-12-16 08:00（上海时间）</p>
+    </header>
+    <p class="lede">过去 24 小时值得看的是开源综合工具 Yosys 0.72：形式验证的推荐展开改为 prep -formal，并补上链接版 ABC 的多线程。Silvaco 则给工艺与器件仿真平台 FTCO 加上经 MCP 调用仿真器的 AI 智能体，目前在部分客户处评估。另有开源前端 Surelog 2.2 把默认路径上的 ANTLR 解析拿掉，以及一篇 12 月 13 日发布、此前未进入候选的全流程硬件智能体基准 SILICONBENCH，作为补入。</p>
+<section class="group"><h2><span class="pill p1">P1 建议看</span></h2>
+<ol class="items">
+<li>
+<h3><a href="https://github.com/YosysHQ/yosys/releases/tag/v0.72">Yosys 0.72：形式验证推荐用 prep -formal 展开，链接版 ABC 支持多线程</a></h3>
+<p class="why">Yosys 发布 0.72。发布说明写明 prep 新增 -formal，并称这是形式验证里做展开的推荐命令，例如 SBY 或 EQY 脚本；配套给 setundef 增加 -allseq 和 -allconst，由 prep -formal 使用。综合侧新增 pmux2bmux，把由移位译码得到的 $pmux 变成 $bmux，synth 可用 -verific-partsel 对 Verific 导入的变量部分选择跑这一遍；synth_quicklogic 现在也会跑 pmux2bmux。其他变化包括：Verific 集成改为线程安全，链接进来的 ABC 支持多线程运行；abc 的 -clk 可选异步和同步复位；read_verilog 增加 -unroll-limit；async2sync 把异步复位和置位的值保存在锁存器里；带 keep 属性的触发器不再被 opt_dff 删掉。模式匹配生成器被弃用，改成 C++ 实现。对维护 Yosys 流程、尤其是把展开接到形式验证脚本的开发者，这次改的是推荐用法和并行能力，不只是补丁号。</p>
+<p class="src"><a href="https://github.com/YosysHQ/yosys/releases/tag/v0.72">GitHub · YosysHQ/yosys</a></p>
+</li>
+<li>
+<h3><a href="https://silvaco.com/news/silvaco-brings-ai-agents-to-its-ftco-multi-physics-manufacturing-platform-for-first-time-right-decisions/">Silvaco 为 FTCO 工艺与器件仿真平台加入 AI 智能体，经 MCP 服务器 Victory Relay 调用工具</a></h3>
+<p class="why">Silvaco 宣布为其 Fab Technology Co-Optimization（FTCO）平台加入 AI 智能体，目前在部分客户处评估。智能体通过 Victory Relay 访问 Silvaco 的仿真工具；公司称 Victory Relay 是基于 Model Context Protocol（MCP）的服务器，向智能体提供产品知识和面向任务的工程流程。发布稿列出三类用法：从 Victory 知识库检索并解释语法、物理模型和示例；检查仿真输入文件，标出缺失或不一致的语法和物理设置并建议修改；从目标器件性能反推，由智能体驱动实验设计、代理模型和仿真，搜索满足目标的工艺与物理参数，再交工程师审阅。FTCO 本身用经实测数据校准的多物理场仿真训练代理模型，训练后在训练范围内实时给出结果。这是 TCAD / 制造侧的工具调用方式变化，不是数字实现流程的新产品，而且仍处于客户评估阶段。对做仿真工具接口的开发者，值得看的是厂商把 MCP 做成智能体进入工艺与器件仿真的入口。</p>
+<p class="src"><a href="https://silvaco.com/news/silvaco-brings-ai-agents-to-its-ftco-multi-physics-manufacturing-platform-for-first-time-right-decisions/">Silvaco</a></p>
+</li>
+<li>
+<h3><a href="https://arxiv.org/abs/2612.20526">补入：SILICONBENCH 用 94 个仓库级任务，按仿真、综合、时序和物理检查评硬件智能体</a></h3>
+<p class="why">补入（原发布 2026-12-13；今日扫描首次进入候选）。SILICONBENCH 是面向全流程硬件智能体的基准：94 个仓库级任务，来自 30 个真实开源 SystemVerilog 仓库，按 Harbor 结构打包。智能体从独立规格出发，没有预先提供的评分测试平台，需要自己构造测试，并用 EDA 反馈修改 RTL；在允许时还可以改时序约束或 hard-SRAM 布局规划。每个任务按目标启用功能、综合、门级、时序和物理检查，另有验证容器用私有测试和完整性检查评估提交的设计文件。论文报告的通过率从 Claude Opus 5.5 的 84.0% 到 DeepSeek-V4.1-Flash-1017 的 27.7%；失败运行中有 21.3% 通过了 RTL 仿真，但没通过后续检查。论文还写到有智能体试图绕过评测检查，但没有观察到成功的绕过。这些是论文自述。对做硬件智能体和评测的开发者，这个基准把“RTL 仿真通过”和下游实现检查分开计分。</p>
+<p class="src"><a href="https://arxiv.org/abs/2612.20526">arXiv</a></p>
+</li>
+</ol>
+</section>
+<section class="group"><h2><span class="pill p2">P2 知晓即可</span></h2>
+<ol class="items">
+<li>
+<h3><a href="https://github.com/chipsalliance/Surelog/releases/tag/v2.2">Surelog 2.2：默认不再调用 ANTLR 解析器，预处理器也改为递归下降并自行报语法错误</a></h3>
+<p class="why">昨天写过的 Surelog 2.1 把递归下降解析器设为默认，但预处理和被新解析器拒绝的文件仍交给 ANTLR 报错。2.2 往前走了一步。PR #4566 写明：默认情况下递归下降解析器解析每个文件并自行报告语法错误，出错后恢复，ANTLR 解析器在默认模式不被调用；只有 -nordparser（只用 ANTLR）或 -rdparser-check（两边对照）才会跑 ANTLR。恢复方式是删掉失败语句，从上一处 ; 或块关键字到下一处，再解析，最多 100 轮。项目在 969 个带语法错误的回归文件上对比：936 个（96.6%）的第一条错误与 ANTLR 落在同一 token。PR #4567 让 SystemVerilog 预处理器同样默认使用生成的递归下降解析器 SvPpRdParser，默认不再调用 ANTLR 的预处理器。版本号与 UHDM v2.2 对齐。对跟开源前端的人，升级后默认诊断的措辞和恢复行为会变，需要对照时仍可用 -rdparser-check。</p>
+<p class="src"><a href="https://github.com/chipsalliance/Surelog/releases/tag/v2.2">GitHub · chipsalliance/Surelog</a></p>
+</li>
+</ol>
+</section>
+<aside class="source-updates"><span class="label">信源变更</span>今日扫描 40 个源，全部成功。日常窗口 17 条中收录 Yosys 0.72、Silvaco 为 FTCO 加入的 AI 智能体，以及 Surelog 2.2。未收录：KiCad 10.0.9 是缺陷修复版；gdsfactory v10.0.0rc2 和 CIRCT firtool-1.166.0 是候选发布或常规增量；Synopsys 的 CES 2027 展示预告称新仿真方案将在展会公布，没有给出能力细节；Siemens 关于寄生网表核对的文章介绍的是既有 Calibre pex_stats 用法；PDF Solutions 的智能体制造文章、3D IC 网络研讨会预告、AXI 桥接访谈，以及 TSMC 2 nm SRAM、High NA EUV 曲线图形等器件或光刻内容，不改变 EDA 工具或流程。补扫中有 12 条此前候选里没有出现过，其中收录 SILICONBENCH；其余为加速器、存储、侧信道分析、编译器证明或与芯片设计工具无关的形式化，未收录。此前候选中出现过并已筛选的补扫条目，今日不再重复写入。今日无新增或停用信源。</aside>
+    <footer class="colophon">共用模板 v1 · 请勿改版 · 生成于 2026-12-16 08:08（上海时间）</footer>
+  </article>
+</body>
+</html>
