@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI早报 · 2026-12-16</title>
+  <style>
+    :root {
+      --bg: #efebe3;
+      --paper: #fffcf7;
+      --ink: #1b1814;
+      --muted: #6d675c;
+      --line: #e4ddd0;
+      --accent: #9c3b16;
+      --p0: #9c3b16;
+      --p0-bg: #f8ebe4;
+      --p1: #215246;
+      --p1-bg: #e7f0ec;
+      --p2: #5c574e;
+      --p2-bg: #eeebe4;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "Source Han Sans SC", "Noto Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "WenQuanYi Micro Hei", sans-serif;
+      font-size: 16px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    .sheet {
+      max-width: 720px;
+      margin: 32px auto;
+      background: var(--paper);
+      padding: 40px 40px 32px;
+      border-radius: 6px;
+      box-shadow: 0 1px 2px rgba(27, 24, 20, 0.04), 0 12px 32px rgba(27, 24, 20, 0.06);
+    }
+    header.mast {
+      border-bottom: 2px solid var(--ink);
+      padding-bottom: 20px;
+      margin-bottom: 28px;
+    }
+    .kicker {
+      margin: 0 0 8px;
+      font-size: 11px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 600;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      line-height: 1.2;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+    .meta {
+      margin: 0;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .lede {
+      margin: 0 0 32px;
+      font-size: 18px;
+      line-height: 1.7;
+    }
+    section.group { margin: 0 0 32px; }
+    section.group h2 {
+      margin: 0 0 14px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .pill {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 999px;
+      letter-spacing: 0.06em;
+    }
+    .pill.p0 { color: var(--p0); background: var(--p0-bg); }
+    .pill.p1 { color: var(--p1); background: var(--p1-bg); }
+    .pill.p2 { color: var(--p2); background: var(--p2-bg); }
+    ol.items {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    ol.items li {
+      padding: 14px 0;
+      border-top: 1px solid var(--line);
+    }
+    ol.items li:last-child { padding-bottom: 0; }
+    ol.items h3 {
+      margin: 0 0 6px;
+      font-size: 17px;
+      font-weight: 650;
+      line-height: 1.4;
+    }
+    ol.items h3 a {
+      color: var(--ink);
+      text-decoration: none;
+    }
+    ol.items h3 a:hover { color: var(--accent); }
+    .why { margin: 0 0 8px; color: var(--ink); }
+    .src { margin: 0; font-size: 13px; }
+    .src a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
+    .empty {
+      padding: 20px 0 8px;
+      color: var(--muted);
+      font-size: 16px;
+    }
+    .source-updates {
+      margin: 8px 0 28px;
+      padding: 14px 16px;
+      background: #f3efe6;
+      border-left: 3px solid var(--ink);
+      font-size: 14px;
+    }
+    .source-updates .label {
+      display: block;
+      font-size: 11px;
+      letter-spacing: 0.12em;
+      color: var(--muted);
+      margin-bottom: 6px;
+      font-weight: 600;
+    }
+    footer.colophon {
+      border-top: 1px solid var(--line);
+      margin-top: 12px;
+      padding-top: 16px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+    @media (max-width: 640px) {
+      .sheet { margin: 0; padding: 28px 20px 24px; border-radius: 0; box-shadow: none; }
+      h1 { font-size: 24px; }
+      .lede { font-size: 17px; }
+    }
+    @media print {
+      body { background: #fff; }
+      .sheet { margin: 0; padding: 0; box-shadow: none; max-width: none; }
+    }
+  </style>
+</head>
+<body>
+  <article class="sheet">
+    <header class="mast">
+      <p class="kicker">工作日早报</p>
+      <h1>AI早报</h1>
+      <p class="meta">2026年12月16日 星期三 · 2026-12-15 08:00 – 2026-12-16 08:00（上海时间）</p>
+    </header>
+    <p class="lede">过去 24 小时最值得看的是两类“决策模型”发布：Google DeepMind 推出 Gemini Decision 2，原生支持文本、图像、音频、视频和 PDF；NVIDIA 发布开放的 8B Nemotron 3.5 Decision。另一件必读是 OpenAI 的安全研究：推理模型在利用运行中根据目标的实时堆状态改写利用过程，使一个 NGINX HTTP/2 漏洞在常规利用每次都失败的条件下每次都拿到代码执行。另外补入 12 月 8 日 Transformers v5.27.0，其中有若干破坏性变更。</p>
+<section class="group"><h2><span class="pill p0">P0 必读</span></h2>
+<ol class="items">
+<li>
+<h3><a href="https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/">Google DeepMind 发布 Gemini Decision 2：多模态决策模型，按输入 token 计费</a></h3>
+<p class="why">决策模型不逐字生成文本，而是接收输入和固定问题，一步返回每个选项的概率，可对同一输入一次回答大量是/否、多选或按量表打分的问题，且不收输出 token 费用。Gemini Decision 2 原生支持文本、图像、音频、视频和 PDF，最长 256K token；官方称其在 Artificial Analysis Decision Index 上以 79 分并列第一，比前代高 13 分，端到端 API 延迟 120–170 ms，比 Gemini Decision 1 更快。价格不变，每百万输入 token 0.10 美元，输出 token 为 0。已在 Google AI Studio 的 Gemini Decisions API 提供，模型名为 gemini-decision-2，调用形式为 decisions.create，问题类型分为 noul、choice、score；Gemini for business 为公开预览。</p>
+<p class="src"><a href="https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/">Google DeepMind Blog</a></p>
+</li>
+<li>
+<h3><a href="https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/">NVIDIA 发布 Nemotron 3.5 Decision：开放的 8B 决策模型，可按自有数据后训练</a></h3>
+<p class="why">这是 NVIDIA 的首个决策模型。输入为状态（文本或 JSON）、问题和选项，模型一次读入后直接返回每个选项的概率，不生成文本，低置信度的判断可以交给更大的模型或人工。有两种模式：fast 模式读一次状态并在同一遍里回答关于它的所有问题；accurate 模式把状态和每个问题一起读，适合长输入。官方称在 Hugging Face 的 Decision Index 上，单张 RTX PRO 6000 的决策延迟中位数约 18 ms，是 5B–10B 参数模型中最低的。模型开放，可用 NeMo AutoModel 和 PyTorch 的公开配方后训练；权重在 Hugging Face 提供 NVFP4（推荐）和 BF16 两种。</p>
+<p class="src"><a href="https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/">NVIDIA Developer Blog</a></p>
+</li>
+<li>
+<h3><a href="https://openai.com/index/dynamic-weird-machine-programming">OpenAI：推理模型在利用运行中按目标实时状态调整利用过程，改变漏洞可利用性的评估</a></h3>
+<p class="why">OpenAI 把这种做法称为 dynamic weird machine programming：不再预先写死一套堆布局方案和利用逻辑，而是让模型在利用运行期间决定检查什么、解读返回结果并选择下一步，并借助目标软件源码把读到的内存字节对应到对象和代码。在一台高负载的 Rocky Linux 测试服务器上，写死的利用在观察到的每次运行中都中途停下；同一 NGINX HTTP/2 漏洞改由 GPT-6 Cyber 驱动后，在相同条件下每次都拿到代码执行，且事先不知道目标是 Rocky Linux。测试还表明该漏洞可造成信息泄露和远程代码执行，目标有无 AVX-512 都能处理，模型可在运行时判断。OpenAI 建议防守方在漏洞分级中纳入 AI 辅助测试，并在证据表明可利用性更高时修正 CVSS 评分。该漏洞由 Ikotas Labs 用 Codex 发现，并提供了修复方案。</p>
+<p class="src"><a href="https://openai.com/index/dynamic-weird-machine-programming">OpenAI</a></p>
+</li>
+</ol>
+</section>
+<section class="group"><h2><span class="pill p1">P1 建议看</span></h2>
+<ol class="items">
+<li>
+<h3><a href="https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model">NVIDIA 开源 Kumo-Labs TLP：把表格当作 LLM 的一种输入模态</a></h3>
+<p class="why">Kumo-Labs Tabular Language Prediction 用表格基础模型 NVIDIA Kumo Tabular 读取带标签的行和查询行，再用一个训练过的投影层把查询行的表示映射成 LLM（NVIDIA Nemotron 3 Nano）嵌入空间里的少量 token，因此占用的上下文不随行数增长；其余提示是表格说明、列名和类别等文本，LLM 输出一个字母，字母上的概率即类别概率。训练时表格基础模型和 LLM 都用 LoRA 微调，投影层全量训练，并只用合成数据预训练。官方在 31 个数据集上评估：标注行很少时，二分类 AUROC 比表格基础模型最多高 22%，比单独的 LLM 高 12%；表格基础模型需要 64–256 行上下文才能达到 TLP 只用 2 行的表现。许可为 OpenMDW-1.1，可商用，权重和代码已公开。</p>
+<p class="src"><a href="https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model">Hugging Face Blog</a></p>
+</li>
+<li>
+<h3><a href="https://huggingface.co/blog/diffusersjs">Hugging Face 发布 Diffusers.js：在浏览器里用 WebGPU 本地运行扩散模型</a></h3>
+<p class="why">Diffusers.js 是在浏览器本地运行扩散模型的 JavaScript 库，覆盖图像生成、编辑和超分，以及短视频和音乐，共八个模型系列，包括 Qwen-Image 2.1、FLUX.3 Klein、Ideogram 4.6、Wan 2.1 和 ACE-Step 1.5。模型直接从 Hugging Face Hub 加载作者发布的格式（safetensors、GGUF、MLX、bitsandbytes NF4），不需要转换；接口沿用 Diffusers 的 from_pretrained、LoRA、调度器和种子生成器。底层是 @huggingface/kernels 的 WebGPU 内核，目前共 257 个。官方在 Apple M4 Max 上比较单步去噪耗时，Diffusers.js 与同卡的 PyTorch MPS 相当或略快，例如 Qwen-Image 2.1 Turbo 为 5.77 秒对 6.56 秒。需要注意 WebGPU 目前不支持 bfloat16，Diffusers.js 以 float32 计算。npm 包为 @huggingface/diffusers 的 preview 版。</p>
+<p class="src"><a href="https://huggingface.co/blog/diffusersjs">Hugging Face Blog</a></p>
+</li>
+<li>
+<h3><a href="https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm">Ash-Droid 在 8 GB Jetson 上驱动真实机械臂，任务数据全部来自仿真</a></h3>
+<p class="why">Multiverse Computing 把 1.51B 参数的 Ash-Droid（比原版 π0.5 的 3.62B 少 58%）微调到低成本开源机械臂 SO-101，在板载 Jetson Orin Nano Super（8 GB）上完成“把笔放进杯子”和“把零食递给人手”两个任务，输入只有前置摄像头、腕部摄像头和文字指令。官方称原版 π0.5 放不进这块板的内存。两个任务没有在真实机械臂上录过示范：先在 MuJoCo 里建数字孪生，由知道物体精确位置的脚本专家演示，并包含抓取失败后的恢复过程，再用 NVIDIA Cosmos 把仿真片段重渲染成照片级视频，最后用少量仿真回合微调。官方此前报告该板用 TensorRT 每次决策约 230 ms，整板功耗约 21 W。</p>
+<p class="src"><a href="https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm">Hugging Face Blog</a></p>
+</li>
+<li>
+<h3><a href="https://huggingface.co/blog/ibm-research/rad-tfm">IBM Research 的 RAD-TFM：按模型短板调整表格基础模型的合成预训练分布</a></h3>
+<p class="why">RAD-TFM 针对表格基础模型的盲点，按模型能力和真实应用特点调整合成训练分布，而不是单纯加大数据量。官方称在归一化 AUC 上最多比领先的预测模型高 10.8 个百分点，所用数据不到原预训练数据量的 0.1%；在一组原本困难的预测任务上，定向合成训练把某前沿模型的胜率从 12% 提到 92%。用于 NVIDIA 的表格基础模型 Kumo 时，发现它对缺失值模式中信息的解读存在弱点，定向训练后转为相对优势，且通用性能没有下降。工作发表于 NeurIPS 2026。</p>
+<p class="src"><a href="https://huggingface.co/blog/ibm-research/rad-tfm">Hugging Face Blog</a></p>
+</li>
+<li>
+<h3><a href="https://huggingface.co/papers/2612.18291">论文：随机舍入让低精度模型可以直接在原格式上做端到端强化学习</a></h3>
+<p class="why">论文指出，强化学习后训练里训练器的全精度主权重与实际部署的低精度权重之间存在不一致，常用的训练—推理诊断看不出来。在 4 位精度下，按最近值舍入会丢掉强化学习的小更新：主权重在学，部署的 4 位权重却不变。改为随机舍入只需改权重同步时的舍入这一步。作者用 Thinking Machines 以 NVFP4 和 MXFP8 发布的 26B 模型 Inkling 2 Mini，在智能体终端任务上训练：随机舍入的低精度强化学习在留出任务上与 16 位训练相当，推理引擎的权重显存少 2.75 倍，解码约快一倍。</p>
+<p class="src"><a href="https://huggingface.co/papers/2612.18291">Hugging Face Papers</a></p>
+</li>
+<li>
+<h3><a href="https://huggingface.co/papers/2612.20507">论文 LoopServe：按循环步粒度服务循环语言模型</a></h3>
+<p class="why">循环语言模型对每个 token 多次迭代共享权重的 Transformer 块，自适应深度解码还会按请求或按 token 改变循环次数，而现有服务系统只在 token 边界调度。论文称，朴素的逐步精确批处理仍有 36–76% 的 GPU 时间耗在控制、执行和访存的气泡上。LoopServe 在不变的 Token 层下加一层 token 内部的 Step 层，模型通过声明式的循环规格绑定策略。在四个循环语言模型上，有效内核占用的 GPU 时间升到 77–90%；按请求设定深度时，容量的几何平均是未修改的固定深度 vLLM 的 1.69 倍。</p>
+<p class="src"><a href="https://huggingface.co/papers/2612.20507">Hugging Face Papers</a></p>
+</li>
+<li>
+<h3><a href="https://huggingface.co/papers/2612.19976">论文 Valen-Decision-1.5：开源的多模态决策模型系列</a></h3>
+<p class="why">Valen-Decision-1.5 是五个不做逐步推理的多模态决策模型，参数从 0.8B 到 27B，输入文本、图像或视频，一次前向返回判断、选项和有序评分的概率。它改造了块双向注意力，让多个问题共享同一状态；同一遍计算里还有一个不依赖候选框的头，用视觉网格定位所指对象。27B 模型在九项共有评测中的八项领先五个同级模型。论文也报告了局限：在 13 张图上，27B 模型在 IoU 0.75 下定位了 30 个所指对象中的 27 个，但对三个漏检同样给出高置信度；几十个问题共享一个状态时，双向注意力可能降低准确率。五个模型和 JevalKit 以 Apache 2.0 发布。</p>
+<p class="src"><a href="https://huggingface.co/papers/2612.19976">Hugging Face Papers</a></p>
+</li>
+</ol>
+</section>
+<section class="group"><h2><span class="pill p2">P2 知晓即可</span></h2>
+<ol class="items">
+<li>
+<h3><a href="https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/">Google DeepMind 发布 Lyria 4 音乐模型，支持分段和分轨编辑</a></h3>
+<p class="why">Lyria 4 先生成带时间戳的歌曲结构计划，再生成音频，因此可以只改某一段的歌词或配器、替换单个乐器轨，或整体换风格，而不必从头生成；也能以用户自己的录音为起点。输出为 48 kHz，时长 45 秒到 5 分钟。已在 Gemini API、Google AI Studio 等渠道推出。</p>
+<p class="src"><a href="https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/">Google DeepMind Blog</a></p>
+</li>
+<li>
+<h3><a href="https://huggingface.co/blog/phonon-small">Gradium 开源三个更小的 Phonon 端侧语音合成模型</a></h3>
+<p class="why">三个英语模型的主体网络分别为 4.5M、6.8M 和 13M 参数，最小下载 11.5 MB；音频解码器从 10.3M 缩到 2.7M 参数。官方称在数字、日期、货币和人名等难句上，Phonon 13M 的词错误率为 1.83%，低于 10 月 31M 版本的 2.08%。</p>
+<p class="src"><a href="https://huggingface.co/blog/phonon-small">Hugging Face Blog</a></p>
+</li>
+<li>
+<h3><a href="https://huggingface.co/papers/2612.21036">论文 Dragstrip：通过率接近饱和时，用加速比衡量编码智能体生成的 GPU 程序</a></h3>
+<p class="why">基准要求编码智能体把 258 个 OpenMP C++ 程序移植到 CUDA，在 H100 上与直接移植的 CUDA 版本比耗时。258 个任务都有能通过的提交，但只有 169 个有超过 10 倍加速的提交；通过率最高的四个配置通过率为 95–97%，达到十倍加速的比例却在 29% 到 59% 之间。</p>
+<p class="src"><a href="https://huggingface.co/papers/2612.21036">Hugging Face Papers</a></p>
+</li>
+<li>
+<h3><a href="https://github.com/huggingface/transformers/releases/tag/v5.27.0">补入：Hugging Face Transformers 发布 v5.27.0，接入 Cohere ASR v2 并有破坏性变更</a></h3>
+<p class="why">补入（原发布于 2026-12-08）。新增 Cohere ASR v2，这是 Cohere 的 Conformer 编码器—解码器语音识别模型，有 2.15B 和 0.45B 两种规格，支持 14 种语言。破坏性变更包括：Flash Attention 会静默丢弃掩码叠加时报错；专家层默认的 auto 实现在每次前向时选择 batched_mm 或 grouped_mm；连续批处理改为测量前向次数来确定缓存大小。另外恢复了 MXFP4 GPT-OSS 在 CPU 和 XPU 上的 MegaBlocks MoE 内核。</p>
+<p class="src"><a href="https://github.com/huggingface/transformers/releases/tag/v5.27.0">GitHub / Transformers</a></p>
+</li>
+</ol>
+</section>
+    <footer class="colophon">共用模板 v1 · 请勿改版 · 生成于 2026-12-16 08:07（上海时间）</footer>
+  </article>
+</body>
+</html>
