@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EDA早报 · 2026-12-17</title>
+  <style>
+    :root {
+      --bg: #efebe3;
+      --paper: #fffcf7;
+      --ink: #1b1814;
+      --muted: #6d675c;
+      --line: #e4ddd0;
+      --accent: #9c3b16;
+      --p0: #9c3b16;
+      --p0-bg: #f8ebe4;
+      --p1: #215246;
+      --p1-bg: #e7f0ec;
+      --p2: #5c574e;
+      --p2-bg: #eeebe4;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "Source Han Sans SC", "Noto Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "WenQuanYi Micro Hei", sans-serif;
+      font-size: 16px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    .sheet {
+      max-width: 720px;
+      margin: 32px auto;
+      background: var(--paper);
+      padding: 40px 40px 32px;
+      border-radius: 6px;
+      box-shadow: 0 1px 2px rgba(27, 24, 20, 0.04), 0 12px 32px rgba(27, 24, 20, 0.06);
+    }
+    header.mast {
+      border-bottom: 2px solid var(--ink);
+      padding-bottom: 20px;
+      margin-bottom: 28px;
+    }
+    .kicker {
+      margin: 0 0 8px;
+      font-size: 11px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 600;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      line-height: 1.2;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+    .meta {
+      margin: 0;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .lede {
+      margin: 0 0 32px;
+      font-size: 18px;
+      line-height: 1.7;
+    }
+    section.group { margin: 0 0 32px; }
+    section.group h2 {
+      margin: 0 0 14px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .pill {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 999px;
+      letter-spacing: 0.06em;
+    }
+    .pill.p0 { color: var(--p0); background: var(--p0-bg); }
+    .pill.p1 { color: var(--p1); background: var(--p1-bg); }
+    .pill.p2 { color: var(--p2); background: var(--p2-bg); }
+    ol.items {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    ol.items li {
+      padding: 14px 0;
+      border-top: 1px solid var(--line);
+    }
+    ol.items li:last-child { padding-bottom: 0; }
+    ol.items h3 {
+      margin: 0 0 6px;
+      font-size: 17px;
+      font-weight: 650;
+      line-height: 1.4;
+    }
+    ol.items h3 a {
+      color: var(--ink);
+      text-decoration: none;
+    }
+    ol.items h3 a:hover { color: var(--accent); }
+    .why { margin: 0 0 8px; color: var(--ink); }
+    .src { margin: 0; font-size: 13px; }
+    .src a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
+    .empty {
+      padding: 20px 0 8px;
+      color: var(--muted);
+      font-size: 16px;
+    }
+    .source-updates {
+      margin: 8px 0 28px;
+      padding: 14px 16px;
+      background: #f3efe6;
+      border-left: 3px solid var(--ink);
+      font-size: 14px;
+    }
+    .source-updates .label {
+      display: block;
+      font-size: 11px;
+      letter-spacing: 0.12em;
+      color: var(--muted);
+      margin-bottom: 6px;
+      font-weight: 600;
+    }
+    footer.colophon {
+      border-top: 1px solid var(--line);
+      margin-top: 12px;
+      padding-top: 16px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+    @media (max-width: 640px) {
+      .sheet { margin: 0; padding: 28px 20px 24px; border-radius: 0; box-shadow: none; }
+      h1 { font-size: 24px; }
+      .lede { font-size: 17px; }
+    }
+    @media print {
+      body { background: #fff; }
+      .sheet { margin: 0; padding: 0; box-shadow: none; max-width: none; }
+    }
+  </style>
+</head>
+<body>
+  <article class="sheet">
+    <header class="mast">
+      <p class="kicker">工作日早报</p>
+      <h1>EDA早报</h1>
+      <p class="meta">2026年12月17日 星期四 · 2026-12-16 08:00 – 2026-12-17 08:00（上海时间）</p>
+    </header>
+    <p class="lede">过去 24 小时，KiCad 11.0.0 的第一个候选版 RC1 放出测试，这是大版本进入收尾阶段的节点。因 arXiv cs.AR 首次扫描遇到限流、重跑后才进入候选，另补入几篇 12 月 13 日至 16 日发布的论文：开源的 Yosys 三模冗余插件 TMRX，两篇检查机器学习物理设计预测评测是否可靠、能否给出风险界的 LeakAudit 与 ConformalEDA，以及面向 3D IC 布线后时序收敛的逻辑重构方法 LogiClose。</p>
+<section class="group"><h2><span class="pill p1">P1 建议看</span></h2>
+<ol class="items">
+<li>
+<h3><a href="https://www.kicad.org/blog/2026/12/KiCad-Version-11.0.0-Release-Candidate-1-Available/">KiCad 11.0.0 发布候选版 RC1，进入正式版前的测试阶段</a></h3>
+<p class="why">KiCad 项目发布 11.0.0 的第一个候选版，供测试；公告称除非测试中发现严重问题，11.0.0 很快会正式发布。公告本身没有列新功能，而是指向论坛上的 KiCad 11 开发公告帖。该帖记录的变化包括：原理图和 PCB 的图形化 diff 与 merge，并可作为 git mergetool 使用；基于约束求解的几何约束；符号引脚号与封装焊盘号可以不一致的引脚到焊盘映射；原生 OrCAD 设计与库导入；IPC API 支持无界面的 kicad-cli api-server，原理图也开始接入 API；叠层可以为介质参数指定频率，并用于调长配置；差分对局部偏斜的图形叠加；过孔缝合与保护过孔区；kicad-cli 和输出任务新增 HyperLynx 导出；可把工程另存为 KiCad 10 或 9 格式。对原理图和 PCB 工具用户，以及围绕 KiCad 做插件和自动化的开发者，RC1 意味着文件格式和 API 即将定型，值得提前验证。</p>
+<p class="src"><a href="https://www.kicad.org/blog/2026/12/KiCad-Version-11.0.0-Release-Candidate-1-Available/">KiCad Blog</a></p>
+</li>
+<li>
+<h3><a href="https://arxiv.org/abs/2612.24570">补入：TMRX，在网表层按模块选择插入三模冗余的开源 Yosys 插件</a></h3>
+<p class="why">补入（原发布 2026-12-15；今日扫描首次进入候选）。TMRX 是开源的 Yosys 插件，用于在网表层自动、有选择地插入三模冗余（TMR）。论文指出，既有 RTL 级自动化依赖源码指令，并且需要综合约束防止副本被合并；商业综合工具自带的 TMR 只覆盖寄存器，组合逻辑不受保护。TMRX 在逻辑优化之后插入冗余，因此不需要约束也能保留副本，未加固部分仍可自由优化；分层配置可以在同一设计里混用逻辑级 TMR、模块级 TMR 和不加固模块，且不改源码。变换后的网表会与原设计做形式等价验证。论文报告：在 Croc RISC-V SoC 上，TMRX 屏蔽了未加固设计中 90% 会导致失效的注入故障；与 RTL 级 TMRG 相比，面积小 5.4%，相对基线的频率损失为 3.8%，TMRG 为 9.8%。这些是论文自述。对做可靠性加固和开源综合流程的开发者，它把 TMR 插入放到优化之后的网表层，是一条可接入 Yosys 的路径。</p>
+<p class="src"><a href="https://arxiv.org/abs/2612.24570">arXiv</a></p>
+</li>
+<li>
+<h3><a href="https://arxiv.org/abs/2612.23670">补入：LeakAudit 检查机器学习 EDA 基准里的阶段泄漏、重复泄漏和工具噪声下限</a></h3>
+<p class="why">补入（原发布 2026-12-15；今日扫描首次进入候选）。LeakAudit 用来检查：学习型物理设计预测器报告的提升，是不是来自评测本身。它针对三类可机械检查的问题：特征晚于所声称的预测阶段（阶段泄漏）；完全相同的输入同时落在训练集和测试集（重复泄漏）；声称的差距小于工具对微小输入扰动的响应（低于噪声下限）。论文在 CircuitNet-N14 的 3,818 个样本子集中只找到 1,484 个不同输入，随机五折划分会让 87.5% 的样本在训练集中出现完全相同的输入；一个最近邻记忆器的拥塞结构相似度达到 0.921，把重复样本放在同一侧后降到 0.378。对五个设计的 OpenROAD-flow-scripts 运行，相同输入结果逐位一致。在 69 个由真实参数改动带来的 1%–3% 单次结果变化中，有 39 个在 5% 水平上无法与 ±0.5% 时钟周期抖动区分。论文还给出十二项检查清单。对训练或评估物理设计预测模型的开发者，这些结果说明划分方式和噪声下限会直接改变结论。</p>
+<p class="src"><a href="https://arxiv.org/abs/2612.23670">arXiv</a></p>
+</li>
+<li>
+<h3><a href="https://arxiv.org/abs/2612.23665">补入：ConformalEDA 为物理设计流程中的机器学习预测给出覆盖率和风险控制</a></h3>
+<p class="why">补入（原发布 2026-12-15；今日扫描首次进入候选）。ConformalEDA 讨论的是：学习型物理设计预测器通常按准确率打分，但流程实际按可接受的错误率做决定。保形预测和风险控制能在有限样本下约束这类错误率，但要求样本可交换；物理设计数据里的样本和工具运行并不满足这一点。论文指出，CircuitNet-N14 上按样本校准一个高容量回归器，对新布局的覆盖率只有 0.505，而目标是 0.90。它把标签看作一个分布，定义相应的覆盖，并用多次抽样校准来保证。在十四个 OpenROAD 设计上，±0.5% 时钟周期扰动下，最差负时序裕量的标准差是周期扰动的 1.1 到 9.2 倍。论文报告，在 CircuitNet-N14 上，拥塞热点的逐设计漏报率为 0.091；在一个研究流程中，错误中止率为 0.088，预算均为 0.1。对把预测模型接进实现流程决策的开发者，它给出的是错误率能否被保证，而不只是平均准确率。</p>
+<p class="src"><a href="https://arxiv.org/abs/2612.23665">arXiv</a></p>
+</li>
+</ol>
+</section>
+<section class="group"><h2><span class="pill p2">P2 知晓即可</span></h2>
+<ol class="items">
+<li>
+<h3><a href="https://arxiv.org/abs/2612.23075">补入：LogiClose 用时序引导的局部逻辑重构，修补 3D IC 布线后的结构性时序瓶颈</a></h3>
+<p class="why">补入（原发布 2026-12-13；今日扫描首次进入候选）。布线后的时序修复通常靠调整门尺寸和插缓冲，结构性瓶颈往往改不到。LogiClose 针对面对面 3D IC，在布线后做局部逻辑重构：先构造到达时间剖面，记录关键锥内的输入到达时间、共享负载、布局和层级信息；再由基于大模型的智能体提出功能等价的局部改写。每个提议都要经过匹配的恒等重放、重新寄生提取、签核时序和等价检查，只有布线后时序和等价性都通过才接受。论文在 Nangate45 和 ASAP7 的八个已布线面对面 3D 设计与工艺组合上报告，签核最差负时序裕量相对布线后修复均有改善，最多 45 ps，最高频率最多提高 5.0%，而 OpenROAD 的重构会让时序变差；去掉到达时间剖面后，相对修复的时序收益大约减半。对做时序收敛和逻辑优化的开发者，值得看的是把逻辑改写的接受条件放在重新布线后的签核结果上。</p>
+<p class="src"><a href="https://arxiv.org/abs/2612.23075">arXiv</a></p>
+</li>
+<li>
+<h3><a href="https://arxiv.org/abs/2612.24915">补入：AMS-LayoutBench 按位置给模拟版图的设计规则和连通性分级打分，并加入失配下的仿真</a></h3>
+<p class="why">补入（原发布 2026-12-16；今日扫描首次进入候选）。AMS-LayoutBench 面向大模型智能体的模拟与混合信号版图任务，包含 SKY130 上 18 个固定网表。它不用通过或失败的二元判定，而是按位置给设计规则符合程度打分，并在提取出的电路图上给连通性打分，这样修好一条仍断开的连接也能得到分数。论文称，在受控测试中，重新接上一个栅极后，在其余连接仍断开的情况下，98.6% 的情形连通性分数上升。对通过物理验证的版图，再用配对仿真分离空间梯度在固定局部失配下的影响。四个智能体共 216 次尝试中，77 个在无失配时通过的版图里只有 39 个在失配下仍通过。对做模拟版图自动化和智能体评测的开发者，这个基准把连通性修复进度和失配鲁棒性分开衡量。</p>
+<p class="src"><a href="https://arxiv.org/abs/2612.24915">arXiv</a></p>
+</li>
+<li>
+<h3><a href="https://arxiv.org/abs/2612.23942">补入：AnalogTriage 按检查器结果，在数值修复、局部改网表和拓扑修复之间为模拟电路生成智能体分流</a></h3>
+<p class="why">补入（原发布 2026-12-15；今日扫描首次进入候选）。从自然语言生成模拟电路，既要选对拓扑，也要定连续的器件参数，而基于仿真的功能检查器往往只返回稀疏的通过或失败。AnalogTriage 按检查器语义决定下一步修哪里：固定拓扑下搜索器件参数的数值修复，只有官方检查器重新评估通过才接受；对已验证的器件级电路族，把检查器语义转成分级的功能测量，再结合工作点信息指导生成式回退；代理上可行的未通过项交给局部编辑，其余交给偏置或拓扑修复。论文在 60 个配对的 PhyChip 起点上报告通过 38 个电路，AnalogPro 为 18 个，新增通过经独立重放确认都来自固定拓扑的数值修复。在严格 PhyChip 设置下，其 Pass@1 为 100%，对照为 81.3%。对做模拟设计智能体的开发者，它把修复动作的选择和检查器对齐。</p>
+<p class="src"><a href="https://arxiv.org/abs/2612.23942">arXiv</a></p>
+</li>
+</ol>
+</section>
+<aside class="source-updates"><span class="label">信源变更</span>今日首次扫描时 arXiv cs.AR 因 HTTP 429 失败，重跑后 40 个源全部成功。日常窗口 13 条中收录 KiCad 11.0.0 RC1。未收录：Surelog 2.3 主要是大设计上展开和 UHDM 写出的性能改进、VHDL 一致性修正和构建调整；svlang v0.10.2 是编辑器与 lint 使用上的小版本更新；SemiWiki 转述的 Synopsys Sentaurus II 已在 12 月 11 日和 12 日的早报中出现；Siemens 关于验证标准的文章是 VLSID 2027 教程预告；Altera、Efinix 的 FPGA 器件、IEDM、3D NAND 和网络交换机功耗文章与 EDA 工具无关；EE Times 的差分对布线文章是布局经验指南。补扫中有 14 条此前候选里没有出现过，其中收录 TMRX、LeakAudit、ConformalEDA、LogiClose、AMS-LayoutBench 和 AnalogTriage；其余为光互连、存储检索、容错互连、量子仿真、编译器后端或 SRAM 电路优化，未收录。此前候选中出现过并已筛选的补扫条目，今日不再重复写入。今日无新增或停用信源。</aside>
+    <footer class="colophon">共用模板 v1 · 请勿改版 · 生成于 2026-12-17 08:10（上海时间）</footer>
+  </article>
+</body>
+</html>
