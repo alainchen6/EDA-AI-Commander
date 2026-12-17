@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI早报 · 2026-12-17</title>
+  <style>
+    :root {
+      --bg: #efebe3;
+      --paper: #fffcf7;
+      --ink: #1b1814;
+      --muted: #6d675c;
+      --line: #e4ddd0;
+      --accent: #9c3b16;
+      --p0: #9c3b16;
+      --p0-bg: #f8ebe4;
+      --p1: #215246;
+      --p1-bg: #e7f0ec;
+      --p2: #5c574e;
+      --p2-bg: #eeebe4;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "Source Han Sans SC", "Noto Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "WenQuanYi Micro Hei", sans-serif;
+      font-size: 16px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    .sheet {
+      max-width: 720px;
+      margin: 32px auto;
+      background: var(--paper);
+      padding: 40px 40px 32px;
+      border-radius: 6px;
+      box-shadow: 0 1px 2px rgba(27, 24, 20, 0.04), 0 12px 32px rgba(27, 24, 20, 0.06);
+    }
+    header.mast {
+      border-bottom: 2px solid var(--ink);
+      padding-bottom: 20px;
+      margin-bottom: 28px;
+    }
+    .kicker {
+      margin: 0 0 8px;
+      font-size: 11px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 600;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      line-height: 1.2;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+    .meta {
+      margin: 0;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .lede {
+      margin: 0 0 32px;
+      font-size: 18px;
+      line-height: 1.7;
+    }
+    section.group { margin: 0 0 32px; }
+    section.group h2 {
+      margin: 0 0 14px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .pill {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 999px;
+      letter-spacing: 0.06em;
+    }
+    .pill.p0 { color: var(--p0); background: var(--p0-bg); }
+    .pill.p1 { color: var(--p1); background: var(--p1-bg); }
+    .pill.p2 { color: var(--p2); background: var(--p2-bg); }
+    ol.items {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    ol.items li {
+      padding: 14px 0;
+      border-top: 1px solid var(--line);
+    }
+    ol.items li:last-child { padding-bottom: 0; }
+    ol.items h3 {
+      margin: 0 0 6px;
+      font-size: 17px;
+      font-weight: 650;
+      line-height: 1.4;
+    }
+    ol.items h3 a {
+      color: var(--ink);
+      text-decoration: none;
+    }
+    ol.items h3 a:hover { color: var(--accent); }
+    .why { margin: 0 0 8px; color: var(--ink); }
+    .src { margin: 0; font-size: 13px; }
+    .src a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
+    .empty {
+      padding: 20px 0 8px;
+      color: var(--muted);
+      font-size: 16px;
+    }
+    .source-updates {
+      margin: 8px 0 28px;
+      padding: 14px 16px;
+      background: #f3efe6;
+      border-left: 3px solid var(--ink);
+      font-size: 14px;
+    }
+    .source-updates .label {
+      display: block;
+      font-size: 11px;
+      letter-spacing: 0.12em;
+      color: var(--muted);
+      margin-bottom: 6px;
+      font-weight: 600;
+    }
+    footer.colophon {
+      border-top: 1px solid var(--line);
+      margin-top: 12px;
+      padding-top: 16px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+    @media (max-width: 640px) {
+      .sheet { margin: 0; padding: 28px 20px 24px; border-radius: 0; box-shadow: none; }
+      h1 { font-size: 24px; }
+      .lede { font-size: 17px; }
+    }
+    @media print {
+      body { background: #fff; }
+      .sheet { margin: 0; padding: 0; box-shadow: none; max-width: none; }
+    }
+  </style>
+</head>
+<body>
+  <article class="sheet">
+    <header class="mast">
+      <p class="kicker">工作日早报</p>
+      <h1>AI早报</h1>
+      <p class="meta">2026年12月17日 星期四 · 2026-12-16 08:00 – 2026-12-17 08:00（上海时间）</p>
+    </header>
+    <p class="lede">过去 24 小时最值得看的是 Google DeepMind 的两项发布：实时语音对话模型 Gemini Live 1 和首个全双工模型 Gemini Live Duplex 1，可在 Google AI Studio 试用并通过 Live Interactions API 接入；以及面向网络安全防御的前沿模型 Gemini Titanium，目前只向经审核的合作方开放。另外，Hugging Face 发布 tokenizers v1.0.0，llama.cpp 发布 v1.2.0。补入方面，有 Tiltas 把 Qwen4-35B-A3B 的中间层改成循环结构的实验（作者后来的复测修正了最初的准确率结论），以及 NVIDIA 用 Dynamo 缓解强化学习 rollout 瓶颈的文章。</p>
+<section class="group"><h2><span class="pill p0">P0 必读</span></h2>
+<ol class="items">
+<li>
+<h3><a href="https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/">Google DeepMind 发布 Gemini Live 1 与 Gemini Live Duplex 1：全双工实时语音视频对话，两个模型都支持隐式上下文缓存</a></h3>
+<p class="why">两个模型都基于 Gemini 4 Live 升级，命名沿用 Gemini Transcribe 1 引入的新命名体系。Gemini Live Duplex 1 是 DeepMind 首个全双工模型，能同时看、听、说：用户可以边想边说、句中停顿或插入“嗯”“对”之类的简短回应而不打断模型，模型也会给出倾听反馈，并能在对方说话中途插话纠正或反驳；开启视频后，它在说话时仍持续观看画面。它把输入音频、实时视频和自身语音合成一条连续流。该模型主要针对英语优化，支持 2000 多种音色。Gemini Live 1 面向大规模生产环境的语音智能体，覆盖 70 多种语言和 2000 多种音色；官方称其在 Sierra Tau-Bench 3.0 Voice 上的多语任务完成率为 88.0%，上一代为 79.2%，执行多步函数调用时的旁白也更自然。官方称在 Artificial Analysis Speech-to-Speech Index 上，Gemini Live Duplex 1 首次上榜即列第一，Gemini Live 1 升至第三；Gemini Live Duplex 1 在 Full-Duplex-Bench v1.5 四项任务上的平均分为 88.4%。对开发者有直接影响的是计费：两个模型都支持隐式上下文缓存，命中缓存的输入 token 打 95% 折扣。两个模型均可在 Google AI Studio 试用，并通过 Live Interactions API 接入：Duplex 的模型名为 gemini-live-duplex-1，支持 WebRTC 和 WebSocket、异步工具调用和 Google Search grounding；Live 1 的模型名为 gemini-live-1。Gemini Live 1 也已在 Gemini app 移动端的 Gemini Live 中推出。DeepMind 同时发布了评测实时音视频对话的新基准 LiveAV-Bench。两个模型输出的音频都带有 SynthID 水印。</p>
+<p class="src"><a href="https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/">Google DeepMind Blog</a></p>
+</li>
+<li>
+<h3><a href="https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/">Google DeepMind 发布网络安全模型 Gemini Titanium，仅向经审核的 Fairwind Beacon 合作方开放</a></h3>
+<p class="why">Titanium 是 DeepMind 面向网络安全防御的前沿模型，通过 Fairwind 计划下新增的 Fairwind Beacon 层级提供，该层级要求额外审核和更严格的安全控制，面向关键基础设施运营方、盟友政府和经授权的红队与安全研究机构；核心 Fairwind 层级继续服务经审核的企业。官方列出七项能力：漏洞发现、利用验证、渗透测试、补丁、逆向工程、安全运营和 AI 红队，其中逆向工程、安全运营和 AI 红队是此前 Gemini 模型未专门训练的。官方公布的基准结果包括：SEC-bench Pro 上 pass@1 为 92.2%；新发布的 ExploitBench PLUS 上，对 Chrome JavaScript 引擎已知漏洞实现任意代码执行的成功率为 63.5%，上一代 ExploitBench V8 为 100%；黑盒渗透测试上比 Gemini 4 Neon 高 14.6 个百分点；SRE-Bench 逆向工程成功率 99.2%；PostExploitBench 上工具调用比 Neon 少 40%。防御侧，官方称其在 Gray Swan 间接提示注入基准 2.0 上的攻击成功率（ASR@15）为 0.3%，Neon 为 2.3%。实际使用方面：Chrome 安全团队通过 CodeMender 测试，官方称 Titanium 在 Chromium 中发现了 140 个此前未知的漏洞；Wiz 的 Red Agent 在一次运行中用 15 分钟串起一条此前未知的绕过链，而此前 370 多个智能体小时没有发现严重问题；五个外部研究团队在 48 小时早期测试中报告发现了 100 多个零日漏洞，均在走负责任披露流程。价格为每百万输入 token 6 美元、每百万输出 token 30 美元，后续几周还将在 CodeMender 中向 Fairwind Beacon 合作方提供。</p>
+<p class="src"><a href="https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/">Google DeepMind Blog</a></p>
+</li>
+</ol>
+</section>
+<section class="group"><h2><span class="pill p1">P1 建议看</span></h2>
+<ol class="items">
+<li>
+<h3><a href="https://huggingface.co/blog/tokenizers-v1-release">Hugging Face 发布 tokenizers v1.0.0：比 0.23 最多快 50 倍，新增 WebAssembly 绑定，暂不提供训练 API</a></h3>
+<p class="why">这是 tokenizers 库首个候选版发布三个月后的 1.0.0 正式版。官方称单线程编码比上一个稳定版 0.23 最多快 50 倍，优化包括用 SIMD 位流预分词器 bitcannon 取代正则引擎（覆盖 GPT-2、Llama 3、gpt-oss、Tekken、Kimi K2 等主流预分词模式，去掉了 Oniguruma C 依赖）、用 PtrHash 完美哈希存储词表、在 BPE 合并前加词缓存，以及热路径不做内存分配。正确性方面，官方用 Hub 下载量前 50,000 个模型中的 3,611 个不同分词器做对比，v1 在 99.99% 的编码中给出与 0.23 完全相同的 token id；差异集中在 BERT 类分词器的少数稀有文字，来自标点与 Unicode 表更新。体积方面，Linux 和 macOS 上 Python wheel 的原生库缩小 2.1 倍；Rust API 中加载后的 Llama 3 分词器占用内存从 27.1 MiB 降到 9.8 MiB。新增 WebAssembly 绑定 tokenizers-wasm，解压后不到 2 MB。需要注意：1.0.0 暂不提供训练 API，0.23 的部分功能（如 windowing 和 token 字节偏移）尚未移植；Transformers 仍依赖这些功能，因此目前仍使用 0.23，官方在 issue #2528 跟进切换。</p>
+<p class="src"><a href="https://huggingface.co/blog/tokenizers-v1-release">Hugging Face Blog</a></p>
+</li>
+<li>
+<h3><a href="https://github.com/ggml-org/llama.cpp/releases/tag/v1.2.0">llama.cpp 发布 v1.2.0，ggml 同步发布 v1.3.0：新增服务模式、扩展 MoE 缓存，ggml 加入三值量化格式</a></h3>
+<p class="why">llama.cpp v1.2.0 新增模型支持：clef-2（Cloudflare 的决策模型）、Cohere Transcribe 2.0 语音识别模型、NVIDIA Nemotron 3.5 Decision 8B BF16（通过 /v1/systemone 回答选择、是非和有序评分问题），以及 Spark 2.5 的 DSpark 草稿模型；Kolibri 改名为 Bienenelfe。MoE 缓存方面，小 ubatch 时在计算图内查找和填充缓存，解码时复用 prefill 的大块临时空间，并加入流水线直接 I/O 读取；草稿上下文与目标模型共享计算缓冲区。llama-server 新增服务模式，提供 .sock 控制端点和 llama service 命令；多模态图像解码改用 Wuffs，新增多款 TTS 模型。接口变化包括：llama_detokenize() 在结果超出 int32_t 时返回 INT32_MIN；/embeddings 拒绝 RANK pooling；--ui-agent 已弃用且不再生效，浏览器工具和 MCP 可在任意 llama-server 上使用。ggml v1.3.0 新增组大小为 128 的三值量化格式 PTQ1_0，引入按上下文设置的计算类型，使 MUL_MAT/MUL_MAT_ID 可输出 BF16 结果，分配器和调度器可通过子实例共享计算缓冲区，RPC 协议升到 12 并加入 rdma_cm 传输，Metal 和 Vulkan 增加原生 FP8 支持。</p>
+<p class="src"><a href="https://github.com/ggml-org/llama.cpp/releases/tag/v1.2.0">GitHub / llama.cpp</a></p>
+</li>
+<li>
+<h3><a href="https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark">Requesty 编码基准实测 DeepSeek V4.1 Flash 1214：129 个 Go 后端任务解出 87.6%，每个解出任务成本 0.13 美元</a></h3>
+<p class="why">这是对 12 月 15 日早报已报道的 DeepSeek-V4.1-Flash-1214 的第三方评测。Requesty 的基准有 129 个取自其自有 Go 后端真实改动的任务，按隐藏测试判分，所有模型使用同一智能体框架和工具，每个任务最多 80 轮。1214 解出 113 个（87.6%），在 36 个模型中与 Claude Sonnet 5.5、GPT-6 Astra 并列第 4；前三名依次为 Claude Opus 5.5（92.2%）、Claude Fable 5.1（89.1%）和 Gemini 4 Argon（88.4%）。整轮运行实际计费 14.86 美元，即每个解出任务 0.13 美元，前三名每个解出任务的成本是它的 7.7 到 30 倍。与 1017 版相比总体高 15 个百分点，xhard 任务高 37 个百分点，xtreme 任务高 28 个百分点，每个解出任务的成本接近（0.132 美元对 0.120 美元）；在两者都能解出的任务上，1214 的中位轮数为 22，1017 为 26。作者提示局限：每个模型只跑一次；有 4 个任务被标记为可能泄露答案，剔除后 1214 为 84.5%。</p>
+<p class="src"><a href="https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark">Requesty Blog</a></p>
+</li>
+<li>
+<h3><a href="https://huggingface.co/papers/2612.18018">论文 InferGen：无需改动模型实现，把任意 PyTorch 模型编译成高效 LLM 推理</a></h3>
+<p class="why">现有推理引擎依赖针对具体模型的实现，新架构往往在有模型定义和权重后仍缺少高效推理支持。InferGen 是面向模型无关推理的编译器和运行时：通过分析算子语义和依赖关系，把训练用的前向计算自动转换为增量执行，推导状态管理语义，再下沉到 vLLM、SGLang、Hugging Face Transformers 或自带的独立运行时，且不需要修改原模型实现。论文称在九个不同模型上，InferGen 在 30 秒内生成推理实现；对引擎原生不支持的模型，吞吐最多比编译后的全前缀执行高 789.1 倍；对 vLLM 已支持的模型，几何平均达到原生 vLLM 吞吐的 1.00 倍，同一编译结果也能迁移到 SGLang 和 Transformers，在 Qwen3-8B 上与原生实现相差 1% 以内，在混合架构 LFM2-2.6B 上达到原生 SGLang 吞吐的 1.09 到 1.18 倍。</p>
+<p class="src"><a href="https://huggingface.co/papers/2612.18018">Hugging Face Papers</a></p>
+</li>
+<li>
+<h3><a href="https://huggingface.co/papers/2612.20844">论文 Delta-Softmax Attention：给完整注意力加入按 key 选择性擦除，并可在推理时物理删除 KV 页</a></h3>
+<p class="why">长上下文推理既要保留持续有效的事实，又要丢弃已被覆盖的状态。论文指出，只追加的注意力显存随长度线性增长，固定大小的循环结构有秩上限，而带衰减的注意力会削弱持续有效的事实。Delta-Softmax Attention 用带阈值的余弦核让完整注意力可以按 key 选择性擦除，同期事实的衰减为零；按页对齐的擦除和 Survival-Time RoPE 把训练时的衰减转成推理时的物理页删除。对已训练好的模型，论文用 Zero-LoRA 自蒸馏和“选择性擦除强化学习”（RLSE），只改动 Qwen3.5-9B 0.38% 的参数；在固定 2048 MB 的缓存池中，LongBench v2 得分 54.87%，使用完整记忆时为 53.28%，262K 长度下的状态缩小 12.0 倍。</p>
+<p class="src"><a href="https://huggingface.co/papers/2612.20844">Hugging Face Papers</a></p>
+</li>
+<li>
+<h3><a href="https://huggingface.co/papers/2612.24280">论文：多智能体系统会忽略只有一个智能体知道的信息，用 8 字节指纹的回传通道缓解</a></h3>
+<p class="why">当支持正确答案的事实分散在不同智能体手里，而所有智能体共有的事实指向别处时，LLM 多智能体系统会跟随共有事实，且智能体越多越糟。论文把原因归结为系统自身造成的“回声”：智能体把消息花在接收方已经掌握的内容上，每增加一个智能体，共有事实就被多重复一次。论文提出一个无需训练、可接入任意文本或隐空间通信协议的回传通道：各智能体广播自己所持事实的 8 字节指纹，只转发某个接收方缺少的内容，使每条事实只进入决策一次。在四个模型上，使用 Gemma 时准确率从 30.0% 升到 93.8%，使用 Qwen3.6-Plus 时从 20.7% 升到 96.6%，同时 token 用量更少；17 个 Gemma 智能体时仍高于 91%，默认做法则降到 10.2%。代码和数据已公开。</p>
+<p class="src"><a href="https://huggingface.co/papers/2612.24280">Hugging Face Papers</a></p>
+</li>
+<li>
+<h3><a href="https://huggingface.co/papers/2612.25075">论文 Theta：直接编码和解码神经网络权重的基础模型</a></h3>
+<p class="why">Theta 是一组 Transformer 自编码器，参数规模为 200M、1B 和 3B，在从 Hugging Face 上 320 多万个模型中筛选出的 50,000 个开放权重模型、共 170B 权重 token 上无标签预训练。它把任意网络的权重压缩 2 倍到平滑、可微的隐空间，并能把隐向量解码回可用的权重。论文称，虽然只用重建目标预训练，Theta 已直接具备嵌入、重建与精炼、隐空间优化等能力；更大的 Theta 模型在多数任务上更好，在相同算力下，增大模型比增加训练 token 更有帮助。</p>
+<p class="src"><a href="https://huggingface.co/papers/2612.25075">Hugging Face Papers</a></p>
+</li>
+</ol>
+</section>
+<section class="group"><h2><span class="pill p2">P2 知晓即可</span></h2>
+<ol class="items">
+<li>
+<h3><a href="https://pytorch.org/blog/performant-profiling-mapping-cuda-graph-kernels-to-fully-qualified-pytorch-layer-names/">PyTorch：CUDA Graph 重放中的内核可映射回 PyTorch 层的完整名称</a></h3>
+<p class="why">新的编译器功能在编译时记录每个内核所属模块，并以 CUDA 13.1 为每个图节点分配的持久 node ID 为键，性能分析结束后再与 trace 关联，因此 CUDA Graph 和 torch.compile 开启时也能把内核对应到层名；Inductor 融合的多个算子用“+”连接显示。没有额外运行时开销，需要 CUDA 13.1 以上，通过 torch._inductor.config.triton.cudagraph_kernel_annotations 开启，支持 Nsight Systems 和 PyTorch profiler，官方称正在接入 SGLang、TensorRT-LLM 和 vLLM。</p>
+<p class="src"><a href="https://pytorch.org/blog/performant-profiling-mapping-cuda-graph-kernels-to-fully-qualified-pytorch-layer-names/">PyTorch Blog</a></p>
+</li>
+<li>
+<h3><a href="https://huggingface.co/papers/2612.12933">论文：基于泊松核的注意力初始化，缓解稀疏 MoE 预训练中浅层专家停止更新</a></h3>
+<p class="why">论文发现，稀疏度升高时，浅层路由专家在 AdamW 下会在预训练早期停止更新并收缩。该方法无需超参数，按 RoPE 的频率层次初始化旋转 query-key 偏置，让不同注意力头从局部到全局回看。在 5B 参数、每 token 从 512 个路由专家中激活 8 个的 MoE 上，达到标准初始化 2 万步验证损失分别少用 39%、比局部卷积基线少 26%、比辅助损失基线少 18% 的 token。</p>
+<p class="src"><a href="https://huggingface.co/papers/2612.12933">Hugging Face Papers</a></p>
+</li>
+<li>
+<h3><a href="https://huggingface.co/papers/2612.21921">Fish Audio 发布开放权重的多语种流式轮次检测模型 ATD 技术报告</a></h3>
+<p class="why">ATD 用因果音频编码器和 4B 混合语言模型主干，以 320 ms 为单位流式处理用户音频，每次前向为每个块预测一个轮次 token，用于判断何时开始回复、等待句中停顿，并在助手播放时区分“嗯”之类的附和与真正的打断。官方称在一块 H200 上单会话每块延迟中位数 7.5 ms，640 路并发实时会话下 99 分位延迟 53.3 ms；权重已在 Hugging Face 发布。</p>
+<p class="src"><a href="https://huggingface.co/papers/2612.21921">Hugging Face Papers</a></p>
+</li>
+<li>
+<h3><a href="https://blog.tiltastech.com/projects/looped-qwen4-35b-recurrent-depth/">补入：Tiltas 把 Qwen4-35B-A3B 中间 16 层改成循环结构，作者复测后称总体准确率与原版持平</a></h3>
+<p class="why">补入（原发布于 2026-12-05）。Tiltas 将 Qwen/Qwen4-35B-A3B 的第 12 到 27 层包进其 Open-Channel 循环深度结构。最初的单次测试报告 LiveCodeBench v6 从 48.3% 升到 66.7%，8 个测试集共 681 题的宏平均从 75.4% 升到 81.1%。但页面 12 月 7 日的更新称，独立复现和作者自己的多种子复测显示，最初的提升来自单次运行的偶然性和上下文上限截断对原版的不利影响；修正评测后，三遍循环的版本在 8 个基准上与原版 Qwen 4 平均持平（82.6% 对 82.0%，LiveCodeBench v6 为 66.7% 对 65.0%）。作者称仍成立的是：在结构化规划和缺陷修复上，循环版以约一半的思考 token 达到相同的 97.5%–98.8% 准确率，实际耗时约快 9%，KV cache 内存约减半；在 AIME 和 LiveCodeBench 的难题上平均 token 数没有下降，三遍循环约慢 1.8 倍。这是第三方实验。</p>
+<p class="src"><a href="https://blog.tiltastech.com/projects/looped-qwen4-35b-recurrent-depth/">Tiltas Tech Blog</a></p>
+</li>
+<li>
+<h3><a href="https://developer.nvidia.com/blog/reducing-rollout-bottlenecks-in-reinforcement-learning-with-nvidia-dynamo/">补入：NVIDIA Dynamo 面向强化学习 rollout 的路由、权重分发与故障恢复</a></h3>
+<p class="why">补入（原发布于 2026-11-20）。Dynamo 作为服务层协调分布式 rollout 生成：KV 感知路由在缓存复用和负载之间平衡，减少重复的前缀计算；ModelExpress 通过传输压缩后的增量更新、复用 GPU 显存中已有的权重来加快权重分发；故障恢复会把请求转到健康节点，并用检查点和增量加载让替换节点追上进度。已与 verl、NeMo RL、Slime、prime-rl 等强化学习框架开源集成。</p>
+<p class="src"><a href="https://developer.nvidia.com/blog/reducing-rollout-bottlenecks-in-reinforcement-learning-with-nvidia-dynamo/">NVIDIA Developer Blog</a></p>
+</li>
+<li>
+<h3><a href="https://ruxytrace.com/research/thought-transfer/">补入：把脑电记录经小型适配器接入 Qwen2.5-7B，还原默念句子</a></h3>
+<p class="why">补入（原发布于 2026-12-03）。作者用公开的 2025 年 Cell 研究数据，即植入语音皮层电极的志愿者默念短句的记录，训练一个不到 Qwen2.5-7B 体积 1% 的适配器，把记录映射为 40 个向量注入第 18 层，提示中不含句子内容。在 T12 的 100 条测试记录中，21 条逐字还原，另有 23 条只差一个词；换成不对应的记录后逐字匹配为 0。四选一语义判断在允许思维链时为 62/100，直接作答时为 25/100。</p>
+<p class="src"><a href="https://ruxytrace.com/research/thought-transfer/">Ruxytrace</a></p>
+</li>
+</ol>
+</section>
+    <footer class="colophon">共用模板 v1 · 请勿改版 · 生成于 2026-12-17 08:10（上海时间）</footer>
+  </article>
+</body>
+</html>
