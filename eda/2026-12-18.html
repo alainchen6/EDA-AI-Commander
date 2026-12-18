@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EDA早报 · 2026-12-18</title>
+  <style>
+    :root {
+      --bg: #efebe3;
+      --paper: #fffcf7;
+      --ink: #1b1814;
+      --muted: #6d675c;
+      --line: #e4ddd0;
+      --accent: #9c3b16;
+      --p0: #9c3b16;
+      --p0-bg: #f8ebe4;
+      --p1: #215246;
+      --p1-bg: #e7f0ec;
+      --p2: #5c574e;
+      --p2-bg: #eeebe4;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "Source Han Sans SC", "Noto Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "WenQuanYi Micro Hei", sans-serif;
+      font-size: 16px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    .sheet {
+      max-width: 720px;
+      margin: 32px auto;
+      background: var(--paper);
+      padding: 40px 40px 32px;
+      border-radius: 6px;
+      box-shadow: 0 1px 2px rgba(27, 24, 20, 0.04), 0 12px 32px rgba(27, 24, 20, 0.06);
+    }
+    header.mast {
+      border-bottom: 2px solid var(--ink);
+      padding-bottom: 20px;
+      margin-bottom: 28px;
+    }
+    .kicker {
+      margin: 0 0 8px;
+      font-size: 11px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 600;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      line-height: 1.2;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+    .meta {
+      margin: 0;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .lede {
+      margin: 0 0 32px;
+      font-size: 18px;
+      line-height: 1.7;
+    }
+    section.group { margin: 0 0 32px; }
+    section.group h2 {
+      margin: 0 0 14px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .pill {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 999px;
+      letter-spacing: 0.06em;
+    }
+    .pill.p0 { color: var(--p0); background: var(--p0-bg); }
+    .pill.p1 { color: var(--p1); background: var(--p1-bg); }
+    .pill.p2 { color: var(--p2); background: var(--p2-bg); }
+    ol.items {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    ol.items li {
+      padding: 14px 0;
+      border-top: 1px solid var(--line);
+    }
+    ol.items li:last-child { padding-bottom: 0; }
+    ol.items h3 {
+      margin: 0 0 6px;
+      font-size: 17px;
+      font-weight: 650;
+      line-height: 1.4;
+    }
+    ol.items h3 a {
+      color: var(--ink);
+      text-decoration: none;
+    }
+    ol.items h3 a:hover { color: var(--accent); }
+    .why { margin: 0 0 8px; color: var(--ink); }
+    .src { margin: 0; font-size: 13px; }
+    .src a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
+    .empty {
+      padding: 20px 0 8px;
+      color: var(--muted);
+      font-size: 16px;
+    }
+    .source-updates {
+      margin: 8px 0 28px;
+      padding: 14px 16px;
+      background: #f3efe6;
+      border-left: 3px solid var(--ink);
+      font-size: 14px;
+    }
+    .source-updates .label {
+      display: block;
+      font-size: 11px;
+      letter-spacing: 0.12em;
+      color: var(--muted);
+      margin-bottom: 6px;
+      font-weight: 600;
+    }
+    footer.colophon {
+      border-top: 1px solid var(--line);
+      margin-top: 12px;
+      padding-top: 16px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+    @media (max-width: 640px) {
+      .sheet { margin: 0; padding: 28px 20px 24px; border-radius: 0; box-shadow: none; }
+      h1 { font-size: 24px; }
+      .lede { font-size: 17px; }
+    }
+    @media print {
+      body { background: #fff; }
+      .sheet { margin: 0; padding: 0; box-shadow: none; max-width: none; }
+    }
+  </style>
+</head>
+<body>
+  <article class="sheet">
+    <header class="mast">
+      <p class="kicker">工作日早报</p>
+      <h1>EDA早报</h1>
+      <p class="meta">2026年12月18日 星期五 · 2026-12-17 08:00 – 2026-12-18 08:00（上海时间）</p>
+    </header>
+    <p class="lede">过去 24 小时没有达到收录门槛的新工具或产品发布。因 arXiv cs.AR 滞后，今日扫描首次进入候选的三篇 12 月 16 日至 17 日发布的论文作为补入：面向 AI 电路板设计的单元测试框架 PCBUnit，用大模型自动构造可机械检查的组合证明来验证乱序核的 Dovetail，以及把 RTL 缺陷的定位、断言和激励分开评分的智能体基准 Triptych。</p>
+<section class="group"><h2><span class="pill p1">P1 建议看</span></h2>
+<ol class="items">
+<li>
+<h3><a href="https://arxiv.org/abs/2612.27211">补入：PCBUnit 给 AI 电路板设计加上基于数据手册限值和仿真误差带的单元测试</a></h3>
+<p class="why">补入（原发布 2026-12-17；今日扫描首次进入候选）。论文指出，AI 智能体已经能设计电路板，但缺少检查自身修改的手段：设计规则检查只覆盖板厂的几何规则，不覆盖器件数据手册里的限值，这类问题往往要等做好的板子回来才暴露。PCBUnit 以 KiCad 工程、物料清单以及相关数据手册和标准为输入，从版图读取器件和网络，为每个实装器件在直流稳态电压、准静态上电、全波反射、热四类物理问题上各建一个测试单元，单元由框架固定，智能体不能增删，以免跳过它认为不重要的器件。每类问题各配一个智能体，由智能体写出失效模式、引用的限值和仿真脚本；读数只有来自该类别的仿真器（如直流用 ngspice、全波用 openEMS）才算证据。误差带由框架计算并据此判定，智能体不能给自己的测试打分；误差带跨过限值、仿真无法判定的失效模式，交给经过安全检查的台架测试计划。论文在 15 块开源 KiCad 板、共 1,440 个器件上，与拿到相同仿真器和数据手册的裸智能体比较：PCBUnit 检查的器件数是后者的 2.8 倍，引用的限值全部出自所引页面，来自经验证仿真器的判定多 25 倍；其台架计划留下的风险为 0.1%，对照为 82%，且没有可能损坏电路板的步骤。论文提到可以据此形成迭代修复回路，但这一点是设想而非已评估的结果；论文链接的项目页目前跳转到实验室首页，未见开源代码。对做原理图和 PCB 工具、以及电路板设计智能体的开发者，它把数据手册限值、仿真不确定性和判定权的归属组合成可自动执行的检查。</p>
+<p class="src"><a href="https://arxiv.org/abs/2612.27211">arXiv</a></p>
+</li>
+<li>
+<h3><a href="https://arxiv.org/abs/2612.25480">补入：Dovetail 用证明图约束大模型，自动为乱序核构造可机械检查的组合式形式证明</a></h3>
+<p class="why">补入（原发布 2026-12-16；今日扫描首次进入候选）。模型检查能给出形式化保证，但难以扩展到大型乱序核；组合式证明可以缓解规模问题，却需要繁琐且容易出错的人工分解。Dovetail 用大模型自动为 SystemVerilog 描述的大型设计构造组合式证明。它引入证明图：节点表示引理，边表示引理之间的假设-保证关系；把证明限制在证明图规定的策略内，就可以由一个小的可信计算基做机械检查，发现并剔除不成立的推理。证明图还支持多周期不变量，并能正确处理设计和证明中的循环依赖。搜索时，智能体在模型检查反馈下逐步构建证明图，尽早发现错误的候选引理并调整方向，框架另有借鉴 CEGAR 的智能体调度，模型检查使用开源的 rIC3。论文在有 130 万比特状态的 MegaBOOM 乱序 RISC-V 核上，针对 25 条选定的设计者断言评估：Dovetail 完整证明并给出证书的有 10 条，另有 1 条被一个 2,048 周期的具体反例程序推翻；作为对照的整体 IC3 只证明了 4 条。论文未提及开源代码。对做形式验证工具的开发者，它的思路是让大模型提出引理和分解，而证明是否成立由小的检查器裁决。</p>
+<p class="src"><a href="https://arxiv.org/abs/2612.25480">arXiv</a></p>
+</li>
+</ol>
+</section>
+<section class="group"><h2><span class="pill p2">P2 知晓即可</span></h2>
+<ol class="items">
+<li>
+<h3><a href="https://arxiv.org/abs/2612.26821">补入：Triptych 把 RTL 缺陷的定位、断言生成和激励生成分开评分，评估仓库级大模型智能体</a></h3>
+<p class="why">补入（原发布 2026-12-16；今日扫描首次进入候选）。现有基准通常对每个缺陷只看一个端到端结果，例如补丁通过率，看不出失败出在缺陷定位、性质描述还是测试生成。Triptych 是仓库级基准，为 130 个 RTL 缺陷各标注三份相互关联的参考：根因语句、能检测该缺陷的断言，以及能触发和不能触发该缺陷的正负激励；三份参考在协同仿真中互相校验。每个缺陷对应三个任务：定位缺陷、写出能检测它的断言、生成能触发它的激励。基准另有设计理解探针，单独衡量智能体对设计的理解。六个开源处理器和 SoC 设计共 122,888 行 RTL，合计 1,300 个任务实例。七个带仓库浏览工具的大模型智能体，定位到缺陷模块的平均 F1 为 83.0%，定位到缺陷语句为 54.0%；断言生成得分 61.4%，激励生成 46.5%。同一缺陷上三个任务的得分相关性弱，平均 Spearman 系数在 0.11 到 0.21 之间，因此单个任务的得分难以代表另外两个。把参考断言作为输入交给智能体时，激励生成提高 14.6 到 25.0 个百分点，给参考根因只提高 0.0 到 9.8 个百分点。对做 RTL 调试和验证智能体评测的开发者，它提供了一种按推理环节拆开诊断的基准。</p>
+<p class="src"><a href="https://arxiv.org/abs/2612.26821">arXiv</a></p>
+</li>
+</ol>
+</section>
+<aside class="source-updates"><span class="label">信源变更</span>今日扫描 40 个源全部成功。日常窗口 17 条均未达收录门槛：svlang v0.10.3 是小版本更新，新增三条 X 乐观相关 lint 规则、可选的双轨网表降低和 SDK 四态原语，未构成工具或流程层面的变化；SiliconCompiler 0.39.2 是缺陷修复；SemiWiki 的 Agentrys 高管访谈和对流片前 AI 建模的圆桌讨论以观点为主，没有新的产品或能力发布；SemiWiki 关于两个 AI 模型结论一致的文章是评论；Semiconductor Engineering 上 Synopsys Sentaurus II 的白皮书介绍已在此前早报出现，Silvaco Utmost IV 的文章是厂商撰写的 SPICE 建模流程介绍；其余为光互连测试、EUV、HBM、先进封装、工艺和医疗 ASIC 等内容，与 EDA 工具无关。补扫 230 条中，225 条已在此前候选中出现并已筛选过，今日不再重复写入；其余 5 条为 arXiv 滞后、今日首次进入候选的论文，收录 PCBUnit、Dovetail 和 Triptych，另两篇为 MoE 预取缓存和 GPU 矩阵乘累加算术，与 EDA 工具无关，未收录。Agentrys 官方站点可访问，但 /news/rss.xml、/rss.xml、/feed 等路径返回 404，没有可用 RSS，未写入 sources.yaml。今日无新增或停用信源。</aside>
+    <footer class="colophon">共用模板 v1 · 请勿改版 · 生成于 2026-12-18 08:09（上海时间）</footer>
+  </article>
+</body>
+</html>
