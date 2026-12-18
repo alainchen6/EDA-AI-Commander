@@ -1,0 +1,102 @@
+{
+  "briefing_name": "AI早报",
+  "date": "2026-12-18",
+  "window": "2026-12-17 08:00 – 2026-12-18 08:00（上海时间）",
+  "lede": "过去 24 小时最值得看的是 Mistral 与 NVIDIA 合作推出的 Mistral 5 预览版：开放权重的 MoE 模型 Nano（95B 总参数、7B 激活）和 Flash（422B 总参数、24B 激活），权重可下载，API 同步上线。其次是 PyTorch 2.16，移除了已弃用的 TorchScript 前端 API，TorchScript 存档不能再用 torch.load 加载，升级前需要检查。过去 30 天的候选里没有值得补入的漏报条目。",
+  "empty": false,
+  "sections": [
+    {
+      "level": "P0",
+      "items": [
+        {
+          "title": "Mistral 与 NVIDIA 合作发布 Mistral 5 预览版：开放权重 MoE 模型 Nano（95B/7B 激活）和 Flash（422B/24B 激活）",
+          "why": "两个模型都由 Mistral 与 NVIDIA 的预训练团队合作预训练，由 Mistral 做后训练。Nano 官方称可在单张 Hopper GPU 上运行；Flash 在 Artificial Analysis Intelligence Index 上得 40.4 分。Mistral 用自己 monorepo 中 200 个已合并 PR 构造的编码任务评测，Flash 的 pass@1 为 77%，Mistral Large 4 为 60%；在 NVIDIA 的 CVDP 基准（用开源 EDA 仿真器评测 RTL 设计与验证）上，官方称 Flash 高于 DeepSeek V4.1，与更大的 Kimi K3.1 相差不到两个百分点，与 Gemini 4 Neon、Opus 5.5 相差约五个百分点。API 价格：Flash 每百万 token 输入 0.21 美元、缓存输入 0.025 美元、输出 0.60 美元；Nano 分别为 0.105、0.0125、0.30 美元。权重按 Mistral Ecosystem Open-Weight 5 许可发布（修改过的 MIT 许可，对模型托管方和大公司有收入限制）。用于攻击性安全的访问需经其 Cyber Program 的 KYC 审核。",
+          "url": "https://mistral.ai/news/mistral-5/",
+          "source": "Mistral News"
+        },
+        {
+          "title": "PyTorch 2.16 发布：移除已弃用的 TorchScript 前端 API，加入 Mooncake 传输后端、分布式通信可选 TLS 和 MoE 的 FSDP2 支持",
+          "why": "有破坏性变更：torch.jit 的 script、trace、load、save 等前端 API 被删除，调用会报 AttributeError；torch.load 不再加载任何 TorchScript 存档，官方建议迁移到 torch.compile、torch.export 或 ExecuTorch，旧存档可用 2.15 加载。weights_only=True 时 torch.load 也会拒绝 1.6 之前的旧格式检查点。其他变化：torch.distributed._transport 新增 Mooncake 后端，并支持一个传输实例连接多个对端；TCP Store 和 NCCL TCP 可选用 TLS 加密；公开的 functional collectives 和 Python 定义的 c10d 后端；面向服务的提前编译（基于 Dynamo 的预编译捕获）和 AOTInductor 模型的 CUDA Graph 重放；FSDP2 支持 MoE 训练；Apple Silicon 的注意力、LSTM、FFT 改用原生 Metal 内核，并支持 MXFP8、NVFP4 矩阵乘；提供 CUDA 13.5 和 ROCm 10.2 的 wheel。",
+          "url": "https://pytorch.org/blog/pytorch-2-16-release-blog/",
+          "source": "PyTorch Blog"
+        }
+      ]
+    },
+    {
+      "level": "P1",
+      "items": [
+        {
+          "title": "Google 发布 EmbeddingGemma for Biomedicine：把医学图像、临床文本和单细胞数据映射到同一向量空间的开放嵌入模型",
+          "why": "基于 Gemma 4 架构，采用模块化编码器：只用文本时 2.7 亿参数，文本加图像时 4.4 亿参数，都输出 768 维向量；上下文 8,192 token。官方称仅文本约需 550 MB 权重内存，经 LiteRT-LM 压缩的端侧版本低于 200 MB，可离线部署。可用 Matryoshka 表示学习把向量截到 512 或 256 维。官方称在模型卡的 33 个主要生物医学基准中有 32 个优于对比基线，并在 6 个单细胞线性探针基准上领先。",
+          "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+          "source": "Google Blog"
+        },
+        {
+          "title": "NVIDIA：微调 Nemotron 3.5 Decision，判断编程智能体何时可以从强模型交接给更便宜的模型",
+          "why": "在 Switchyard 中，强模型先开始任务；每个工具调用轮次后，微调过的 Nemotron 3.5 Decision 根据任务和已有执行历史给出 READY 或 NOT_READY，超过阈值后把后续请求连同完整历史交给高效模型，交接是单向的。训练标签由更大的教师模型回看已完成轨迹、标出最早可交接的轮次得到。验证集上与教师标签的一致率从 76.00% 提升到 86.95%。与只用强模型相比，官方称在 Terminal-Bench 2.1 上执行模型的 API 花费减少 44.2%，解题率相近；在 DeepSWE 1.1 上花费减少 39.0%，解题率低 2.95 个百分点。另有一篇 NVIDIA 教程给出用 PyTorch 对同一模型做 LoRA 或全量微调的配方。",
+          "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+          "source": "Hugging Face Blog"
+        },
+        {
+          "title": "IBM Granite Switch 4.1.2：重训决策适配器，并把查询澄清、可回答性检查、幻觉检测、引用生成做成可供任意模型调用的 MCP 服务",
+          "why": "决策适配器改用新的训练目标，奖励把正确选项排在第一，并让输出概率与模型实际置信度一致。Jev Decision Index 总分上，30B 的 LoRA 从 53.8 升到 67.6，8B 的 LoRA 从 48.2 升到 64.4。它支持 vLLM 新的 /v1/systemone 接口：输入状态和若干带标签的问题，返回每个选项的概率。IBM 内部助手 AskIBM 的案例把快捷操作、路由和防护三个适配器组合进一个跑在单卡上的 Granite Switch 模型，官方称完整一轮中位耗时 3.65 秒，而原来由 Claude Sonnet 5 单独做路由调用的中位耗时为 8.5 秒；在 1,000 个未见过的真实轮次上，路由适配器与 Claude 的判断有 85% 一致。",
+          "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+          "source": "Hugging Face Blog"
+        },
+        {
+          "title": "Hugging Face 开源 SmolSwarm：用自身成功协作的轨迹做自蒸馏，训练更省 token 的多智能体协作",
+          "why": "多个智能体通过留言板协作。作者在 Qwen3.5-9B 上用它自己成功协作的样本做微调，在最多 16 个智能体的群体、两个数学基准上评测。结论包括：4 个训练后的智能体准确率接近 16 个基座模型智能体，但 token 消耗明显更少；只在 4 个智能体的团队上训练，扩展到 16 个时仍有效；在相同 token 预算下，4 个协作智能体优于单个智能体；只在单独解题样本上微调会提高单体准确率，却降低团队表现。已开源 SmolSwarm-9B、训练数据、代码，以及用于在终端运行智能体群体的 Pi Swarm 扩展。",
+          "url": "https://huggingface.co/blog/smolswarm",
+          "source": "Hugging Face Blog"
+        },
+        {
+          "title": "论文 ArchEval：在开放式计算机体系结构设计任务上评测 AI 智能体，智能体能超过已发表基线，但很少超过改进后的基线",
+          "why": "与体系结构研究直接相关。作者指出这类基准有三个难点：已发表的设计可能出现在训练数据里，智能体会利用评测漏洞，每个任务的工程量很大。他们提出 ArchEval Infrastructure，并由计算机体系结构方向的博士生据此构建 ArchEval-Bench：15 个任务，覆盖 10 个体系结构方向，多数同时对比已发表基线和智能体不可能见过的改进基线。评测 6 个现成编码智能体后发现，智能体多数运行能产出正确设计，最多三分之二的运行超过已发表基线，但没有任何一个智能体能在超过一半的运行中超过改进基线。",
+          "url": "https://huggingface.co/papers/2612.21142",
+          "source": "Hugging Face Papers"
+        },
+        {
+          "title": "论文 Online Context Distillation：在正常推理服务的同一次前向中，把上下文文档蒸馏进 LoRA 适配器",
+          "why": "开始时把文档放在上下文里，随着请求到来，在注意力计算中屏蔽文档 token，并以分块残差作为岭回归的目标，用融合内核同时完成带文档的推理和适配器更新，不需要单独的训练流程。在 Mistral-7B 的 3 个分类任务上，去掉文档后准确率 81.6%，文档留在上下文时为 81.9%。作者称训练阶段融合内核比纯推理多约 4% 计算，约 50 个请求后接近收敛；之后比静态缓存文档 KV 便宜 26.6%–46.9%，LoRA 约占用 80 MiB 显存，而 8K token 文档的 KV cache 约 1 GiB。",
+          "url": "https://huggingface.co/papers/2612.26372",
+          "source": "Hugging Face Papers"
+        },
+        {
+          "title": "Ai2 介绍把 Molmo 3 的分割和无文本指向接入 vLLM 的做法",
+          "why": "Molmo 3 不用文本输出坐标，而是用基于注意力的指向头和分割头，按由粗到细的粒度选出位置，或生成分割掩码。作者说明这些组件如何塞进 vLLM 的请求处理流程，并讨论现有推理框架对这类模型结构改动的限制。适合需要在 vLLM 中部署 Molmo 3 指向或分割能力的开发者。",
+          "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+          "source": "Hugging Face Blog"
+        }
+      ]
+    },
+    {
+      "level": "P2",
+      "items": [
+        {
+          "title": "Ollama v0.40.24-rc0：本地支持 Ai2 的 MolmoWeb2 浏览器智能体",
+          "why": "MolmoWeb2 通过读取截图完成网页任务，有 2B、4B、9B、27B 几种规格，运行依赖 Ai2 的 Chrome 扩展。这是候选版本。",
+          "url": "https://github.com/ollama/ollama/releases/tag/v0.40.24-rc0",
+          "source": "GitHub Releases"
+        },
+        {
+          "title": "论文 Fast Weight External Memory：用快速权重编程给预训练语言模型加外部神经记忆，固定窗口模型可召回已被移出窗口的长上下文",
+          "why": "不需要测试时梯度，推理显存不随上下文增长；作者称可检索超过百万 token 之前的信息，代码和权重已开源。",
+          "url": "https://huggingface.co/papers/2612.27029",
+          "source": "Hugging Face Papers"
+        },
+        {
+          "title": "论文：分析预训练循环语言模型中每次循环的作用，结论是循环并不一一对应推理步骤",
+          "why": "作者发现后续循环更多是在细化已有预测，而不是改变预测；推理准确率的提升在默认循环次数附近趋于饱和。",
+          "url": "https://huggingface.co/papers/2612.25599",
+          "source": "Hugging Face Papers"
+        },
+        {
+          "title": "论文 Implicit Neural Tokenizers：用神经代理替代子词分词器，可接入现有语言模型架构",
+          "why": "此前与语言模型端到端训练分词器通常需要专门架构，这项工作试图避免这一点。",
+          "url": "https://huggingface.co/papers/2612.26601",
+          "source": "Hugging Face Papers"
+        }
+      ]
+    }
+  ]
+}
