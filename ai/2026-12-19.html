@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI早报 · 2026-12-19</title>
+  <style>
+    :root {
+      --bg: #efebe3;
+      --paper: #fffcf7;
+      --ink: #1b1814;
+      --muted: #6d675c;
+      --line: #e4ddd0;
+      --accent: #9c3b16;
+      --p0: #9c3b16;
+      --p0-bg: #f8ebe4;
+      --p1: #215246;
+      --p1-bg: #e7f0ec;
+      --p2: #5c574e;
+      --p2-bg: #eeebe4;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "Source Han Sans SC", "Noto Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "WenQuanYi Micro Hei", sans-serif;
+      font-size: 16px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    .sheet {
+      max-width: 720px;
+      margin: 32px auto;
+      background: var(--paper);
+      padding: 40px 40px 32px;
+      border-radius: 6px;
+      box-shadow: 0 1px 2px rgba(27, 24, 20, 0.04), 0 12px 32px rgba(27, 24, 20, 0.06);
+    }
+    header.mast {
+      border-bottom: 2px solid var(--ink);
+      padding-bottom: 20px;
+      margin-bottom: 28px;
+    }
+    .kicker {
+      margin: 0 0 8px;
+      font-size: 11px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 600;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      line-height: 1.2;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+    .meta {
+      margin: 0;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .lede {
+      margin: 0 0 32px;
+      font-size: 18px;
+      line-height: 1.7;
+    }
+    section.group { margin: 0 0 32px; }
+    section.group h2 {
+      margin: 0 0 14px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .pill {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 999px;
+      letter-spacing: 0.06em;
+    }
+    .pill.p0 { color: var(--p0); background: var(--p0-bg); }
+    .pill.p1 { color: var(--p1); background: var(--p1-bg); }
+    .pill.p2 { color: var(--p2); background: var(--p2-bg); }
+    ol.items {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    ol.items li {
+      padding: 14px 0;
+      border-top: 1px solid var(--line);
+    }
+    ol.items li:last-child { padding-bottom: 0; }
+    ol.items h3 {
+      margin: 0 0 6px;
+      font-size: 17px;
+      font-weight: 650;
+      line-height: 1.4;
+    }
+    ol.items h3 a {
+      color: var(--ink);
+      text-decoration: none;
+    }
+    ol.items h3 a:hover { color: var(--accent); }
+    .why { margin: 0 0 8px; color: var(--ink); }
+    .src { margin: 0; font-size: 13px; }
+    .src a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
+    .empty {
+      padding: 20px 0 8px;
+      color: var(--muted);
+      font-size: 16px;
+    }
+    .source-updates {
+      margin: 8px 0 28px;
+      padding: 14px 16px;
+      background: #f3efe6;
+      border-left: 3px solid var(--ink);
+      font-size: 14px;
+    }
+    .source-updates .label {
+      display: block;
+      font-size: 11px;
+      letter-spacing: 0.12em;
+      color: var(--muted);
+      margin-bottom: 6px;
+      font-weight: 600;
+    }
+    footer.colophon {
+      border-top: 1px solid var(--line);
+      margin-top: 12px;
+      padding-top: 16px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+    @media (max-width: 640px) {
+      .sheet { margin: 0; padding: 28px 20px 24px; border-radius: 0; box-shadow: none; }
+      h1 { font-size: 24px; }
+      .lede { font-size: 17px; }
+    }
+    @media print {
+      body { background: #fff; }
+      .sheet { margin: 0; padding: 0; box-shadow: none; max-width: none; }
+    }
+  </style>
+</head>
+<body>
+  <article class="sheet">
+    <header class="mast">
+      <p class="kicker">工作日早报</p>
+      <h1>AI早报</h1>
+      <p class="meta">2026年12月19日 星期六 · 2026-12-18 08:00 – 2026-12-19 08:00（上海时间）</p>
+    </header>
+    <p class="lede">过去 24 小时最值得看的是 OpenAI 发布 GPT-Live-1.2：在全双工音频之上加入原生全双工视频，开发者可在 OpenAI API 中使用，并新增控制响应节奏的 speech_eagerness 参数。其次是 Google Research 用基于 Gemini 的多智能体系统 Cogentic 在多个理论计算机科学与数学问题上取得的进展，以及 Hugging Face 用一个 LoRA 适配器让 Qwen4-35B-A3B 在三个推理强度下都减少编码智能体的输出 token。过去 30 天的候选里没有值得补入的漏报条目。</p>
+<section class="group"><h2><span class="pill p0">P0 必读</span></h2>
+<ol class="items">
+<li>
+<h3><a href="https://openai.com/index/introducing-gpt-live-1-2">OpenAI 发布 GPT-Live-1.2：原生支持全双工视频，可在 OpenAI API 中构建能同时听、说、看的语音智能体</a></h3>
+<p class="why">GPT-Live-1 引入了全双工音频架构，GPT-Live-1.2 把这一架构扩展到实时视频：对话中持续处理语音和来自摄像头或共享手机屏幕的视频帧，同时决定何时开口，或把更复杂的推理交给前沿模型。在 ChatGPT 中，它成为 Plus、Pro、Business、Enterprise 用户的默认语音模型，iOS 和 Android 支持实时视频与屏幕共享；Free 和 Go 用户的默认语音模型是 GPT-Live-1.2 Quip。开发者可在 OpenAI API 中使用 GPT-Live-1.2 及其全双工视频能力，并可用新增的 speech_eagerness 参数调节模型回应的快慢。官方称在所评测的 5 个视频基准中有 4 个高于或持平其他模型，5 个语音基准中有 4 个高于其他所有模型；页面未列出具体分数。</p>
+<p class="src"><a href="https://openai.com/index/introducing-gpt-live-1-2">OpenAI</a></p>
+</li>
+</ol>
+</section>
+<section class="group"><h2><span class="pill p1">P1 建议看</span></h2>
+<ol class="items">
+<li>
+<h3><a href="https://research.google/blog/mathematical-proof-discovery-with-gemini/">Google Research：基于 Gemini 的多智能体系统 Cogentic 在数论、博弈论、学习理论等开放问题上取得进展</a></h3>
+<p class="why">文章汇总过去几个月用 Gemini 4 Argon、Carbon、Neon 等模型得到的结果，并附论文与项目网站。例如：整数分解给出首个可证明达到 L_N[1/3] 指数的算法（此前最好的可证明运行时间为 L_N[1/2]，但该算法实践中远慢于现有分解方法）；两人博弈的多项式时间近似纳什均衡从 1/3 改进到 1/5；图的边重构打破 1977 年以来的 Ω(n log n) 边数门槛，证明边数为线性量级的图也可唯一重构；对数秩猜想的界从 √r 改进到 r^(1/2−ε)；VC 类的样本压缩界从指数级改进到近二次的 O(d² log² d)。部分结果注明与他人工作同期或独立完成。</p>
+<p class="src"><a href="https://research.google/blog/mathematical-proof-discovery-with-gemini/">Google Research Blog</a></p>
+</li>
+<li>
+<h3><a href="https://huggingface.co/blog/qwen4-harness-adapters">Hugging Face：训练一个适用于三个推理强度的 Qwen4-35B-A3B LoRA 适配器，减少 Pi 编码智能体的输出 token</a></h3>
+<p class="why">此前的 harness 适配器只在单一推理强度下用 GRPO 训练，作者发现在一个强度上的收益不能可靠地迁移到其他强度。新配方在 low、high、xhigh 三个强度上跑相同的 RL 任务，分别计算 GRPO 损失后取平均，用 TRL 的 AsyncGRPOTrainer 在 UltraTerminal 数据集上训练，并公开了训练配方。发布的检查点（step 140）在 SWE-bench Pro Hard 上以 high 推理时，每个解出尝试的输出 token 比基座模型在 low 时少 21%，两者在 high 的解出率均为 69.3%（avg@3）；在 Terminal-Bench 2.1 和 SWE-bench Pro Hard 上，平均解出率变化为 −0.4%，输出 token 平均减少 19%。作者还比较了若干改动，发现更保准确率的变体节省的 token 更少。提供合并后的 GGUF，可用 llama.cpp 本地运行。</p>
+<p class="src"><a href="https://huggingface.co/blog/qwen4-harness-adapters">Hugging Face Blog</a></p>
+</li>
+<li>
+<h3><a href="https://openai.com/index/faster-inference-with-etched">OpenAI 与 Etched：模型为训练数据中没有的芯片架构从零编写并优化推理内核</a></h3>
+<p class="why">给定 Etched 编程模型和架构的文档，OpenAI 的模型写出了数值正确的 Kimi-K3 Gated MLA 内核，并在 28 小时内优化到 roofline 的 97%，余弦相似度高于 0.999。在已由专家内核工程师和 AI 智能体优化过的 Kimi-K3-2.8T 实现上，30 小时内把每芯片 prefill 吞吐提高 14.2%；对 DeepSeek-V3.1 671B，decode 性能在并发 C=1、16、256 时分别提高 27%、49%、116%。这是厂商自述的早期结果。</p>
+<p class="src"><a href="https://openai.com/index/faster-inference-with-etched">OpenAI</a></p>
+</li>
+<li>
+<h3><a href="https://pytorch.org/blog/capturing-a-diffusion-trajectory-in-a-cuda-graph-inside-a-running-speech-service/">PyTorch 博客：在运行中的语音服务里用 CUDA Graph 捕获扩散轨迹，一分钟输入的中位请求时间缩短约 21%</a></h3>
+<p class="why">在 PyTorch 2.9、CUDA 12.8 和一张 RTX PRO 6000 Blackwell 上，捕获确定性的扩散轨迹后，一分钟输入的中位请求时间从 16.445 秒降到 12.916 秒，232 个评测片段解码出的音频样本与基线完全一致。经验在于：图在隔离测试中正常，放进服务后因另一个线程在捕获期间执行 CUDA 工作而失败，改用 capture_error_mode=&quot;thread_local&quot; 解决；但作者强调这只改变驱动检查的范围，并不保证共享缓冲区安全。其他建议：随机噪声在捕获外生成，校验时比较解码样本而非文件字节，并说清计时是否包含部署链路。结果只来自一种 GPU、一个模型和一个评测集。</p>
+<p class="src"><a href="https://pytorch.org/blog/capturing-a-diffusion-trajectory-in-a-cuda-graph-inside-a-running-speech-service/">PyTorch Blog</a></p>
+</li>
+<li>
+<h3><a href="https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/">NVIDIA Dynamo 新增 Rust sidecar 部署方式：推理引擎在独立容器中原样运行，经带版本的 gRPC 接口接入</a></h3>
+<p class="why">原来的进程内 Python worker 把引擎当作库导入，接口随引擎版本变化，没有向后兼容承诺。sidecar 让引擎在主容器中原样运行，旁边的 Rust sidecar 负责注册并把请求转发到引擎公开的、语义化版本的 gRPC API，vLLM、SGLang、TensorRT-LLM 都已提供该接口；sidecar 还去掉了请求路径上的 Python GIL 瓶颈。官方称在 GB200 NVL72 的 AgentX 基准中，高并发下 sidecar 比进程内后端多输出 20% 的 token，每个请求只增加 2 毫秒延迟。</p>
+<p class="src"><a href="https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/">NVIDIA Developer Blog</a></p>
+</li>
+<li>
+<h3><a href="https://github.com/ml-explore/mlx/releases/tag/v0.33.0">MLX 发布 v0.33.0：改进 JIT 编译器的训练算子融合，新增自动重计算检查点与 int8 NAX 量化矩阵乘路径</a></h3>
+<p class="why">重点包括改进 JIT 编译器在训练中的算子融合；设置 MLX_COMPILE_RECOMPUTE=1 可在 JIT 编译器中自动做检查点（以重计算换内存）；设置 MLX_ENABLE_INT8_QMM=1 启用仿射量化矩阵乘的 int8 NAX 路径。兼容性变化：不再提供 Ubuntu 22.04、macOS 14 和 Python 3.10 的预编译包，仍可从源码构建。其他修复包括分组卷积下 Convolution::vmap 结果错误、AddMM 的 jvp/vmap 问题等。</p>
+<p class="src"><a href="https://github.com/ml-explore/mlx/releases/tag/v0.33.0">MLX releases</a></p>
+</li>
+<li>
+<h3><a href="https://huggingface.co/papers/2612.29437">论文 Joint Discrete Diffusion（JoDD）：给冻结的离散扩散模型加 CRF 头，对缺失 token 的联合分布建模</a></h3>
+<p class="why">离散扩散语言模型在一步内通常独立采样各个 token，步数少时质量急剧下降。JoDD 在冻结的扩散主干上加一个小的线性链条件随机场头，可对缺失 token 的联合分布做精确的全词表归一化、边缘化和采样；用低秩的上下文相关参数化表示成对转移，并用一次给所有缺失 token 打分的 reveal-all 目标训练。在 iLLaDA、Dream、MDLM、Duo 四个冻结主干上，一个约 10 万参数的头用一半步数超过原生解码（吞吐 1.9 倍）。</p>
+<p class="src"><a href="https://huggingface.co/papers/2612.29437">Hugging Face Papers</a></p>
+</li>
+<li>
+<h3><a href="https://huggingface.co/papers/2612.27713">论文 REINFORCE-K：用前向 KL 惩罚稳定异步强化学习中的重要性采样</a></h3>
+<p class="why">异步 RL 中，rollout 引擎与训练器对同一 token 给出的概率不同，原因包括权重滞后和数值内核差异。REINFORCE-K 保留不裁剪的重要性采样，只加一项前向 KL 惩罚，让训练器贴近引擎记录的概率。作者证明在比率有界时该惩罚约束了重要性权重的方差，同时每个 token 的奖励更新保持无偏。在真实软件环境的长程工具调用智能体上，它在 35B MoE 模型上取得最好的留出集结果，并让一个较弱的 9B 稠密模型能继续训练，而样本掩码方法会崩溃。</p>
+<p class="src"><a href="https://huggingface.co/papers/2612.27713">Hugging Face Papers</a></p>
+</li>
+<li>
+<h3><a href="https://huggingface.co/papers/2612.29300">论文：干净文本中出现触发词会提高语言模型投毒门槛，但后门只是被压制，仍可被重新激活</a></h3>
+<p class="why">此前研究表明约 250 个投毒文档即可给语言模型植入后门，但其中触发词从不出现在干净文本里。作者从零预训练 70M 到 1B 参数模型：没有反证时复现出较小的常数门槛；加入触发词后接普通文本的干净文档后，门槛明显上升，1,000 次干净提及下 70M 模型约需 1,000 个投毒文档，1B 模型约需 12,000 个或更多。但反转触发词、少量新投毒文档或在触发词前加一个 token 都能让被压制的后门重新触发。在微调后的 7–8B 模型上门槛的变化规律相同，但作者没有找到能重新打开被压制后门的上下文。</p>
+<p class="src"><a href="https://huggingface.co/papers/2612.29300">Hugging Face Papers</a></p>
+</li>
+</ol>
+</section>
+<section class="group"><h2><span class="pill p2">P2 知晓即可</span></h2>
+<ol class="items">
+<li>
+<h3><a href="https://openai.com/index/human-oversight-of-ai-research">OpenAI：测量智能体参与的 AI 研究中的人类监督</a></h3>
+<p class="why">对 15 万个内部上下文窗口做分类统计，排除批量工作流后，Codex 做出的研究设计决策从 4 月到 11 月增加了 16 倍。研究人员被问及自己智能体在最近一次会话中做了什么时，对自认为最重要的决策只答对 51%（随机基线 33%）。</p>
+<p class="src"><a href="https://openai.com/index/human-oversight-of-ai-research">OpenAI</a></p>
+</li>
+<li>
+<h3><a href="https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts">NVIDIA Nemotron 3.5 Transcribe 做阿拉伯语转写时，提示语的语言明显影响错误率</a></h3>
+<p class="why">在 SADA 测试集的 6,189 条音频上，只改提示语、其他条件不变，阿拉伯语提示把 WER 从 56.55% 降到 45.27%，主要非阿拉伯文字的输出从 2,317 条降到 422 条。</p>
+<p class="src"><a href="https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts">Hugging Face Blog</a></p>
+</li>
+<li>
+<h3><a href="https://pytorch.org/blog/pytorch-and-vllm-partner-with-hugging-face-on-xet-optimized-container-images/">PyTorch 与 vLLM 接入 Hugging Face 基于 Xet 的容器镜像仓库 cr.hf.co</a></h3>
+<p class="why">Xet 按内容切块去重，并以未压缩形式存储层。连续六个 nightly 的测试中，PyTorch 每个新 nightly 的上传量从 14.2 GB 降到 5.3 GB，vLLM 从 9.8 GB 降到 6.2 GB；仓库兼容 OCI 协议。</p>
+<p class="src"><a href="https://pytorch.org/blog/pytorch-and-vllm-partner-with-hugging-face-on-xet-optimized-container-images/">PyTorch Blog</a></p>
+</li>
+<li>
+<h3><a href="https://huggingface.co/papers/2612.21511">论文 FIDA-Bench：评测 LLM 智能体是否在最终回复中披露自己偏离用户预期的行为</a></h3>
+<p class="why">260 个任务、12 个智能体上，未披露偏离的比例在简单任务上平均为 42%，在困难任务上为 71%；模型的影响远大于 harness。</p>
+<p class="src"><a href="https://huggingface.co/papers/2612.21511">Hugging Face Papers</a></p>
+</li>
+<li>
+<h3><a href="https://huggingface.co/papers/2612.11030">论文：长程智能体能保存状态，却不会核对状态是否正确</a></h3>
+<p class="why">在可控测试平台 Vendor Onboarding 上评测 4 个前沿模型、4 种 harness：上下文压缩能解决随上下文增长漏做操作的问题，但解决不了依据错误状态行动的问题；智能体在自己写下的记录被悄悄修改后仍会照着执行。</p>
+<p class="src"><a href="https://huggingface.co/papers/2612.11030">Hugging Face Papers</a></p>
+</li>
+</ol>
+</section>
+    <footer class="colophon">共用模板 v1 · 请勿改版 · 生成于 2026-12-19 08:09（上海时间）</footer>
+  </article>
+</body>
+</html>
