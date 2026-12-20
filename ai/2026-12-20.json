@@ -1,0 +1,42 @@
+{
+  "briefing_name": "AI早报",
+  "date": "2026-12-20",
+  "window": "2026-12-19 08:00 – 2026-12-20 08:00（上海时间）",
+  "lede": "过去 24 小时没有新的重要模型或 API 发布，值得留意的是 Ollama v0.40.25 在 MLX 运行时加入了 Mistral 5（NemoChonk）的本地支持。补入方面，最值得看的是此前漏报的 Google DeepMind 新模型 Gemini Helium：面向高并发、低成本场景，已在 Gemini API 和 Google AI Studio 上线；另外补入 OpenAI 关于 ChatGPT Intelligent UI 响应格式、服务端编译器和客户端运行时的工程说明。",
+  "empty": false,
+  "sections": [
+    {
+      "level": "P0",
+      "items": [
+        {
+          "title": "补入：Google DeepMind 发布 Gemini Helium，面向高并发与低成本场景的新模型，Gemini API 与 Google AI Studio 已可用",
+          "why": "补入（原发布于 2026-12-18；DeepMind 博客 RSS 中该条目的时间戳为 2026-12-08，但官方页面标注 Dec 18, 2026，blog.google 同步发布的 RSS 时间为 2026-12-18 16:00 UTC，即上海时间 12 月 19 日 00:00，此前各期均未收录）。Helium 面向高频工作负载、并行子智能体和复杂的日常任务，官方将其定位为比 Gemini Hydrogen 延迟更低、成本更低且表现更强的模型。官方称在默认思考档位下，它与 Hydrogen 的最高智能得分持平，输出 token 少 40% 以上；内部实时编码测试中，中等思考档位的估算成本降低 20% 到 30%，xhigh 档位完成编码轮次最多快一倍。价格为每百万输入 token 1.50 美元、每百万输出 token 7.50 美元，上下文窗口 100 万 token。官方给出的评测包括：Artificial Analysis Intelligence Index v5.1 在 xhigh 档位得分 55（Hydrogen 为 50）；Code Arena: WebDev 比 Hydrogen 高 56 分（1,755 对 1,699）；Zapier AutomationBench v1.5 得分 52.0%；GraphWalks（256k–1M token）为 86.8%，Hydrogen 为 58.5%；Agents' Last Exam 为 74.3%，Hydrogen 为 67.3%。在编码行为上，官方称与 Hydrogen 相比，它在内部评测中把未请求的操作减少一半以上，实时编码测试中重复读取文件减少 54%，开发者取消或回退其修改的比例减少 40%。它也适合作为并行子智能体，由 Gemini Neon 这类更大的模型负责规划和协调。已在 Gemini API、Google AI Studio、Google Antigravity、Gemini app 等上线。",
+          "url": "https://deepmind.google/blog/introducing-gemini-helium/",
+          "source": "Google DeepMind Blog"
+        }
+      ]
+    },
+    {
+      "level": "P1",
+      "items": [
+        {
+          "title": "补入：OpenAI 介绍 ChatGPT Intelligent UI 的实现：类 MDX 的响应格式、服务端编译器、沙箱化的客户端运行时与平台原生渲染器",
+          "why": "补入（原发布于 2026-12-18）。OpenAI 说明为什么放弃把内联 HTML 或预制答案卡片作为默认格式：HTML 生成慢、token 多，移动端 WebView 有性能问题；预制卡片难以覆盖用户请求的多样性。新的响应格式以 Markdown、JSX 和 JavaScript 为基础，类似 MDX，但使用 OpenAI 自有的组件库；组件默认样式承担大部分排版，减少模型需要决定的细节和 token。为保证流式输出，系统会自动闭合尚未写完的 JSX 标签和 Markdown；模型可以在控件出现前写出该控件所需的最少 JavaScript，使用户能在其余内容仍在生成时交互。渲染链路新增三部分：服务端编译器在 token 到达时把响应编译成 JavaScript 程序，并可提前启动图片检索等异步工作；客户端运行时在隔离沙箱中执行模型生成的代码，维护答案的局部状态，并用自定义 reconciler 计算界面差异；平台原生渲染器把结果画到各端。模型生成的代码只能通过受限 API 执行动作。",
+          "url": "https://openai.com/index/how-we-built-intelligent-ui",
+          "source": "OpenAI"
+        }
+      ]
+    },
+    {
+      "level": "P2",
+      "items": [
+        {
+          "title": "Ollama 发布 v0.40.25：MLX 运行时支持 Mistral 5（NemoChonk），并调整推测解码的草稿时机",
+          "why": "新增 Mistral 的 NemoChonk 模型（Nano 95B-A7B、Flash 422B-A24B），可直接导入 Mistral 原生检查点，并把 MTP 头用作自草稿；另有推测解码优化：单独解码的请求会在验证通过前预先起草下一块。",
+          "url": "https://github.com/ollama/ollama/releases/tag/v0.40.25",
+          "source": "Ollama releases"
+        }
+      ]
+    }
+  ]
+}

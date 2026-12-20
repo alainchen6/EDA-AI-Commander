@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI早报 · 2026-12-20</title>
+  <style>
+    :root {
+      --bg: #efebe3;
+      --paper: #fffcf7;
+      --ink: #1b1814;
+      --muted: #6d675c;
+      --line: #e4ddd0;
+      --accent: #9c3b16;
+      --p0: #9c3b16;
+      --p0-bg: #f8ebe4;
+      --p1: #215246;
+      --p1-bg: #e7f0ec;
+      --p2: #5c574e;
+      --p2-bg: #eeebe4;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "Source Han Sans SC", "Noto Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "WenQuanYi Micro Hei", sans-serif;
+      font-size: 16px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    .sheet {
+      max-width: 720px;
+      margin: 32px auto;
+      background: var(--paper);
+      padding: 40px 40px 32px;
+      border-radius: 6px;
+      box-shadow: 0 1px 2px rgba(27, 24, 20, 0.04), 0 12px 32px rgba(27, 24, 20, 0.06);
+    }
+    header.mast {
+      border-bottom: 2px solid var(--ink);
+      padding-bottom: 20px;
+      margin-bottom: 28px;
+    }
+    .kicker {
+      margin: 0 0 8px;
+      font-size: 11px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 600;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      line-height: 1.2;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+    .meta {
+      margin: 0;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .lede {
+      margin: 0 0 32px;
+      font-size: 18px;
+      line-height: 1.7;
+    }
+    section.group { margin: 0 0 32px; }
+    section.group h2 {
+      margin: 0 0 14px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .pill {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 999px;
+      letter-spacing: 0.06em;
+    }
+    .pill.p0 { color: var(--p0); background: var(--p0-bg); }
+    .pill.p1 { color: var(--p1); background: var(--p1-bg); }
+    .pill.p2 { color: var(--p2); background: var(--p2-bg); }
+    ol.items {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    ol.items li {
+      padding: 14px 0;
+      border-top: 1px solid var(--line);
+    }
+    ol.items li:last-child { padding-bottom: 0; }
+    ol.items h3 {
+      margin: 0 0 6px;
+      font-size: 17px;
+      font-weight: 650;
+      line-height: 1.4;
+    }
+    ol.items h3 a {
+      color: var(--ink);
+      text-decoration: none;
+    }
+    ol.items h3 a:hover { color: var(--accent); }
+    .why { margin: 0 0 8px; color: var(--ink); }
+    .src { margin: 0; font-size: 13px; }
+    .src a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
+    .empty {
+      padding: 20px 0 8px;
+      color: var(--muted);
+      font-size: 16px;
+    }
+    .source-updates {
+      margin: 8px 0 28px;
+      padding: 14px 16px;
+      background: #f3efe6;
+      border-left: 3px solid var(--ink);
+      font-size: 14px;
+    }
+    .source-updates .label {
+      display: block;
+      font-size: 11px;
+      letter-spacing: 0.12em;
+      color: var(--muted);
+      margin-bottom: 6px;
+      font-weight: 600;
+    }
+    footer.colophon {
+      border-top: 1px solid var(--line);
+      margin-top: 12px;
+      padding-top: 16px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+    @media (max-width: 640px) {
+      .sheet { margin: 0; padding: 28px 20px 24px; border-radius: 0; box-shadow: none; }
+      h1 { font-size: 24px; }
+      .lede { font-size: 17px; }
+    }
+    @media print {
+      body { background: #fff; }
+      .sheet { margin: 0; padding: 0; box-shadow: none; max-width: none; }
+    }
+  </style>
+</head>
+<body>
+  <article class="sheet">
+    <header class="mast">
+      <p class="kicker">工作日早报</p>
+      <h1>AI早报</h1>
+      <p class="meta">2026年12月20日 星期日 · 2026-12-19 08:00 – 2026-12-20 08:00（上海时间）</p>
+    </header>
+    <p class="lede">过去 24 小时没有新的重要模型或 API 发布，值得留意的是 Ollama v0.40.25 在 MLX 运行时加入了 Mistral 5（NemoChonk）的本地支持。补入方面，最值得看的是此前漏报的 Google DeepMind 新模型 Gemini Helium：面向高并发、低成本场景，已在 Gemini API 和 Google AI Studio 上线；另外补入 OpenAI 关于 ChatGPT Intelligent UI 响应格式、服务端编译器和客户端运行时的工程说明。</p>
+<section class="group"><h2><span class="pill p0">P0 必读</span></h2>
+<ol class="items">
+<li>
+<h3><a href="https://deepmind.google/blog/introducing-gemini-helium/">补入：Google DeepMind 发布 Gemini Helium，面向高并发与低成本场景的新模型，Gemini API 与 Google AI Studio 已可用</a></h3>
+<p class="why">补入（原发布于 2026-12-18；DeepMind 博客 RSS 中该条目的时间戳为 2026-12-08，但官方页面标注 Dec 18, 2026，blog.google 同步发布的 RSS 时间为 2026-12-18 16:00 UTC，即上海时间 12 月 19 日 00:00，此前各期均未收录）。Helium 面向高频工作负载、并行子智能体和复杂的日常任务，官方将其定位为比 Gemini Hydrogen 延迟更低、成本更低且表现更强的模型。官方称在默认思考档位下，它与 Hydrogen 的最高智能得分持平，输出 token 少 40% 以上；内部实时编码测试中，中等思考档位的估算成本降低 20% 到 30%，xhigh 档位完成编码轮次最多快一倍。价格为每百万输入 token 1.50 美元、每百万输出 token 7.50 美元，上下文窗口 100 万 token。官方给出的评测包括：Artificial Analysis Intelligence Index v5.1 在 xhigh 档位得分 55（Hydrogen 为 50）；Code Arena: WebDev 比 Hydrogen 高 56 分（1,755 对 1,699）；Zapier AutomationBench v1.5 得分 52.0%；GraphWalks（256k–1M token）为 86.8%，Hydrogen 为 58.5%；Agents&#x27; Last Exam 为 74.3%，Hydrogen 为 67.3%。在编码行为上，官方称与 Hydrogen 相比，它在内部评测中把未请求的操作减少一半以上，实时编码测试中重复读取文件减少 54%，开发者取消或回退其修改的比例减少 40%。它也适合作为并行子智能体，由 Gemini Neon 这类更大的模型负责规划和协调。已在 Gemini API、Google AI Studio、Google Antigravity、Gemini app 等上线。</p>
+<p class="src"><a href="https://deepmind.google/blog/introducing-gemini-helium/">Google DeepMind Blog</a></p>
+</li>
+</ol>
+</section>
+<section class="group"><h2><span class="pill p1">P1 建议看</span></h2>
+<ol class="items">
+<li>
+<h3><a href="https://openai.com/index/how-we-built-intelligent-ui">补入：OpenAI 介绍 ChatGPT Intelligent UI 的实现：类 MDX 的响应格式、服务端编译器、沙箱化的客户端运行时与平台原生渲染器</a></h3>
+<p class="why">补入（原发布于 2026-12-18）。OpenAI 说明为什么放弃把内联 HTML 或预制答案卡片作为默认格式：HTML 生成慢、token 多，移动端 WebView 有性能问题；预制卡片难以覆盖用户请求的多样性。新的响应格式以 Markdown、JSX 和 JavaScript 为基础，类似 MDX，但使用 OpenAI 自有的组件库；组件默认样式承担大部分排版，减少模型需要决定的细节和 token。为保证流式输出，系统会自动闭合尚未写完的 JSX 标签和 Markdown；模型可以在控件出现前写出该控件所需的最少 JavaScript，使用户能在其余内容仍在生成时交互。渲染链路新增三部分：服务端编译器在 token 到达时把响应编译成 JavaScript 程序，并可提前启动图片检索等异步工作；客户端运行时在隔离沙箱中执行模型生成的代码，维护答案的局部状态，并用自定义 reconciler 计算界面差异；平台原生渲染器把结果画到各端。模型生成的代码只能通过受限 API 执行动作。</p>
+<p class="src"><a href="https://openai.com/index/how-we-built-intelligent-ui">OpenAI</a></p>
+</li>
+</ol>
+</section>
+<section class="group"><h2><span class="pill p2">P2 知晓即可</span></h2>
+<ol class="items">
+<li>
+<h3><a href="https://github.com/ollama/ollama/releases/tag/v0.40.25">Ollama 发布 v0.40.25：MLX 运行时支持 Mistral 5（NemoChonk），并调整推测解码的草稿时机</a></h3>
+<p class="why">新增 Mistral 的 NemoChonk 模型（Nano 95B-A7B、Flash 422B-A24B），可直接导入 Mistral 原生检查点，并把 MTP 头用作自草稿；另有推测解码优化：单独解码的请求会在验证通过前预先起草下一块。</p>
+<p class="src"><a href="https://github.com/ollama/ollama/releases/tag/v0.40.25">Ollama releases</a></p>
+</li>
+</ol>
+</section>
+    <footer class="colophon">共用模板 v1 · 请勿改版 · 生成于 2026-12-20 08:09（上海时间）</footer>
+  </article>
+</body>
+</html>
