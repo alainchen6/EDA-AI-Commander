@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI早报 · 2026-12-21</title>
+  <style>
+    :root {
+      --bg: #efebe3;
+      --paper: #fffcf7;
+      --ink: #1b1814;
+      --muted: #6d675c;
+      --line: #e4ddd0;
+      --accent: #9c3b16;
+      --p0: #9c3b16;
+      --p0-bg: #f8ebe4;
+      --p1: #215246;
+      --p1-bg: #e7f0ec;
+      --p2: #5c574e;
+      --p2-bg: #eeebe4;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "Source Han Sans SC", "Noto Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "WenQuanYi Micro Hei", sans-serif;
+      font-size: 16px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    .sheet {
+      max-width: 720px;
+      margin: 32px auto;
+      background: var(--paper);
+      padding: 40px 40px 32px;
+      border-radius: 6px;
+      box-shadow: 0 1px 2px rgba(27, 24, 20, 0.04), 0 12px 32px rgba(27, 24, 20, 0.06);
+    }
+    header.mast {
+      border-bottom: 2px solid var(--ink);
+      padding-bottom: 20px;
+      margin-bottom: 28px;
+    }
+    .kicker {
+      margin: 0 0 8px;
+      font-size: 11px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 600;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      line-height: 1.2;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+    .meta {
+      margin: 0;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .lede {
+      margin: 0 0 32px;
+      font-size: 18px;
+      line-height: 1.7;
+    }
+    section.group { margin: 0 0 32px; }
+    section.group h2 {
+      margin: 0 0 14px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .pill {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 999px;
+      letter-spacing: 0.06em;
+    }
+    .pill.p0 { color: var(--p0); background: var(--p0-bg); }
+    .pill.p1 { color: var(--p1); background: var(--p1-bg); }
+    .pill.p2 { color: var(--p2); background: var(--p2-bg); }
+    ol.items {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    ol.items li {
+      padding: 14px 0;
+      border-top: 1px solid var(--line);
+    }
+    ol.items li:last-child { padding-bottom: 0; }
+    ol.items h3 {
+      margin: 0 0 6px;
+      font-size: 17px;
+      font-weight: 650;
+      line-height: 1.4;
+    }
+    ol.items h3 a {
+      color: var(--ink);
+      text-decoration: none;
+    }
+    ol.items h3 a:hover { color: var(--accent); }
+    .why { margin: 0 0 8px; color: var(--ink); }
+    .src { margin: 0; font-size: 13px; }
+    .src a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
+    .empty {
+      padding: 20px 0 8px;
+      color: var(--muted);
+      font-size: 16px;
+    }
+    .source-updates {
+      margin: 8px 0 28px;
+      padding: 14px 16px;
+      background: #f3efe6;
+      border-left: 3px solid var(--ink);
+      font-size: 14px;
+    }
+    .source-updates .label {
+      display: block;
+      font-size: 11px;
+      letter-spacing: 0.12em;
+      color: var(--muted);
+      margin-bottom: 6px;
+      font-weight: 600;
+    }
+    footer.colophon {
+      border-top: 1px solid var(--line);
+      margin-top: 12px;
+      padding-top: 16px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+    @media (max-width: 640px) {
+      .sheet { margin: 0; padding: 28px 20px 24px; border-radius: 0; box-shadow: none; }
+      h1 { font-size: 24px; }
+      .lede { font-size: 17px; }
+    }
+    @media print {
+      body { background: #fff; }
+      .sheet { margin: 0; padding: 0; box-shadow: none; max-width: none; }
+    }
+  </style>
+</head>
+<body>
+  <article class="sheet">
+    <header class="mast">
+      <p class="kicker">工作日早报</p>
+      <h1>AI早报</h1>
+      <p class="meta">2026年12月21日 星期一 · 2026-12-20 08:00 – 2026-12-21 08:00（上海时间）</p>
+    </header>
+    <p class="lede">过去 24 小时没有值得读的新模型、API 或重要开源发布：窗口内只有一篇数据中心市场实地报道和一页第三方推理托管的价格宣传。补入方面，可以看 Hugging Face 把长程智能体评测整套放到 Hub 上运行的做法，同一模型换一个 harness，分数差距可以很大；另补入 NVIDIA 开源的 Auto-Ontology，以及 HarnessKG 用进化搜索优化外部记忆的论文。</p>
+<section class="group"><h2><span class="pill p2">P2 知晓即可</span></h2>
+<ol class="items">
+<li>
+<h3><a href="https://huggingface.co/blog/agent-evals-on-the-hub">补入：Hugging Face 在 Hub 上完整跑通长程智能体评测：任务沙箱、模型调用和轨迹都在 Hub 基础设施上完成</a></h3>
+<p class="why">补入（原发布于 2026-11-28）。Hugging Face 用 Harbor 框架，在 HF Jobs 沙箱里评测六个开放模型在 Google Physical-Engineering&#x27;s Last Exam（PLE，29 个任务、每题 3 次）上的表现，模型经 Inference Providers 调用，每次试验的轨迹写入私有数据集。做法包括按阶段切换网络规则：用 Landlock 禁止出站 TCP，需要白名单时再经 CONNECT 代理只放行指定主机；单阶段 Dockerfile 在沙箱内重放。结果显示 harness 会明显改变排名：同一模型、同一裁判下，GLM-5.3-Flash 用 terminus-2 得 0.273，用 Codex 得 0.152；两个 Inkling 模型则是 Codex 更高。terminus-2 没有图像输入且限制 150 轮，Codex 能看图且不限轮次，两者条件并不相同。六个模型中 Hy4 用 terminus-2 最高，为 0.349。一次完整运行大约 7 到 220 美元。</p>
+<p class="src"><a href="https://huggingface.co/blog/agent-evals-on-the-hub">Hugging Face Blog</a></p>
+</li>
+<li>
+<h3><a href="https://developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology/">补入：NVIDIA 开源 Auto-Ontology：从数据库元数据生成业务本体，经 MCP 或 REST 提供给分析智能体</a></h3>
+<p class="why">补入（原发布于 2026-12-18）。Auto-Ontology 属于 NVIDIA Agent Knowledge Foundation，提供四个可单独采用的开放工具包：Build 从数据库元数据起草本体供专家审阅，Answer 经 MCP 或 REST 把定义交给智能体，Evaluate 对照只用 schema 的基线检查定义是否提高回答准确率，Exchange 用 Apache Ossie 的 YAML 在平台之间交换定义。官方称在 BIRD-Interact 上，Auto-Ontology 搭配 Claude Opus 5.5 以 24.9% 成功率排第二；在 BEAVER 上以 14.1% 执行准确率排第一。代码在 GitHub 的 NVIDIA/auto-ontology。</p>
+<p class="src"><a href="https://developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology/">NVIDIA Developer Blog</a></p>
+</li>
+<li>
+<h3><a href="https://arxiv.org/abs/2612.19018">补入：论文 HarnessKG：用进化循环改写知识超图形式的外部记忆，只保留经验证确实提升效果的改动</a></h3>
+<p class="why">补入（候选发布于 2026-12-15；arXiv 于 2026-12-11 提交，扩展版被 AAAI-27 接收）。方法不改模型权重，而是把外部记忆组织成知识超图，反复修改记忆候选，由模型自己在验证数据上评估，只有有证据表明改动提升表现时才保留。作者称在医学、化学和法律基准上，它高于不带记忆的冻结模型提示，在所比较的检索方法中各基准准确率最高，在同一协议下的 harness 优化方法中平均准确率最高；选出的超图原样迁移到另一个冻结模型，也能提高其平均准确率。</p>
+<p class="src"><a href="https://arxiv.org/abs/2612.19018">arXiv</a></p>
+</li>
+</ol>
+</section>
+    <footer class="colophon">共用模板 v1 · 请勿改版 · 生成于 2026-12-21 08:12（上海时间）</footer>
+  </article>
+</body>
+</html>

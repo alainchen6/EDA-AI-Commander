@@ -1,0 +1,32 @@
+{
+  "briefing_name": "AI早报",
+  "date": "2026-12-21",
+  "window": "2026-12-20 08:00 – 2026-12-21 08:00（上海时间）",
+  "lede": "过去 24 小时没有值得读的新模型、API 或重要开源发布：窗口内只有一篇数据中心市场实地报道和一页第三方推理托管的价格宣传。补入方面，可以看 Hugging Face 把长程智能体评测整套放到 Hub 上运行的做法，同一模型换一个 harness，分数差距可以很大；另补入 NVIDIA 开源的 Auto-Ontology，以及 HarnessKG 用进化搜索优化外部记忆的论文。",
+  "empty": false,
+  "sections": [
+    {
+      "level": "P2",
+      "items": [
+        {
+          "title": "补入：Hugging Face 在 Hub 上完整跑通长程智能体评测：任务沙箱、模型调用和轨迹都在 Hub 基础设施上完成",
+          "why": "补入（原发布于 2026-11-28）。Hugging Face 用 Harbor 框架，在 HF Jobs 沙箱里评测六个开放模型在 Google Physical-Engineering's Last Exam（PLE，29 个任务、每题 3 次）上的表现，模型经 Inference Providers 调用，每次试验的轨迹写入私有数据集。做法包括按阶段切换网络规则：用 Landlock 禁止出站 TCP，需要白名单时再经 CONNECT 代理只放行指定主机；单阶段 Dockerfile 在沙箱内重放。结果显示 harness 会明显改变排名：同一模型、同一裁判下，GLM-5.3-Flash 用 terminus-2 得 0.273，用 Codex 得 0.152；两个 Inkling 模型则是 Codex 更高。terminus-2 没有图像输入且限制 150 轮，Codex 能看图且不限轮次，两者条件并不相同。六个模型中 Hy4 用 terminus-2 最高，为 0.349。一次完整运行大约 7 到 220 美元。",
+          "url": "https://huggingface.co/blog/agent-evals-on-the-hub",
+          "source": "Hugging Face Blog"
+        },
+        {
+          "title": "补入：NVIDIA 开源 Auto-Ontology：从数据库元数据生成业务本体，经 MCP 或 REST 提供给分析智能体",
+          "why": "补入（原发布于 2026-12-18）。Auto-Ontology 属于 NVIDIA Agent Knowledge Foundation，提供四个可单独采用的开放工具包：Build 从数据库元数据起草本体供专家审阅，Answer 经 MCP 或 REST 把定义交给智能体，Evaluate 对照只用 schema 的基线检查定义是否提高回答准确率，Exchange 用 Apache Ossie 的 YAML 在平台之间交换定义。官方称在 BIRD-Interact 上，Auto-Ontology 搭配 Claude Opus 5.5 以 24.9% 成功率排第二；在 BEAVER 上以 14.1% 执行准确率排第一。代码在 GitHub 的 NVIDIA/auto-ontology。",
+          "url": "https://developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology/",
+          "source": "NVIDIA Developer Blog"
+        },
+        {
+          "title": "补入：论文 HarnessKG：用进化循环改写知识超图形式的外部记忆，只保留经验证确实提升效果的改动",
+          "why": "补入（候选发布于 2026-12-15；arXiv 于 2026-12-11 提交，扩展版被 AAAI-27 接收）。方法不改模型权重，而是把外部记忆组织成知识超图，反复修改记忆候选，由模型自己在验证数据上评估，只有有证据表明改动提升表现时才保留。作者称在医学、化学和法律基准上，它高于不带记忆的冻结模型提示，在所比较的检索方法中各基准准确率最高，在同一协议下的 harness 优化方法中平均准确率最高；选出的超图原样迁移到另一个冻结模型，也能提高其平均准确率。",
+          "url": "https://arxiv.org/abs/2612.19018",
+          "source": "arXiv"
+        }
+      ]
+    }
+  ]
+}
