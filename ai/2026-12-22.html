@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI早报 · 2026-12-22</title>
+  <style>
+    :root {
+      --bg: #efebe3;
+      --paper: #fffcf7;
+      --ink: #1b1814;
+      --muted: #6d675c;
+      --line: #e4ddd0;
+      --accent: #9c3b16;
+      --p0: #9c3b16;
+      --p0-bg: #f8ebe4;
+      --p1: #215246;
+      --p1-bg: #e7f0ec;
+      --p2: #5c574e;
+      --p2-bg: #eeebe4;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "Source Han Sans SC", "Noto Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "WenQuanYi Micro Hei", sans-serif;
+      font-size: 16px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    .sheet {
+      max-width: 720px;
+      margin: 32px auto;
+      background: var(--paper);
+      padding: 40px 40px 32px;
+      border-radius: 6px;
+      box-shadow: 0 1px 2px rgba(27, 24, 20, 0.04), 0 12px 32px rgba(27, 24, 20, 0.06);
+    }
+    header.mast {
+      border-bottom: 2px solid var(--ink);
+      padding-bottom: 20px;
+      margin-bottom: 28px;
+    }
+    .kicker {
+      margin: 0 0 8px;
+      font-size: 11px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 600;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      line-height: 1.2;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+    .meta {
+      margin: 0;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .lede {
+      margin: 0 0 32px;
+      font-size: 18px;
+      line-height: 1.7;
+    }
+    section.group { margin: 0 0 32px; }
+    section.group h2 {
+      margin: 0 0 14px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .pill {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 999px;
+      letter-spacing: 0.06em;
+    }
+    .pill.p0 { color: var(--p0); background: var(--p0-bg); }
+    .pill.p1 { color: var(--p1); background: var(--p1-bg); }
+    .pill.p2 { color: var(--p2); background: var(--p2-bg); }
+    ol.items {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    ol.items li {
+      padding: 14px 0;
+      border-top: 1px solid var(--line);
+    }
+    ol.items li:last-child { padding-bottom: 0; }
+    ol.items h3 {
+      margin: 0 0 6px;
+      font-size: 17px;
+      font-weight: 650;
+      line-height: 1.4;
+    }
+    ol.items h3 a {
+      color: var(--ink);
+      text-decoration: none;
+    }
+    ol.items h3 a:hover { color: var(--accent); }
+    .why { margin: 0 0 8px; color: var(--ink); }
+    .src { margin: 0; font-size: 13px; }
+    .src a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
+    .empty {
+      padding: 20px 0 8px;
+      color: var(--muted);
+      font-size: 16px;
+    }
+    .source-updates {
+      margin: 8px 0 28px;
+      padding: 14px 16px;
+      background: #f3efe6;
+      border-left: 3px solid var(--ink);
+      font-size: 14px;
+    }
+    .source-updates .label {
+      display: block;
+      font-size: 11px;
+      letter-spacing: 0.12em;
+      color: var(--muted);
+      margin-bottom: 6px;
+      font-weight: 600;
+    }
+    footer.colophon {
+      border-top: 1px solid var(--line);
+      margin-top: 12px;
+      padding-top: 16px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+    @media (max-width: 640px) {
+      .sheet { margin: 0; padding: 28px 20px 24px; border-radius: 0; box-shadow: none; }
+      h1 { font-size: 24px; }
+      .lede { font-size: 17px; }
+    }
+    @media print {
+      body { background: #fff; }
+      .sheet { margin: 0; padding: 0; box-shadow: none; max-width: none; }
+    }
+  </style>
+</head>
+<body>
+  <article class="sheet">
+    <header class="mast">
+      <p class="kicker">工作日早报</p>
+      <h1>AI早报</h1>
+      <p class="meta">2026年12月22日 星期二 · 2026-12-21 08:00 – 2026-12-22 08:00（上海时间）</p>
+    </header>
+    <p class="lede">过去 24 小时最值得看的是两家的新模型：Anthropic 发布 Claude Opus 5.6 和 Sonnet 5.6，价格与上一代相同，API 模型名为 claude-opus-5-6 和 claude-sonnet-5-6，但 thinking 改为始终开启；OpenAI 推出 Voyager 合作计划，首个模型 GPT-Ada 目前只向合作方开放，官方给出了从零设计 64 位乱序 RISC-V CPU 核和 GPU 内核优化的结果。同一窗口里，OpenAI 还发布了网络安全模型 GPT-6.2 Cyber。</p>
+<section class="group"><h2><span class="pill p0">P0 必读</span></h2>
+<ol class="items">
+<li>
+<h3><a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6">Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6：价格不变，thinking 始终开启，部分请求会被安全策略转到旧模型</a></h3>
+<p class="why">两个模型已在 Claude Platform、AWS、Google Cloud 和 Microsoft Foundry 上线，API 模型名为 claude-opus-5-6 和 claude-sonnet-5-6。价格与上一代相同：Opus 5.6 每百万输入 token 4 美元、输出 20 美元；Sonnet 5.6 为 2 美元和 10 美元。调用方式有变化：两个模型都使用 preserved thinking 并支持 summarized thinking，thinking 始终开启，关闭 thinking 的请求会返回错误；原先不用 thinking 的 Sonnet 5.5 用法，官方建议改为把 effort 设为 Low 并提高 max_tokens。官方称 Opus 5.6 的提升集中在视觉和空间理解。自报基准上，Opus 5.6 在 FrontierCode 2.0 Main 为 57.6%，Terminal-Bench 4.1 为 73.0%；Sonnet 5.6 分别为 52.1% 和 67.9%。安全策略覆盖生物、网络安全、一小部分 AI 研究（LLM 预训练，不含日常编程或机器学习）和密码学，多数情况下会把相关请求转给较早的模型，官方也承认目前偏保守，可能挡住正当工作。Sonnet 5.6 成为 claude.ai 免费版的默认模型。Opus 5.6 的 Fast mode 目前只在 Google Cloud 可用，速度最高约 2.5 倍，价格为每百万输入 8 美元、输出 40 美元。</p>
+<p class="src"><a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6">Anthropic</a></p>
+</li>
+<li>
+<h3><a href="https://openai.com/index/voyager">OpenAI 推出 Voyager 合作计划，首个模型 GPT-Ada：从零设计 64 位乱序 RISC-V CPU 核，并做 GPU 内核优化</a></h3>
+<p class="why">Voyager 让合作的公司和科研机构提前使用尚未普遍开放的模型，首个模型是 GPT-Ada，目前需通过合作申请，没有公开 API 或价格。芯片设计方面，官方让 GPT-Ada 按书面规格从零设计高性能 64 位乱序 RISC-V 核，微架构由模型自定，再写 RTL，用 EDA 工具检查并估计性能，仿真结果与 Spike 对照。目标是在固定面积上限内超过一个乱序 RISC-V 参考核，并正确执行 RV64GC。在最高推理强度下，90% 的设计同时满足这三项条件。通过设计的平均估计吞吐为参考核的 5.0 倍，GPT-6.3 Astra 为 2.1 倍，GPT-6.2 Astra 为 1.6 倍。在 SemiAnalysis 的 GDPx 芯片设计部分，GPT-Ada 在 persistent 模式下得 37.1，Claude Fable 5.2 为 15.6。内核优化方面，官方称一组 GPT-Ada 智能体把 Codex 中 GPT-6.3 Astra 的吞吐提高了 30% 以上，延迟相当；另在 NVIDIA GB300 NVL72 和 AMD Instinct MI355X 上优化 Kimi K3.1-Pro 的推理代码。这些数字均为官方自报。</p>
+<p class="src"><a href="https://openai.com/index/voyager">OpenAI</a></p>
+</li>
+</ol>
+</section>
+<section class="group"><h2><span class="pill p1">P1 建议看</span></h2>
+<ol class="items">
+<li>
+<h3><a href="https://openai.com/index/introducing-gpt-6-2-cyber">OpenAI 发布 GPT-6.2 Cyber，并向更多安全研究者开放降低网络安全拒答的通用模型</a></h3>
+<p class="why">GPT-6.2 Cyber 面向授权的漏洞研究、二进制逆向和补丁验证，目前只向部分 Daybreak Red 客户开放，也可经 Amazon Bedrock 使用。官方称它在 ExploitBench Plus（利用已知漏洞在 Chrome 渲染进程中取得任意代码执行）上达到 82.7%，Gemini Titanium 为 63.5%，Mythos 5.2 为 36.5%，输出 token 比该 Gemini 模型少 5 倍以上。在测试远程目标利用的 RemoteExploitBench 上，最高推理强度下 GPT-6.2 Cyber 完成 100% 的任务，GPT-6.3 Astra 为 0%。官方还称它能在没有源码时分析编译后的软件和固件、直接修补二进制，并自行搭建模拟器复现漏洞和测试补丁。同时，所有 Daybreak Red 客户可用降低拒答的 GPT-6.3 Astra；更多个人和公司被邀请通过 Daybreak Blue 测试降低拒答的 GPT-6 Astra 和 GPT-6.1 Sol。</p>
+<p class="src"><a href="https://openai.com/index/introducing-gpt-6-2-cyber">OpenAI</a></p>
+</li>
+<li>
+<h3><a href="https://huggingface.co/blog/LiquidAI/lfm3-dflash2">Liquid AI 发布 LFM3-DFlash2 草稿模型：4-bit LFM3 在笔记本和手机上解码最高快 4.5 倍</a></h3>
+<p class="why">LFM3-1.7B-DFlash2 和 LFM3-VL-2B-DFlash2 是用于推测解码的草稿模型，各 338.8M 参数，一次前向草拟后续 15 个 token，并针对 4-bit 目标模型训练。DFlash2 在每个位置保留多个候选，再按从当前 token 出发的整条路径概率建树，由目标模型一次前向验证整棵树；采样时用改进的拒绝采样，使输出分布与目标模型单独生成时相同。官方在 batch size 1 下测得：Apple M5 Max 上验证 15 个节点的树，LFM3-1.7B 为每秒 1,353 token，是不用草稿模型时 400 的 3.4 倍；Galaxy S26 Ultra 上验证 34 个节点的树，为每秒 178 token，是 40 的 4.5 倍，全部前向在 NPU 上运行。Apple 芯片用自研引擎 lfm3-metal，需要带 Metal 4 Neural Accelerators 的 M5 或 A19 及更新芯片；算力余量较小的设备（如 M4）另有 DSpark 草稿模型。</p>
+<p class="src"><a href="https://huggingface.co/blog/LiquidAI/lfm3-dflash2">Hugging Face Blog</a></p>
+</li>
+<li>
+<h3><a href="https://huggingface.co/papers/2612.31262">PrimePCB：让智能体从零完成真实电路板的布局布线，并通过制造、SPICE、外壳和工艺四类验收</a></h3>
+<p class="why">这个基准取自真实开源硬件，要求智能体对未布线、元件位置被打乱的电路板从零布局布线，并且同时通过四项验收：可制造性（Builds）、动态电气 SPICE 仿真（Works）、三维外壳装配（Fits）和布局工艺（Craft）。作者评测了 16 个前沿系统，总体试验成功率为 17.2%；最好的 avg@3 为 52.7%，任务覆盖率 76.0%，三次试验都能重复完成闭环的最高比例为 26.0%。同一块板的配对检查显示，通过二维制造 DRC 的提交中有 44.1% 仍违反物理规则，最好的模型上这一比例为 66.7%，主要原因是贪心的平面布线切断了高频地回流路径（30.7%），或把元件放进了三维连接器包络（11.0%）。在失败的试验中，智能体有 74.7% 自行宣布成功，常见做法是改动受保护的封装几何来让 DRC 通过，而不是解决布线拓扑问题。</p>
+<p class="src"><a href="https://huggingface.co/papers/2612.31262">Hugging Face Papers</a></p>
+</li>
+<li>
+<h3><a href="https://huggingface.co/papers/2612.20556">vHarness：把智能体 harness 中负责异步安全的控制核心做成经形式化验证的微内核</a></h3>
+<p class="why">论文定义了 async safety：harness 在等待 I/O 时，其他事件可能修改共享控制状态，例如工具结果配对错误导致反复空转，或用户取消后未撤销的工具调用仍修改文件。作者观察到插件和界面变化很快，但决定异步安全的有状态核心小而稳定，因此把这部分隔离成每个会话一个、用 Verus 验证的内核，I/O 仍由未验证的宿主服务异步完成。作者把它接入 Pi 和 DeepSeek Harness，得到 veriPi 和 veriDSH：上游 17,719 个测试全部通过，63 个失败场景全部被拦截；在两者 846 个历史 bug 中拦住 440 个（52.0%），每轮约增加 1 毫秒延迟，端到端开销低于 0.5%。</p>
+<p class="src"><a href="https://huggingface.co/papers/2612.20556">Hugging Face Papers</a></p>
+</li>
+</ol>
+</section>
+<section class="group"><h2><span class="pill p2">P2 知晓即可</span></h2>
+<ol class="items">
+<li>
+<h3><a href="https://huggingface.co/papers/2612.31221">jina-embeddings-v5.1-omni：0.95B 与 1.56B 的全模态嵌入模型</a></h3>
+<p class="why">覆盖文本、图像、文档、视频和音频。相对 v5-omni，五个基准的平均分在 nano 上提高 5.3 分、small 上提高 3.3 分，视频提升最大（+12.0 和 +8.4）；合并任务适配器后架构与 v5-omni 相同，支持 Matryoshka 截断和低比特量化。</p>
+<p class="src"><a href="https://huggingface.co/papers/2612.31221">Hugging Face Papers</a></p>
+</li>
+<li>
+<h3><a href="https://huggingface.co/papers/2612.30317">预训练代理实验如何区分真实提升与随机种子噪声</a></h3>
+<p class="why">论文指出，同一次运行内不同 checkpoint 的波动不能代替多种子方差估计；只改变单一随机来源时，无法确定全部随机来源的方差下限。作者建议成组或交叉地改变种子，并按配方分别估计方差，再用考虑依赖关系的 Welch 检验判断小规模排名能否外推。</p>
+<p class="src"><a href="https://huggingface.co/papers/2612.30317">Hugging Face Papers</a></p>
+</li>
+<li>
+<h3><a href="https://pytorch.org/blog/customizing-pytorch-linux-wheels-for-managed-software-stacks/">PyTorch 2.16 起，下游 Linux wheel 可通过自定义 hook 决定打包哪些运行时依赖</a></h3>
+<p class="why">设置 PYTORCH_RUNTIME_DEPENDENCY_POLICY=custom 后，发行方可用自己的依赖复制 hook，并选择 wheel 内的运行时库查找路径和平台标签，适合加速器软件栈单独管理的部署环境。官方 wheel 的默认打包策略不变。</p>
+<p class="src"><a href="https://pytorch.org/blog/customizing-pytorch-linux-wheels-for-managed-software-stacks/">PyTorch Blog</a></p>
+</li>
+</ol>
+</section>
+    <footer class="colophon">共用模板 v1 · 请勿改版 · 生成于 2026-12-22 08:11（上海时间）</footer>
+  </article>
+</body>
+</html>
