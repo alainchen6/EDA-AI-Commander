@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI早报 · 2026-12-23</title>
+  <style>
+    :root {
+      --bg: #efebe3;
+      --paper: #fffcf7;
+      --ink: #1b1814;
+      --muted: #6d675c;
+      --line: #e4ddd0;
+      --accent: #9c3b16;
+      --p0: #9c3b16;
+      --p0-bg: #f8ebe4;
+      --p1: #215246;
+      --p1-bg: #e7f0ec;
+      --p2: #5c574e;
+      --p2-bg: #eeebe4;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "Source Han Sans SC", "Noto Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "WenQuanYi Micro Hei", sans-serif;
+      font-size: 16px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    .sheet {
+      max-width: 720px;
+      margin: 32px auto;
+      background: var(--paper);
+      padding: 40px 40px 32px;
+      border-radius: 6px;
+      box-shadow: 0 1px 2px rgba(27, 24, 20, 0.04), 0 12px 32px rgba(27, 24, 20, 0.06);
+    }
+    header.mast {
+      border-bottom: 2px solid var(--ink);
+      padding-bottom: 20px;
+      margin-bottom: 28px;
+    }
+    .kicker {
+      margin: 0 0 8px;
+      font-size: 11px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 600;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      line-height: 1.2;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+    .meta {
+      margin: 0;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .lede {
+      margin: 0 0 32px;
+      font-size: 18px;
+      line-height: 1.7;
+    }
+    section.group { margin: 0 0 32px; }
+    section.group h2 {
+      margin: 0 0 14px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .pill {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 999px;
+      letter-spacing: 0.06em;
+    }
+    .pill.p0 { color: var(--p0); background: var(--p0-bg); }
+    .pill.p1 { color: var(--p1); background: var(--p1-bg); }
+    .pill.p2 { color: var(--p2); background: var(--p2-bg); }
+    ol.items {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    ol.items li {
+      padding: 14px 0;
+      border-top: 1px solid var(--line);
+    }
+    ol.items li:last-child { padding-bottom: 0; }
+    ol.items h3 {
+      margin: 0 0 6px;
+      font-size: 17px;
+      font-weight: 650;
+      line-height: 1.4;
+    }
+    ol.items h3 a {
+      color: var(--ink);
+      text-decoration: none;
+    }
+    ol.items h3 a:hover { color: var(--accent); }
+    .why { margin: 0 0 8px; color: var(--ink); }
+    .src { margin: 0; font-size: 13px; }
+    .src a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
+    .empty {
+      padding: 20px 0 8px;
+      color: var(--muted);
+      font-size: 16px;
+    }
+    .source-updates {
+      margin: 8px 0 28px;
+      padding: 14px 16px;
+      background: #f3efe6;
+      border-left: 3px solid var(--ink);
+      font-size: 14px;
+    }
+    .source-updates .label {
+      display: block;
+      font-size: 11px;
+      letter-spacing: 0.12em;
+      color: var(--muted);
+      margin-bottom: 6px;
+      font-weight: 600;
+    }
+    footer.colophon {
+      border-top: 1px solid var(--line);
+      margin-top: 12px;
+      padding-top: 16px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+    @media (max-width: 640px) {
+      .sheet { margin: 0; padding: 28px 20px 24px; border-radius: 0; box-shadow: none; }
+      h1 { font-size: 24px; }
+      .lede { font-size: 17px; }
+    }
+    @media print {
+      body { background: #fff; }
+      .sheet { margin: 0; padding: 0; box-shadow: none; max-width: none; }
+    }
+  </style>
+</head>
+<body>
+  <article class="sheet">
+    <header class="mast">
+      <p class="kicker">工作日早报</p>
+      <h1>AI早报</h1>
+      <p class="meta">2026年12月23日 星期三 · 2026-12-22 08:00 – 2026-12-23 08:00（上海时间）</p>
+    </header>
+    <p class="lede">过去 24 小时最值得看的是 Vals AI 对 Claude Opus 5.6 和 Sonnet 5.6 的独立评测：Max 档的成本是 High 的 2.5 到 2.9 倍，综合分却没有提高，模型训练、生物和密码学任务还常被转给旧模型作答。同一窗口里，SGLang 发布 v1.0.1，Google DeepMind 和 OpenAI 分别公开了智能体安全监督与训练安全论证的做法。另外补入 Prime Intellect 在 12 月 18 日开源的 INTELLECT-4。</p>
+<section class="group"><h2><span class="pill p0">P0 必读</span></h2>
+<ol class="items">
+<li>
+<h3><a href="https://www.vals.ai/research/claude-opus-sonnet-5-6-evaluation">Vals AI 评测 Claude Opus 5.6 与 Sonnet 5.6：建议用 High，不要默认开 Max</a></h3>
+<p class="why">在 Vals Index 上，Opus 5.6 从 High 升到 Max，每次测试的成本由 10.98 美元涨到 27.30 美元，Sonnet 5.6 由 6.10 美元涨到 17.87 美元，两者得分都没有提高。主要拖累是限时 5 小时的代码迁移：Opus 在 High 下为 85.7%，Max 下因更多任务超时降到 68.2%。不过 Max 仍可能解决 High 失败的个别难题，Sonnet 在 Terminal-Bench 4.1 上就由 124/198 提高到 136/198。High 档下，Sonnet 的综合分比 Opus 低不到 2 分，成本略高于一半；若只用 Low，则 Opus（69.4%）明显好于 Sonnet（62.6%）。安全策略的影响也有了具体数字：Terminal-Bench 4.1 的 198 次运行中，Opus 5.6 有 26 次被拦截，Opus 5.5 为 8 次，集中在 LLM 训练、生物和密码类任务，通常改由旧模型作答。表中三项 LLM 训练任务，Sonnet 5.6 都没有被拦截。</p>
+<p class="src"><a href="https://www.vals.ai/research/claude-opus-sonnet-5-6-evaluation">Vals AI</a></p>
+</li>
+<li>
+<h3><a href="https://huggingface.co/PrimeIntellect/INTELLECT-4">补入：Prime Intellect 开源 INTELLECT-4，284B MoE 智能体模型，权重与训练栈一并公开</a></h3>
+<p class="why">补入（模型原发布于 2026-12-18，技术报告在过去 24 小时窗口内进入 Hugging Face Daily Papers）。模型总参数 284B、激活 13B，上下文 1M token，仅支持文本，采用 MIT 许可。它由 DeepSeek-V4-Flash-Base 后训练而来，异步强化学习共 1,130 步，在 456 张 B200 上用了 9.5 天；prime-rl、verifiers 和 Prime Agent 也已开源。模型在训练时就与 harness 配合：在持久 Python 内核里写代码调用工具、压缩上下文，并把子任务交给子智能体。官方自报在 14 项智能体基准中有 13 项超过同底座的 DeepSeek-V4-Flash-0731，但并非每项都领先：DeepSWE 1.1 为 58.0，低于 GLM-5.3 Flash 的 63.7 和 Inkling 2 Small 的 72.1。各模型使用的 harness 不同，比较时要留意。自行部署目前需要 vLLM nightly，并指定 intellect4 的 tokenizer 模式和解析器。</p>
+<p class="src"><a href="https://huggingface.co/PrimeIntellect/INTELLECT-4">Prime Intellect（Hugging Face）</a></p>
+</li>
+</ol>
+</section>
+<section class="group"><h2><span class="pill p1">P1 建议看</span></h2>
+<ol class="items">
+<li>
+<h3><a href="https://github.com/sgl-project/sglang/releases/tag/v1.0.1">SGLang 发布 v1.0.1：稠密模型可在线转 NVFP4，Docker 仓库重新划分</a></h3>
+<p class="why">升级前先看两处变化：CUDA 版需要 PyTorch 2.15 和 CUDA 13.4，安装时必须加 cu134 索引；Docker 镜像按平台拆分仓库，AMD 改用 lmsysorg/sglang-rocm，nightly 也与正式版分开。新功能方面，--quantization nvfp4_online 可直接以 NVFP4 服务 BF16 或 FP8 的稠密模型，官方测得 Qwen3.6-27B 在单张 B300 上解码快 1.8 倍，占用由 51 GB 降到 19 GB。--training-free-loop 在推理时重复执行中间层，无需重新训练：gpt-oss-20b 在低推理强度下 AIME 2025 高 7.6 分，代价是推理 token 多约 40%。新增支持 Qwen4-35B-A3B、Mistral-Large-4、Hy4 和 Amazon Ergo 等模型。</p>
+<p class="src"><a href="https://github.com/sgl-project/sglang/releases/tag/v1.0.1">SGLang Releases</a></p>
+</li>
+<li>
+<h3><a href="https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/">Google DeepMind 公布智能体安全监督机制：多数判断由代码完成，只在需要时调用 AI</a></h3>
+<p class="why">它在智能体执行动作之前做检查，用来防御提示注入。做法是把大部分决定写进规则代码，只让模型处理有针对性的判断，并跟踪会话内文件和数据的来源，以识别多步攻击。官方称，在使用外部开源攻击框架的对抗测试中，攻击成功次数是纯 AI 监控方案的四分之一；Gray Swan AI 对 Gemini 3.8 Flash 智能体的测试中，在已有防护上再加这一层，成功攻击减少到近三分之一。Google 内部实际流程里，近 99% 的动作不会被打断。该机制已开始在 Antigravity 的 Auto 模式和 Gemini 应用的代码执行中逐步上线，架构和评测细节见官方白皮书。</p>
+<p class="src"><a href="https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/">Google DeepMind</a></p>
+</li>
+<li>
+<h3><a href="https://openai.com/index/openai-safety-cases-update">OpenAI 公开一份脱敏的训练安全论证，并披露强化学习训练中的暂停记录</a></h3>
+<p class="why">OpenAI 现在要求所有涉及推理的研究任务先有获批的安全论证（safety case）才能运行，并由内部系统 Control Room 自动执行。论证要回答三件事：所用检查点的对齐程度、隔离是否有效、能否监控到不良行为。这次公开的是未发布模型 IM2 的强化学习训练论证，其中规定最高级别警报若 30 分钟内未处理，须自动暂停模型输出。9 月到 11 月，主线强化学习和后训练至少有 41 次暂停，其中 33 次源于监控或其他控制失效，8 次源于对模型行为的调查。文中还说明，为避免模型学会隐藏意图，思维链和监控输出不直接用作训练奖惩。</p>
+<p class="src"><a href="https://openai.com/index/openai-safety-cases-update">OpenAI</a></p>
+</li>
+<li>
+<h3><a href="https://huggingface.co/papers/2612.18102">CyberPlayground：用人工合成的新漏洞评测仓库级漏洞挖掘，避开已知 CVE 的训练污染</a></h3>
+<p class="why">基准在 90 个真实开源项目中植入 501 个合成漏洞，组成 178 个审计任务，既有局部缺陷，也有需要串联多处代码线索的项目级缺陷。漏洞的位置、模式和相互作用都可以控制，因此能分析智能体为什么漏报，而不只是统计找到多少。9 个前沿模型中，最好的经验证召回率为 61.7%；作者把瓶颈归为探索规模、漏洞识别和审计是否彻底三类。代码已公开。</p>
+<p class="src"><a href="https://huggingface.co/papers/2612.18102">Hugging Face Papers</a></p>
+</li>
+<li>
+<h3><a href="https://huggingface.co/papers/2612.33947">ProgramBench Pro：不给源码和功能清单，让智能体在 8 小时内重建真实 GUI 应用</a></h3>
+<p class="why">基准包含 37 个成熟应用，覆盖全栈 Web、浏览器前端、桌面文档、桌面媒体和终端 TUI。智能体只能通过黑盒界面探索原软件；每个使用场景要通过全部检查点才得分，前端由智能体验证，后端状态由确定性脚本检查。11 个前沿模型共 21 种模型与推理强度组合，最高分为 69.1，有 7 个模型的最好成绩低于 35。常见问题是漏掉复杂的行为变体、做不好依赖视觉交互的桌面应用，以及误判剩余时间和完成度。</p>
+<p class="src"><a href="https://huggingface.co/papers/2612.33947">Hugging Face Papers</a></p>
+</li>
+<li>
+<h3><a href="https://huggingface.co/papers/2612.34628">SMAT：让智能体团队自行决定成员何时加入、暂停和退出，不设中心调度者</a></h3>
+<p class="why">每个成员都有同等权限调整团队规模和共享上下文。论文称，在 ProgramBench、SWE-sweep 和 Terminal-Bench 4.1 上，SMAT 的汇总成绩超过独立运行、调度者主导和固定规模的去中心化团队，成本不更高；在 ProgramBench 上比 32 个智能体的团队高 8.9 分，成本低 43%。作者还让它从零写 SMT 求解器，最多 147 个智能体同时工作，3 小时后的得分超过 SMT-COMP 2026 五个赛道的冠军。以上为论文自报结果。</p>
+<p class="src"><a href="https://huggingface.co/papers/2612.34628">Hugging Face Papers</a></p>
+</li>
+<li>
+<h3><a href="https://huggingface.co/papers/2612.25624">SpaghettiCodeBench：智能体写的仓库，后续维护起来有多难</a></h3>
+<p class="why">基准先让 10 个模型按不断累积的需求从零建仓库，再由独立的维护智能体在 20 轮内完成后续修改，并与干净的参考仓库对照。在模型所建仓库上，维护成功率为 50.3% 到 74.7%，参考仓库为 93.3%；成功的修改要多用 9% 到 95% 的 token。多数失败来自违反接口或行为约定。它补上了只看当下测试是否通过的盲区，代码和数据已公开。</p>
+<p class="src"><a href="https://huggingface.co/papers/2612.25624">Hugging Face Papers</a></p>
+</li>
+</ol>
+</section>
+<section class="group"><h2><span class="pill p2">P2 知晓即可</span></h2>
+<ol class="items">
+<li>
+<h3><a href="https://huggingface.co/papers/2612.33907">电脑操作智能体会“点到过去”：历史画面把点击拉向目标的旧位置</a></h3>
+<p class="why">论文建议用历史画面判断点什么，只用当前画面决定点哪里。在提示已从屏幕消失的测试中，这种做法把七个主要模型的准确率从 0–16% 提高到 90–97%，不需要重新训练。</p>
+<p class="src"><a href="https://huggingface.co/papers/2612.33907">Hugging Face Papers</a></p>
+</li>
+<li>
+<h3><a href="https://huggingface.co/papers/2612.33656">代码检索基准把大量正确实现误标为负例</a></h3>
+<p class="why">抽查六个基准的 11,861 个查询与代码对，被 GPT-5.4 判为相关的候选中，有 58.9% 到 92.6% 不在原始正例里。作者改用统一的 LLM 重标协议，并训练了 0.5B 到 7B 的 MegaCode 嵌入模型。</p>
+<p class="src"><a href="https://huggingface.co/papers/2612.33656">Hugging Face Papers</a></p>
+</li>
+<li>
+<h3><a href="https://huggingface.co/papers/2612.32252">Riemann-8K：从大型 Lean 证明库中提取经验证的训练数据</a></h3>
+<p class="why">数据集含 8,058 条推理与形式化答案，均经 Lean 验证。用它微调后，Qwen3.8-27B 的 pass@4 在 miniF2F 上由 39.34% 升到 70.49%，在 ProofNet 上由 8.60% 升到 22.04%。</p>
+<p class="src"><a href="https://huggingface.co/papers/2612.32252">Hugging Face Papers</a></p>
+</li>
+<li>
+<h3><a href="https://www.vals.ai/research/hand-built-language-model">补入：200 个智能体不经训练，手工写出一个 1 亿参数以内的 Transformer</a></h3>
+<p class="why">补入（原发布于 2026-12-21）。规则禁止梯度下降和语料统计，73 小时后模型在 enwik8 最后 5 MB 上达到每字节 1.54 比特，优于 7-Zip PPMd 的 1.85，但仍不如最小的 GPT-2，也写不出连贯文章。</p>
+<p class="src"><a href="https://www.vals.ai/research/hand-built-language-model">Vals AI</a></p>
+</li>
+<li>
+<h3><a href="https://www.vals.ai/research/models-dont-know-what-theyre-good-at">补入：25 个模型普遍无法准确预估自己能否完成任务</a></h3>
+<p class="why">补入（原发布于 2026-12-16）。三分之一的模型预测得比一律猜 50% 还差。按模型自报能力做路由只能解决 32.4% 的任务，低于最好单一模型的 42.5%；理想路由可达 64.4%。</p>
+<p class="src"><a href="https://www.vals.ai/research/models-dont-know-what-theyre-good-at">Vals AI</a></p>
+</li>
+</ol>
+</section>
+<aside class="source-updates"><span class="label">信源变更</span>新增信源 Vals AI 研究博客（官方 RSS 已验证可用），用于跟进带成本和推理强度对照的独立模型评测；今日有两条补入来自该源。</aside>
+    <footer class="colophon">共用模板 v1 · 请勿改版 · 生成于 2026-12-23 08:13（上海时间）</footer>
+  </article>
+</body>
+</html>
