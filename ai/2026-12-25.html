@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI早报 · 2026-12-25</title>
+  <style>
+    :root {
+      --bg: #efebe3;
+      --paper: #fffcf7;
+      --ink: #1b1814;
+      --muted: #6d675c;
+      --line: #e4ddd0;
+      --accent: #9c3b16;
+      --p0: #9c3b16;
+      --p0-bg: #f8ebe4;
+      --p1: #215246;
+      --p1-bg: #e7f0ec;
+      --p2: #5c574e;
+      --p2-bg: #eeebe4;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "Source Han Sans SC", "Noto Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "WenQuanYi Micro Hei", sans-serif;
+      font-size: 16px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    .sheet {
+      max-width: 720px;
+      margin: 32px auto;
+      background: var(--paper);
+      padding: 40px 40px 32px;
+      border-radius: 6px;
+      box-shadow: 0 1px 2px rgba(27, 24, 20, 0.04), 0 12px 32px rgba(27, 24, 20, 0.06);
+    }
+    header.mast {
+      border-bottom: 2px solid var(--ink);
+      padding-bottom: 20px;
+      margin-bottom: 28px;
+    }
+    .kicker {
+      margin: 0 0 8px;
+      font-size: 11px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 600;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      line-height: 1.2;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+    .meta {
+      margin: 0;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .lede {
+      margin: 0 0 32px;
+      font-size: 18px;
+      line-height: 1.7;
+    }
+    section.group { margin: 0 0 32px; }
+    section.group h2 {
+      margin: 0 0 14px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .pill {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 999px;
+      letter-spacing: 0.06em;
+    }
+    .pill.p0 { color: var(--p0); background: var(--p0-bg); }
+    .pill.p1 { color: var(--p1); background: var(--p1-bg); }
+    .pill.p2 { color: var(--p2); background: var(--p2-bg); }
+    ol.items {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    ol.items li {
+      padding: 14px 0;
+      border-top: 1px solid var(--line);
+    }
+    ol.items li:last-child { padding-bottom: 0; }
+    ol.items h3 {
+      margin: 0 0 6px;
+      font-size: 17px;
+      font-weight: 650;
+      line-height: 1.4;
+    }
+    ol.items h3 a {
+      color: var(--ink);
+      text-decoration: none;
+    }
+    ol.items h3 a:hover { color: var(--accent); }
+    .why { margin: 0 0 8px; color: var(--ink); }
+    .src { margin: 0; font-size: 13px; }
+    .src a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
+    .empty {
+      padding: 20px 0 8px;
+      color: var(--muted);
+      font-size: 16px;
+    }
+    .source-updates {
+      margin: 8px 0 28px;
+      padding: 14px 16px;
+      background: #f3efe6;
+      border-left: 3px solid var(--ink);
+      font-size: 14px;
+    }
+    .source-updates .label {
+      display: block;
+      font-size: 11px;
+      letter-spacing: 0.12em;
+      color: var(--muted);
+      margin-bottom: 6px;
+      font-weight: 600;
+    }
+    footer.colophon {
+      border-top: 1px solid var(--line);
+      margin-top: 12px;
+      padding-top: 16px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+    @media (max-width: 640px) {
+      .sheet { margin: 0; padding: 28px 20px 24px; border-radius: 0; box-shadow: none; }
+      h1 { font-size: 24px; }
+      .lede { font-size: 17px; }
+    }
+    @media print {
+      body { background: #fff; }
+      .sheet { margin: 0; padding: 0; box-shadow: none; max-width: none; }
+    }
+  </style>
+</head>
+<body>
+  <article class="sheet">
+    <header class="mast">
+      <p class="kicker">工作日早报</p>
+      <h1>AI早报</h1>
+      <p class="meta">2026年12月25日 星期五 · 2026-12-24 08:00 – 2026-12-25 08:00（上海时间）</p>
+    </header>
+    <p class="lede">过去 24 小时没有新的旗舰模型或 API 发布。值得看的是 Ollama v0.40.26 加入实验性的本地智能体运行时，以及异步强化学习的节点配比、多相循环语言模型和智能体沙箱这几篇论文。另补入 12 月 22 日开放权重的 Agent-Venus：两档多模态 MoE 智能体，把任务能力和执行安全放在一起训练。</p>
+<section class="group"><h2><span class="pill p0">P0 必读</span></h2>
+<ol class="items">
+<li>
+<h3><a href="https://huggingface.co/inclusionAI/Agent-Venus-35BA3B">补入：蚂蚁 inclusionAI 开放 Agent-Venus 两档多模态 MoE 智能体权重</a></h3>
+<p class="why">补入（原发布于 2026-12-22）。两档分别是 125B 总参数、6B 激活的 Agent-Venus-125BA6B，以及 35B 总参数、3B 激活的 Agent-Venus-35BA3B，面向工具、文件、浏览器和桌面操作。模型卡称 125BA6B 在 20 项能力基准中单独第一 17 项，并与 35BA3B 在 Skill-Use 并列第一（76.3%）；35BA3B 在 19 项上超过基座 Qwen4-35B-A3B。10 项行为安全基准的平均分，125BA6B 为 85.6，35BA3B 为 81.6，对照里最高基线为 80.5。同一 harness 下，125BA6B 相对基座在 16 项上都提高了分数，其中 12 项生成 token 更少；VisBrowse 上两档分别提高 5.4 和 8.3 个百分点，生成 token 分别少 61.7% 和 81.4%。成绩为官方自报。125BA6B 采用 Qwen Community License 1.0，35BA3B 采用 Apache 2.0。官方给出的 vLLM 示例按 BF16 和 256K 上下文，35B 用 1 张 GPU、125B 用 4 张，并写明端到端 GPU 推理尚未验证。</p>
+<p class="src"><a href="https://huggingface.co/inclusionAI/Agent-Venus-35BA3B">Hugging Face</a></p>
+</li>
+</ol>
+</section>
+<section class="group"><h2><span class="pill p1">P1 建议看</span></h2>
+<ol class="items">
+<li>
+<h3><a href="https://github.com/ollama/ollama/releases/tag/v0.40.26">Ollama v0.40.26 加入实验性原生智能体，可用 ollama run -x 启动</a></h3>
+<p class="why">不加 -x 时，ollama run 仍是原来的聊天界面。-x 会进入新的终端智能体：模型可以读写文件、执行 shell，登录后还能搜索和抓取网页，本地和云端、支持工具调用的模型都可以用。权限分 Ask、Auto、Full 三档；无头模式要用 --auto 或 --yolo 才打开工具，--yolo 会不经确认执行全部工具。Auto 审查在本地模型分配上下文至少 128K 时用同一模型，云端默认用 DeepSeek V4.1 Flash。同一版本还改写了 Muse Glimmer 的工具调用解析，并让 /save、/load 在 -x 中保存和加载 JSON 对话。</p>
+<p class="src"><a href="https://github.com/ollama/ollama/releases/tag/v0.40.26">GitHub</a></p>
+</li>
+<li>
+<h3><a href="https://huggingface.co/papers/2612.39594">异步强化学习：先把训练与 rollout 的节点配比调平衡，再限制陈旧度</a></h3>
+<p class="why">分离式异步强化学习把训练和 rollout 放到不同 GPU 节点。论文指出，样本陈旧程度取决于训练节点与 rollout 节点的比例，而不只是最大权重陈旧度上限。在 59 次推理强化学习运行（Qwen3-4B、Qwen3-30B-A3B）和多轮智能体强化学习中，rollout 不再限制批次供给后，放宽陈旧度上限并不能提高吞吐。把节点配比从偏训练的一侧调到平衡点，稳态更新吞吐提高 1.80 到 2.15 倍，300 步墙钟时间缩短 1.70 到 2.11 倍，达到目标 AIME 准确率的时间缩短 1.47 到 2.24 倍，最终准确率相当或更高。59 次运行中的 8 次崩溃都发生在偏训练、且陈旧度高于 15 的配置。作者建议先平衡节点比例，再把最大陈旧度当作上限。</p>
+<p class="src"><a href="https://huggingface.co/papers/2612.39594">Hugging Face Papers</a></p>
+</li>
+<li>
+<h3><a href="https://huggingface.co/papers/2612.39608">Polyphase Looped Language Models：一次前向并行计算循环状态附近的多个相位</a></h3>
+<p class="why">普通循环语言模型反复使用同一组层，收敛到的隐状态仍是一个点估计。该方法用相位的正弦嵌入，在循环到达的状态附近参数化一个邻域，并在一次前向中并排计算 K 个状态，用它们下一 token 分布的平均做预测。从 140M 到 1.3B，在相同参数量和训练 token 下，验证损失、LAMBADA 和 CORE 都优于对照的循环模型 Parcae，训练也不依赖以往循环模型常用的稳定技巧。作者还报告它用更少训练 token 达到 Parcae 的最终损失，生成更快；相同数学后训练后，370M 及以上在 GSM8K 和 MATH-500 上解出更多题。</p>
+<p class="src"><a href="https://huggingface.co/papers/2612.39608">Hugging Face Papers</a></p>
+</li>
+<li>
+<h3><a href="https://huggingface.co/papers/2612.29884">Sandswap：把智能体沙箱的计算槽和磁盘状态拆开，热切换做到毫秒级</a></h3>
+<p class="why">一条裸机 Claude Code 轨迹里，LLM 调用 54.31 秒，独占工具执行只有 0.30 秒，单次 Python 源文件读写约 1.1 到 1.3 毫秒。有状态沙箱每次都要恢复完整 microVM，文中引用的参考数字约为 E2B 570 毫秒、Agent Substrate 不到 500 毫秒。Sandswap 保留一组干净的无状态 tinyVM，通过 virtio-fs 热切换各智能体的根文件系统。热路径网关 P95 为 0.88 到 0.96 毫秒，冷路径 P95 为 1.99 到 2.19 毫秒，异步换出约 3.1 毫秒。该次运行中，六次沙箱调用的 Sandswap 层开销合计 8.2 毫秒，平均每次 1.37 毫秒。</p>
+<p class="src"><a href="https://huggingface.co/papers/2612.29884">Hugging Face Papers</a></p>
+</li>
+<li>
+<h3><a href="https://huggingface.co/papers/2612.39766">WebsiteBench：只通过浏览器探索，智能体重做网站的隐藏测试通过率只有 7.3% 到 26.1%</a></h3>
+<p class="why">基准含 70 个由专家制作并复核的全栈网站。智能体有 16 小时，可以反复打开参考网站，但拿不到源码，要做出外观和行为都匹配的离线副本。评分用 46,916 个隐藏测试，覆盖页面响应、视觉还原、多步交互和重启后的状态保持。8 个前沿模型的总体通过率为 7.3% 到 26.1%。表现最好的 Claude Opus 5.5 在单页响应上通过 71.2%，交互流程只有 21.8%。智能体未能复现其在参考网站上探索过的有状态流程中的 89.7%。另在 18 个网站上，给 Grok 4.6 人工探索轨迹后，平均单站得分从 2.8% 升到 9.8%。</p>
+<p class="src"><a href="https://huggingface.co/papers/2612.39766">Hugging Face Papers</a></p>
+</li>
+<li>
+<h3><a href="https://huggingface.co/papers/2612.38570">Memory as Program：把智能体记忆做成可执行程序，而不只是塞回上下文</a></h3>
+<p class="why">许多记忆系统把检索到的经历放进上下文，是否采纳仍由模型自行解释。MemAP 用可执行程序读取记忆轨迹，计算基于回报的动作价值，并执行哪些动作不可做的约束；经验不足时再用新颖性引导探索。交互反馈只更新程序状态，不改程序定义。在 WebArena 上，配合 GPT-4o 的成功率为 61.9%，高于文中比较的记忆基线；配合 GPT-5 为 68.7%。消融显示，执行同一段经验优于把它当作上下文复用。记忆规模最大时，可迁移先例的 Hit@5 是 A-MEM 的两倍。代码已公开。</p>
+<p class="src"><a href="https://huggingface.co/papers/2612.38570">Hugging Face Papers</a></p>
+</li>
+<li>
+<h3><a href="https://huggingface.co/papers/2612.38896">只用已有智能体轨迹做上下文蒸馏时，先给很少到达的任务阶段加采样</a></h3>
+<p class="why">部署环境往往无法重建，强化学习所需的在线交互做不了，只能用已经留下的轨迹改进智能体。作者发现，收集轨迹的智能体偏弱，很多回合到不了任务后段，后段步骤因此很少。CDUP 让语言模型把轨迹切成阶段，找出第一个很少被到达的阶段，再按固定比例对该阶段及之后的步骤加采样。相对普通上下文蒸馏，WebShop 成功率在 Llama-3.2-3B 上高 16.4 个百分点，在 Qwen2.5-3B 上高 3.1 个百分点；ScienceWorld 上分别高 16.9 和 9.9 个百分点。这一加采样也对在线策略上下文蒸馏和外部专家教师有效。</p>
+<p class="src"><a href="https://huggingface.co/papers/2612.38896">Hugging Face Papers</a></p>
+</li>
+</ol>
+</section>
+<section class="group"><h2><span class="pill p2">P2 知晓即可</span></h2>
+<ol class="items">
+<li>
+<h3><a href="https://huggingface.co/papers/2612.38888">后训练过程中，单个事实的召回会反复升降，汇总准确率看不出这种波动</a></h3>
+<p class="why">作者沿后训练轨迹对中间检查点重复采样，发现单个事实的召回概率会多次上升和下降，即使总体准确率相对稳定。采样波动本身就能造成大量“消失又出现”，因此以往方法可能高估持续性的知识遗忘。文中给出以比特计的事实知识损失认证下界。</p>
+<p class="src"><a href="https://huggingface.co/papers/2612.38888">Hugging Face Papers</a></p>
+</li>
+<li>
+<h3><a href="https://huggingface.co/papers/2612.39690">Session Master Kit：用长期存在的主会话，跨多个编码智能体会话维持自主循环</a></h3>
+<p class="why">开源协调工具让一个主会话负责规划和审查，多家提供商的工作智能体负责改代码，决定仍由人做。任务和问答写入只追加的账本。一名开发者在四个项目中使用，账本里 1,498 项任务在快照时完成了 1,409 项；两段记录之间，主会话平均每次请求的上下文从约 380k 降到 185k token。这是单人使用记录，不是对照实验。</p>
+<p class="src"><a href="https://huggingface.co/papers/2612.39690">Hugging Face Papers</a></p>
+</li>
+<li>
+<h3><a href="https://huggingface.co/papers/2612.38306">WorldRUA：机器人使用智能体边做边维护场景世界模型，只把预演判定安全的步骤放到真机上</a></h3>
+<p class="why">在 RoboTwin 2.0 上，WorldRUA 成功率为 90.6%，同一智能体模型下最强的对照机器人使用智能体为 85.0%，每回合时间少 37%。真实双臂机器人上，三个多阶段任务共 12 次试验完成 8 次，先前最好的同类智能体完成 5 次。</p>
+<p class="src"><a href="https://huggingface.co/papers/2612.38306">Hugging Face Papers</a></p>
+</li>
+<li>
+<h3><a href="https://huggingface.co/papers/2612.38500">Imagining：只用文本对话，把回合制全模态模型训成流式交互模型</a></h3>
+<p class="why">训练时让模型根据连续文本描述去想象多模态流，每段对应一句回复或一个沉默标记；推理时去掉该指令，改用原来的音视频编码器。作者用 36,000 条纯文本对话微调 Qwen3-Omni，在六项基准中的五项上超过四个开源流式全模态交互模型。</p>
+<p class="src"><a href="https://huggingface.co/papers/2612.38500">Hugging Face Papers</a></p>
+</li>
+</ol>
+</section>
+    <footer class="colophon">共用模板 v1 · 请勿改版 · 生成于 2026-12-25 08:11（上海时间）</footer>
+  </article>
+</body>
+</html>
