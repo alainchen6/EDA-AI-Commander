@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EDA早报 · 2026-12-25</title>
+  <style>
+    :root {
+      --bg: #efebe3;
+      --paper: #fffcf7;
+      --ink: #1b1814;
+      --muted: #6d675c;
+      --line: #e4ddd0;
+      --accent: #9c3b16;
+      --p0: #9c3b16;
+      --p0-bg: #f8ebe4;
+      --p1: #215246;
+      --p1-bg: #e7f0ec;
+      --p2: #5c574e;
+      --p2-bg: #eeebe4;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "Source Han Sans SC", "Noto Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "WenQuanYi Micro Hei", sans-serif;
+      font-size: 16px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    .sheet {
+      max-width: 720px;
+      margin: 32px auto;
+      background: var(--paper);
+      padding: 40px 40px 32px;
+      border-radius: 6px;
+      box-shadow: 0 1px 2px rgba(27, 24, 20, 0.04), 0 12px 32px rgba(27, 24, 20, 0.06);
+    }
+    header.mast {
+      border-bottom: 2px solid var(--ink);
+      padding-bottom: 20px;
+      margin-bottom: 28px;
+    }
+    .kicker {
+      margin: 0 0 8px;
+      font-size: 11px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 600;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      line-height: 1.2;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+    .meta {
+      margin: 0;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .lede {
+      margin: 0 0 32px;
+      font-size: 18px;
+      line-height: 1.7;
+    }
+    section.group { margin: 0 0 32px; }
+    section.group h2 {
+      margin: 0 0 14px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .pill {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 999px;
+      letter-spacing: 0.06em;
+    }
+    .pill.p0 { color: var(--p0); background: var(--p0-bg); }
+    .pill.p1 { color: var(--p1); background: var(--p1-bg); }
+    .pill.p2 { color: var(--p2); background: var(--p2-bg); }
+    ol.items {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    ol.items li {
+      padding: 14px 0;
+      border-top: 1px solid var(--line);
+    }
+    ol.items li:last-child { padding-bottom: 0; }
+    ol.items h3 {
+      margin: 0 0 6px;
+      font-size: 17px;
+      font-weight: 650;
+      line-height: 1.4;
+    }
+    ol.items h3 a {
+      color: var(--ink);
+      text-decoration: none;
+    }
+    ol.items h3 a:hover { color: var(--accent); }
+    .why { margin: 0 0 8px; color: var(--ink); }
+    .src { margin: 0; font-size: 13px; }
+    .src a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
+    .empty {
+      padding: 20px 0 8px;
+      color: var(--muted);
+      font-size: 16px;
+    }
+    .source-updates {
+      margin: 8px 0 28px;
+      padding: 14px 16px;
+      background: #f3efe6;
+      border-left: 3px solid var(--ink);
+      font-size: 14px;
+    }
+    .source-updates .label {
+      display: block;
+      font-size: 11px;
+      letter-spacing: 0.12em;
+      color: var(--muted);
+      margin-bottom: 6px;
+      font-weight: 600;
+    }
+    footer.colophon {
+      border-top: 1px solid var(--line);
+      margin-top: 12px;
+      padding-top: 16px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+    @media (max-width: 640px) {
+      .sheet { margin: 0; padding: 28px 20px 24px; border-radius: 0; box-shadow: none; }
+      h1 { font-size: 24px; }
+      .lede { font-size: 17px; }
+    }
+    @media print {
+      body { background: #fff; }
+      .sheet { margin: 0; padding: 0; box-shadow: none; max-width: none; }
+    }
+  </style>
+</head>
+<body>
+  <article class="sheet">
+    <header class="mast">
+      <p class="kicker">工作日早报</p>
+      <h1>EDA早报</h1>
+      <p class="meta">2026年12月25日 星期五 · 2026-12-24 08:00 – 2026-12-25 08:00（上海时间）</p>
+    </header>
+    <p class="lede">过去 24 小时没有达到收录门槛的新产品、开源版本或方法发布。今日补扫首次进入候选的内容里，有两条 12 月 23 日的工作值得看：开源的 OpenPDK 用合成工艺套件，让公开的模拟和数字电路仍能在商业 EDA 流程里复现；AnaGlyph 用拓扑对比学习，让语言模型按电路连接而不是文本表面来理解 SPICE 网表。两条都已标明原发布日期。</p>
+<section class="group"><h2><span class="pill p1">P1 建议看</span></h2>
+<ol class="items">
+<li>
+<h3><a href="https://arxiv.org/abs/2612.38515">补入：OpenPDK 用开源合成工艺套件，让公开电路仍能在商业 EDA 流程中复现</a></h3>
+<p class="why">补入（原发布 2026-12-23；今日扫描首次进入候选）。公开发布模拟电路时，去掉原工艺设计套件（PDK）会留下工艺相关几何，接收方也可能解析不了器件引用。OpenPDK 是用来构建合成 PDK 的开源 SDK，覆盖 OpenAccess 库、参数化版图、模型、验证规则文件和文档，并提供一套教学套件以及从 180 nm 到 28 nm 的六套平面 CMOS 变体。论文称这七套都在 Virtuoso、Spectre 和 Calibre 中验证过：14 个版图通过检查，63 个工作条件对齐，教学套件的振荡器报告可以从源码按字节复现。28 nm 套件还生成了 54 个带 Liberty 时序模型的标准单元；一个开源 RV32I 核完成了综合、布局布线、时序分析、门级仿真和物理验证，没有设计规则错误，晶体管级比对正确。SDK 和示例在 https://github.com/ted-team/openpdk 。这些合成套件用于公开研究，不代表真实代工厂工艺，复现仍受知识产权和工具许可约束；仓库说明也写明，实机验证需要已配置的 EDA 工具和许可。</p>
+<p class="src"><a href="https://arxiv.org/abs/2612.38515">arXiv</a></p>
+</li>
+<li>
+<h3><a href="https://arxiv.org/abs/2612.38761">补入：AnaGlyph 用拓扑对比学习，让语言模型按电路连接理解模拟网表</a></h3>
+<p class="why">补入（原发布 2026-12-23；今日扫描首次进入候选）。SPICE 网表的功能含义在拓扑和器件角色里，通用语言模型却主要把它当成词序列。改名或调换行序可能大幅改变文本但电路不变，开路、短路、极性引脚对调或器件变异则可能文本相近却破坏连接。AnaGlyph 在原生 SPICE 网表上适配 Qwen3-14B，结合拓扑对比学习、网表与文本对齐，以及只对回答部分做语言建模。相对只做回答监督的微调，拓扑等价 F1 从 10.8% 升到 62.9%，意图检索 R@1 从 12.4% 升到 35.8%，NetlistQA 可靠准确率从 65.9% 升到 83.7%；在训练数据覆盖的十六个电路家族上，生成 pass@1 从 40.3% 升到 57.8%。作者说明这些收益限于所评估的骨干模型和电路分布。论文为 IEEE TCAD 提前访问的作者接受稿。摘要未给出代码发布信息。</p>
+<p class="src"><a href="https://arxiv.org/abs/2612.38761">arXiv</a></p>
+</li>
+</ol>
+</section>
+<aside class="source-updates"><span class="label">信源变更</span>今日扫描 41 个源，全部成功。首次扫描时 arXiv cs.AR、cs.LO 和 cs.LG 返回 HTTP 429，重跑后成功。新增信源 github-openpdk（ted-team/openpdk 的 Releases），因为阅读 OpenPDK 论文时确认该仓库有可用的 Releases，且 releases.atom 请求成功。日常窗口 4 条均未达收录门槛：LibreLane 3.1.1 只修复非默认规则问题，属于补丁；其余为后量子密码公司访谈、IEDM 晚宴上关于存储与封装的讨论，以及一篇关于项目交付节奏的管理文章，都没有新的 EDA 工具或流程变化。补扫 236 条中，221 条此前已进入候选并筛选过；今日首次出现的 15 条里，收录 OpenPDK 论文和 AnaGlyph。同一项目的 OpenPDK SDK v0.1.0 与 v0.2.0 发布说明并入该条，不另列。未收录的其余新条目是 LLM 推理硬件、存储器件、加速器、分布式量子计算的 SMT 方法，以及 FPGA 正切函数实现，与 EDA 工具的做法无关。</aside>
+    <footer class="colophon">共用模板 v1 · 请勿改版 · 生成于 2026-12-25 08:10（上海时间）</footer>
+  </article>
+</body>
+</html>
