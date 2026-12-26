@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EDA早报 · 2026-12-26</title>
+  <style>
+    :root {
+      --bg: #efebe3;
+      --paper: #fffcf7;
+      --ink: #1b1814;
+      --muted: #6d675c;
+      --line: #e4ddd0;
+      --accent: #9c3b16;
+      --p0: #9c3b16;
+      --p0-bg: #f8ebe4;
+      --p1: #215246;
+      --p1-bg: #e7f0ec;
+      --p2: #5c574e;
+      --p2-bg: #eeebe4;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "Source Han Sans SC", "Noto Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "WenQuanYi Micro Hei", sans-serif;
+      font-size: 16px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    .sheet {
+      max-width: 720px;
+      margin: 32px auto;
+      background: var(--paper);
+      padding: 40px 40px 32px;
+      border-radius: 6px;
+      box-shadow: 0 1px 2px rgba(27, 24, 20, 0.04), 0 12px 32px rgba(27, 24, 20, 0.06);
+    }
+    header.mast {
+      border-bottom: 2px solid var(--ink);
+      padding-bottom: 20px;
+      margin-bottom: 28px;
+    }
+    .kicker {
+      margin: 0 0 8px;
+      font-size: 11px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 600;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      line-height: 1.2;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+    .meta {
+      margin: 0;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .lede {
+      margin: 0 0 32px;
+      font-size: 18px;
+      line-height: 1.7;
+    }
+    section.group { margin: 0 0 32px; }
+    section.group h2 {
+      margin: 0 0 14px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .pill {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 999px;
+      letter-spacing: 0.06em;
+    }
+    .pill.p0 { color: var(--p0); background: var(--p0-bg); }
+    .pill.p1 { color: var(--p1); background: var(--p1-bg); }
+    .pill.p2 { color: var(--p2); background: var(--p2-bg); }
+    ol.items {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    ol.items li {
+      padding: 14px 0;
+      border-top: 1px solid var(--line);
+    }
+    ol.items li:last-child { padding-bottom: 0; }
+    ol.items h3 {
+      margin: 0 0 6px;
+      font-size: 17px;
+      font-weight: 650;
+      line-height: 1.4;
+    }
+    ol.items h3 a {
+      color: var(--ink);
+      text-decoration: none;
+    }
+    ol.items h3 a:hover { color: var(--accent); }
+    .why { margin: 0 0 8px; color: var(--ink); }
+    .src { margin: 0; font-size: 13px; }
+    .src a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
+    .empty {
+      padding: 20px 0 8px;
+      color: var(--muted);
+      font-size: 16px;
+    }
+    .source-updates {
+      margin: 8px 0 28px;
+      padding: 14px 16px;
+      background: #f3efe6;
+      border-left: 3px solid var(--ink);
+      font-size: 14px;
+    }
+    .source-updates .label {
+      display: block;
+      font-size: 11px;
+      letter-spacing: 0.12em;
+      color: var(--muted);
+      margin-bottom: 6px;
+      font-weight: 600;
+    }
+    footer.colophon {
+      border-top: 1px solid var(--line);
+      margin-top: 12px;
+      padding-top: 16px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+    @media (max-width: 640px) {
+      .sheet { margin: 0; padding: 28px 20px 24px; border-radius: 0; box-shadow: none; }
+      h1 { font-size: 24px; }
+      .lede { font-size: 17px; }
+    }
+    @media print {
+      body { background: #fff; }
+      .sheet { margin: 0; padding: 0; box-shadow: none; max-width: none; }
+    }
+  </style>
+</head>
+<body>
+  <article class="sheet">
+    <header class="mast">
+      <p class="kicker">工作日早报</p>
+      <h1>EDA早报</h1>
+      <p class="meta">2026年12月26日 星期六 · 2026-12-25 08:00 – 2026-12-26 08:00（上海时间）</p>
+    </header>
+    <p class="lede">过去 24 小时没有达到收录门槛的新产品、开源进展或方法发布。补扫中首次进入候选的内容里，有三篇 12 月 24 日的论文值得看：DeRTL 先写清模块契约再生成多模块 RTL，并用可执行中间表示定位集成错误；StimForge 在覆盖率停滞处分配仿真预算，用来训练覆盖率收敛的测试平台模型；HiVa-GRPO 给全对或全错的 Verilog 训练题补上提示或更难变体。三条都已标明原发布日期。</p>
+<section class="group"><h2><span class="pill p1">P1 建议看</span></h2>
+<ol class="items">
+<li>
+<h3><a href="https://arxiv.org/abs/2612.40697">补入：DeRTL 先写清模块契约，再生成多模块 RTL，并用可执行中间表示定位集成错误</a></h3>
+<p class="why">补入（原发布 2026-12-24；今日扫描首次进入候选）。现有大模型 RTL 流程常把规格理解和代码实现放在同一步，模块之间的接口或时序错误会传到后续模块，难以判断根因。DeRTL 先从自然语言规格导出结构、协议和功能三类契约，经多种中间表示的静态检查后，把契约编译成可执行中间表示，作为参考模型；再用 SMT 有界可达性分析，在协议约束下生成测试，并逐周期比较 RTL 与该中间表示。集成失败时，它回放各实例记录的输入，把问题定位到模块逻辑或实例连接，再做一次修复。在 ChipVerilog 中含三个及以上模块的任务上，三种大模型的 pass@5 为 52.94% 到 58.82%，直接生成则为 0%。在 CVDP 的四类任务上，基于 GPT-5.4 Sol 的完整流程，pass@1 均高于同一模型的直接生成。作者指出，若 RTL 和契约中间表示犯了同样的语义错误，检查仍可能漏掉；契约本身是否符合规格，还需要独立验证。摘要未给出代码发布信息。</p>
+<p class="src"><a href="https://arxiv.org/abs/2612.40697">arXiv</a></p>
+</li>
+<li>
+<h3><a href="https://arxiv.org/abs/2612.40530">补入：StimForge 在覆盖率停滞处分支仿真，改进测试平台模型的覆盖率收敛训练</a></h3>
+<p class="why">补入（原发布 2026-12-24；今日扫描首次进入候选）。覆盖率收敛要反复编写激励、仿真、阅读报告再修改。用仿真反馈做强化学习时，常规做法让各次收敛过程彼此独立，仿真预算平均分配，并且只用这一次运行的最终结果，给其中每个测试平台记分。StimForge 读取覆盖率报告，在覆盖率不再上升的迭代处分支出新的收敛过程，并在整棵分支树上归一化奖励，使共享的测试平台按经过它的所有运行结果获得信用。每个训练设计最多使用 66 次仿真，训练结束后丢掉这棵树，推理成本不变。叠在最多 30B 参数的八个开放模型上，CVDP-ECov 的 Pass@1 平均提高 6.6 个百分点，Cov@1 平均提高 5.4 个百分点；其中最强的 4B 测试平台模型，Pass@1 从 69.2% 升到 76.4%。在相同仿真预算下，按停滞分支达到 76.4% Pass@1，独立运行则为 71.6%。论文评估的是代码覆盖，功能覆盖和其他 EDA 收敛循环仍是后续方向。文中没有给出该方法自身的代码或权重发布信息。</p>
+<p class="src"><a href="https://arxiv.org/abs/2612.40530">arXiv</a></p>
+</li>
+</ol>
+</section>
+<section class="group"><h2><span class="pill p2">P2 知晓即可</span></h2>
+<ol class="items">
+<li>
+<h3><a href="https://arxiv.org/abs/2612.40506">补入：HiVa-GRPO 为全对或全错的 Verilog 训练题补上提示和更难变体</a></h3>
+<p class="why">补入（原发布 2026-12-24；今日扫描首次进入候选）。用可验证奖励训练 Verilog 模型时，常用的 GRPO 只从组内奖励有差异的样本中学习。策略全部通过的题没有梯度，全部失败的题最多只能偏向稍好一点的错误设计，这类题常被现有流程丢掉。HiVa-GRPO 给做不出的题加上按当前策略校准的提示规格，给已经掌握的题生成更难的变体；变体要有自己的参考设计和测试平台，并且经过仿真检查才会采用。它只增加训练组，保留原来的 GRPO 更新。在 CodeV-R1 上只用 600 道训练题，VerilogEval v2 的 pass@1 达到 71.3%，RTLLM v2 达到 71.2%，论文称这是 7B Verilog 模型中的新最好结果。另外三个 Verilog 模型分别提高 1.9 到 4.7 个百分点，一个通用代码模型提高约 10 个百分点。这是训练方法，不改变现有工具的使用方式；评测仍限于这两个以功能正确性为主的基准。未看到代码发布信息。</p>
+<p class="src"><a href="https://arxiv.org/abs/2612.40506">arXiv</a></p>
+</li>
+</ol>
+</section>
+<aside class="source-updates"><span class="label">信源变更</span>今日扫描 41 个源。首次扫描时 arXiv cs.LO 超时、cs.LG 返回 HTTP 429，重跑后 41 个源全部成功。日常窗口 2 条均未达收录门槛：一篇是 Intel 在 IEDM 2026 主题演讲的器件、背面供电和系统级集成综述，不涉及 EDA 工具或流程变化；一篇是 Synopsys 成立四十周年的回顾，没有新产品或能力变化。补扫 236 条中，228 条此前已进入候选并筛选过，不再重报；今日首次出现的 8 条里，收录 DeRTL、StimForge 和 HiVa-GRPO。未收录的其余新条目是 LLM 量化与端侧推理、NPU 部署框架、中性原子量子编译，以及用神经网络近似溶剂化计算，与 EDA 工具的做法无关。今日无新增或停用信源。</aside>
+    <footer class="colophon">共用模板 v1 · 请勿改版 · 生成于 2026-12-26 08:08（上海时间）</footer>
+  </article>
+</body>
+</html>
