@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI早报 · 2026-12-26</title>
+  <style>
+    :root {
+      --bg: #efebe3;
+      --paper: #fffcf7;
+      --ink: #1b1814;
+      --muted: #6d675c;
+      --line: #e4ddd0;
+      --accent: #9c3b16;
+      --p0: #9c3b16;
+      --p0-bg: #f8ebe4;
+      --p1: #215246;
+      --p1-bg: #e7f0ec;
+      --p2: #5c574e;
+      --p2-bg: #eeebe4;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "Source Han Sans SC", "Noto Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "WenQuanYi Micro Hei", sans-serif;
+      font-size: 16px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    .sheet {
+      max-width: 720px;
+      margin: 32px auto;
+      background: var(--paper);
+      padding: 40px 40px 32px;
+      border-radius: 6px;
+      box-shadow: 0 1px 2px rgba(27, 24, 20, 0.04), 0 12px 32px rgba(27, 24, 20, 0.06);
+    }
+    header.mast {
+      border-bottom: 2px solid var(--ink);
+      padding-bottom: 20px;
+      margin-bottom: 28px;
+    }
+    .kicker {
+      margin: 0 0 8px;
+      font-size: 11px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 600;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      line-height: 1.2;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+    .meta {
+      margin: 0;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .lede {
+      margin: 0 0 32px;
+      font-size: 18px;
+      line-height: 1.7;
+    }
+    section.group { margin: 0 0 32px; }
+    section.group h2 {
+      margin: 0 0 14px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .pill {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 999px;
+      letter-spacing: 0.06em;
+    }
+    .pill.p0 { color: var(--p0); background: var(--p0-bg); }
+    .pill.p1 { color: var(--p1); background: var(--p1-bg); }
+    .pill.p2 { color: var(--p2); background: var(--p2-bg); }
+    ol.items {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    ol.items li {
+      padding: 14px 0;
+      border-top: 1px solid var(--line);
+    }
+    ol.items li:last-child { padding-bottom: 0; }
+    ol.items h3 {
+      margin: 0 0 6px;
+      font-size: 17px;
+      font-weight: 650;
+      line-height: 1.4;
+    }
+    ol.items h3 a {
+      color: var(--ink);
+      text-decoration: none;
+    }
+    ol.items h3 a:hover { color: var(--accent); }
+    .why { margin: 0 0 8px; color: var(--ink); }
+    .src { margin: 0; font-size: 13px; }
+    .src a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
+    .empty {
+      padding: 20px 0 8px;
+      color: var(--muted);
+      font-size: 16px;
+    }
+    .source-updates {
+      margin: 8px 0 28px;
+      padding: 14px 16px;
+      background: #f3efe6;
+      border-left: 3px solid var(--ink);
+      font-size: 14px;
+    }
+    .source-updates .label {
+      display: block;
+      font-size: 11px;
+      letter-spacing: 0.12em;
+      color: var(--muted);
+      margin-bottom: 6px;
+      font-weight: 600;
+    }
+    footer.colophon {
+      border-top: 1px solid var(--line);
+      margin-top: 12px;
+      padding-top: 16px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+    @media (max-width: 640px) {
+      .sheet { margin: 0; padding: 28px 20px 24px; border-radius: 0; box-shadow: none; }
+      h1 { font-size: 24px; }
+      .lede { font-size: 17px; }
+    }
+    @media print {
+      body { background: #fff; }
+      .sheet { margin: 0; padding: 0; box-shadow: none; max-width: none; }
+    }
+  </style>
+</head>
+<body>
+  <article class="sheet">
+    <header class="mast">
+      <p class="kicker">工作日早报</p>
+      <h1>AI早报</h1>
+      <p class="meta">2026年12月26日 星期六 · 2026-12-25 08:00 – 2026-12-26 08:00（上海时间）</p>
+    </header>
+    <p class="lede">过去 24 小时最值得看的是 vLLM v0.36.0：接入 Qwen4 MoE 与 Amazon-FMR Ergo 等模型，并调整 KV cache、推测解码和若干默认行为。同一窗口以论文为主，其中 2KB Token 把跨层 KV 压到每个 token 2 KB 并直接做注意力，ReSink 解释了混合模型在 KV 淘汰后为何陷入重复。</p>
+<section class="group"><h2><span class="pill p0">P0 必读</span></h2>
+<ol class="items">
+<li>
+<h3><a href="https://github.com/vllm-project/vllm/releases/tag/v0.36.0">vLLM 发布 v0.36.0：接入 Qwen4 MoE 与 Ergo，并有内核替换和若干行为变化</a></h3>
+<p class="why">正式版，发布时间在本窗口内。新模型包括 NVIDIA、AMD ROCm 和 Intel XPU 上的 Qwen4 MoE，以及 NVIDIA 与 AMD MI350X/MI355X 上的 Amazon-FMR Ergo；另有 Molmo3、Cohere Transcribe 2.0 等。注意力与 KV 方面，Hopper SM90 通过 FlashAttention 4 支持原生 FP8 KV，全注意力可用 NVFP4 KV、滑动窗口层仍用 FP8。性能条目写明：GLM-5.3-Flash 在 Hopper 上的专用 decode 端到端吞吐提高 11.8% 到 12.0%；Humming WNA16 线性层替换逐次反量化后，端到端吞吐为原来的 1.1 到 3.4 倍。Rust 前端增加 Anthropic /v1/messages。破坏性变化包括：移除 gRPC Render 服务；旧的 gptq_gemm 和 ExllamaLinearKernel 被 Humming 替换；oss-harmony 依赖改为原生 Rust Harmony 解析器。LLM(chat_template=...) 标为弃用。Mamba 模型的 prefix_cache_retention_interval 只允许 0 或 None；EPLB 与 LoRA 同时开启会在启动时失败。</p>
+<p class="src"><a href="https://github.com/vllm-project/vllm/releases/tag/v0.36.0">GitHub</a></p>
+</li>
+</ol>
+</section>
+<section class="group"><h2><span class="pill p1">P1 建议看</span></h2>
+<ol class="items">
+<li>
+<h3><a href="https://huggingface.co/papers/2612.40502">2KB Token：把一个 token 的跨层 KV 压成共享的 2 KB int4 码，并直接做注意力</a></h3>
+<p class="why">在 Qwen3-4B 上，一个 token 的 bf16 键和值占 147 KB，24 GB GPU 只能同时放下 4 条 32k 序列。该方法把各层键值压缩 64 到 72 倍，合成一个共享的 2 KB int4 码，用融合 Triton 核直接注意力，不把键值还原成 bf16。模型权重冻结，只离线训练轻量线性编码器和解码器。在 Qwen3-4B 和 Llama-3.1-8B-Instruct 上，8 项 LongBench 保留 bf16 的 98.8% 到 99.3%，32k RULER 大海捞针与 bf16 持平；再叠加 SnapKV 可到每个 token 1 KB。一张 24 GB L4 上，相同 batch 的解码快于 FlashDecoding bf16，并可比还原键值的做法快 7.9 到 9.0 倍；并发 32k 序列最多 64 条，峰值吞吐为原来的 2.0 到 5.25 倍。</p>
+<p class="src"><a href="https://huggingface.co/papers/2612.40502">Hugging Face Papers</a></p>
+</li>
+<li>
+<h3><a href="https://huggingface.co/papers/2612.32186">ReSink：混合语言模型在 KV 淘汰后保留循环状态，会拆掉 attention sink</a></h3>
+<p class="why">混合模型把固定大小的线性循环和 softmax 注意力交错使用。淘汰历史 KV、同时保留有效循环状态时，混合模型会陷入严重重复，纯注意力对照则稳定。作者在九个混合家族上看到：零初始线性状态会把边界词映射到共享的 sink key 和非零 sink value；跨淘汰接缝带上短卷积或循环状态，会去掉这个触发。适用于纯 Transformer 的零值虚拟 sink，在混合模型里仍会引起状态漂移。ReSink 不训练：只让边界 token 从零线性状态计算，其余 token 仍传递前缀状态。它不加 KV 槽或特殊 token，延迟开销低于 0.7%，在最长 100 万 token 上保持困惑度稳定且不循环，并可直接接入未修改的 vLLM 和 SGLang。</p>
+<p class="src"><a href="https://huggingface.co/papers/2612.32186">Hugging Face Papers</a></p>
+</li>
+<li>
+<h3><a href="https://huggingface.co/papers/2612.38897">LLaVA-OneVision-2.5：用码流代价选视觉 token，4B/9B 模型支持最高 30 fps 流式理解</a></h3>
+<p class="why">OV2.5 用同一套权重做离线和流式视频理解。Adaptive Peak-Canvas 根据视频码流的编码代价，在每个空间位置跨帧选出最活跃的块，在固定视觉 token 预算内保持空间覆盖。流式推理用 fork-and-commit：父流继续处理新帧，分叉解码器生成回复，再写回父流记忆。OV2.5-9B 在 23 项离线视频基准中的 22 项超过均匀抽帧的 Qwen3.5-9B；其中 10 项在视觉 token 少 2.3 到 24.1 倍时，达到或超过 Qwen3.5-9B 的最好成绩。OVO-Bench 总分 72.0，高于 MOSS-VL-11B 的 70.2。输入 1 fps 时，生成 2,048 token 回复期间的峰值帧延迟从 25.2 秒降到 187 毫秒。代码、数据和权重已公开。</p>
+<p class="src"><a href="https://huggingface.co/papers/2612.38897">Hugging Face Papers</a></p>
+</li>
+<li>
+<h3><a href="https://huggingface.co/papers/2612.41332">CADFlow：专业 CAD 流程上，最强多模态智能体只有 71.93 分，多数低于 50</a></h3>
+<p class="why">基准含 130 个专业 CAD 作业，覆盖机械设计、建筑以及电路和 PCB 设计。每项把工程说明与图纸、规格或已有原生 CAD 项目放在一起，要求在原生 CAD 环境里完成相互依赖的操作。评分把约束的程序检查和独立智能体检查结合起来，分别看功能正确性、工程质量和视觉质量。12 个前沿多模态模型中，最强智能体为 71.93/100，多数低于 50。作者观察到，当前模型往往能做出看起来合理的基本几何，但难以在长流程中保持一致，也难以满足专业装配和制造要求。</p>
+<p class="src"><a href="https://huggingface.co/papers/2612.41332">Hugging Face Papers</a></p>
+</li>
+<li>
+<h3><a href="https://huggingface.co/papers/2612.37946">MASIF：把信息流控制从单个智能体扩展到多智能体，限制提示感染</a></h3>
+<p class="why">单智能体的信息流控制在跨智能体传递时会失效：FIDES 能挡住单个智能体内的攻击，但同样的攻击跨两个智能体时成功，因为数据在传递中丢掉了不可信标签。若把所有智能体间消息都当成不可信，合法协作又会被严重限制。MASIF 用全局变量存储，让智能体以不透明引用交换不可信内容；配合全局污点跟踪和基于属性的访问控制；可信智能体转发引用，不可信智能体只能经过强制 schema 的边界。作者另做 Massette，把 AgentDojo 改成多智能体，注入可跨越最多四个智能体边界。在三个开源权重模型上，MASIF 把攻击成功率降到至多 0.6%，加上逐工具参数规则后降到零。</p>
+<p class="src"><a href="https://huggingface.co/papers/2612.37946">Hugging Face Papers</a></p>
+</li>
+<li>
+<h3><a href="https://huggingface.co/papers/2612.41432">循环权重空间编程：让 LLM 把算法的一步写进 Transformer 权重，再循环执行</a></h3>
+<p class="why">不让模型在文本里逐步执行算法，而是让它把算法的单步写进一个块的权重，由循环 Transformer 按输入需要重复该块。在 Maze-Hard 上，写出的约 2 万权重的 Transformer 解出 100% 测试迷宫，同一结构用梯度下降为 0%；即使用宽 16 倍的变体、训练计算量超过最强训练基线，仍是 0%。因为循环重复的是同一步确定性步骤，写出的权重可推广到检查过的尺寸之外，直到 100,000×100,000 的迷宫。同样做法还用于另外八个基准，写出的 Transformer 都达到 100%，每个基准的 token 费用为 1 到 37 美元。代码和权重已公开。</p>
+<p class="src"><a href="https://huggingface.co/papers/2612.41432">Hugging Face Papers</a></p>
+</li>
+<li>
+<h3><a href="https://huggingface.co/papers/2612.41057">Nesterov Policy Optimization：用移动锚点稳定异步、陈旧的离策略强化学习</a></h3>
+<p class="why">异步 rollout、策略陈旧和训练与推理不一致时，GRPO 和 Score Centering 变体会出现任务准确率崩溃，通用文本困惑度也明显漂移。NPO 从带 Nesterov 更新锚点策略的 Policy Mirror Descent 导出：锚点用慢参数平均抑制短期漂移，并用前瞻跟踪当前策略；无比率的镜像下降目标把更新拉向这个移动锚点。在 FP4 异步训练下的推理和多智能体环境强化学习基准上，作者报告 NPO 避免了崩溃，任务准确率高于较强的离策略基线，通用文本困惑度接近基座模型。代码已公开。</p>
+<p class="src"><a href="https://huggingface.co/papers/2612.41057">Hugging Face Papers</a></p>
+</li>
+<li>
+<h3><a href="https://huggingface.co/papers/2612.41450">RSIBench：智能体改自己的 harness，留出任务上的收益并不稳定</a></h3>
+<p class="why">每一轮，智能体根据任务轨迹修改开源 Pi harness，模型权重不变；若训练任务上变好，就替换当前 harness。最终 harness 在留出任务上评估。七个模型、100 个任务，覆盖终端、环境学习、软件工程和科学。RSI lift 定义为最终 harness 与初始 harness 的留出得分之差。Claude Opus 5 在全部留出任务上为 +8.33 个百分点。GPT-5.5 总体只有 +0.55 个百分点，且不均匀：科学训练任务变好，留出任务却下降 8.33 个百分点。作者据此强调，自我改进 harness 必须在留出任务上评估。</p>
+<p class="src"><a href="https://huggingface.co/papers/2612.41450">Hugging Face Papers</a></p>
+</li>
+<li>
+<h3><a href="https://huggingface.co/papers/2612.41454">对照实验：世界动作模型在多数任务上超过视觉-语言-动作模型，优势来自视频监督</a></h3>
+<p class="why">比较时固定相近规模的骨干：Qwen3-VL-8B，以及 Wan2.2-TI2V-5B 加冻结的 5.7B UMT5-XXL 文本编码器。两者都接独立训练、结构相同的 638M 流匹配动作专家，并使用相同机器人示范和训练安排。W-WAM 只在训练时预测未来帧，推理时和 Q-VLA 一样从当前观察直接出动作。在 LIBERO、RoboTwin 和 RoboCasa 共 114 个任务上，W-WAM 赢 62 个、平 20 个，三个基准的总体成功率都更高。扰动下，LIBERO 上总体成功率领先从 1.05 个百分点扩大到 LIBERO-Plus 的 6.43 和 LIBERO-Pro 的 9.08。四个真实任务上，标准试验为 78% 对 72%，有干扰物时为 40% 对 26.67%。去掉视频监督后，六个基准与数据规模设置里 W-WAM 都落后于 Q-VLA。代码已公开。</p>
+<p class="src"><a href="https://huggingface.co/papers/2612.41454">Hugging Face Papers</a></p>
+</li>
+</ol>
+</section>
+<section class="group"><h2><span class="pill p2">P2 知晓即可</span></h2>
+<ol class="items">
+<li>
+<h3><a href="https://github.com/cr0sh/leo-public">Leo：在两台 M5 Ultra 上用张量并行运行 DeepSeek-V4.1-Flash-1214 全量权重</a></h3>
+<p class="why">开源 Rust/MLX 推理服务，只支持这一模型和两台经 Thunderbolt 5 RDMA 连接的 Mac Studio M5 Ultra。仓库给出的测量：单流解码 120.6 token/s；8 路短提示合计 281 token/s。只针对这一硬件组合，需从源码构建。</p>
+<p class="src"><a href="https://github.com/cr0sh/leo-public">GitHub</a></p>
+</li>
+<li>
+<h3><a href="https://huggingface.co/papers/2612.41291">3DGameAgentBench：只测最后一轮需求，会漏掉仍有效的早期要求被做坏</a></h3>
+<p class="why">65 个浏览器 3D 游戏、529 条用户请求。1,525 个构建里，53 个通过了全部最终轮测试，其中 25 个至少有一项早期测试失败。25 个智能体配置中，加入仍有效的早期要求测试后，前两名互换。</p>
+<p class="src"><a href="https://huggingface.co/papers/2612.41291">Hugging Face Papers</a></p>
+</li>
+<li>
+<h3><a href="https://huggingface.co/papers/2612.40532">WEDex：七个前沿模型在真实双臂五指手上，最好成功率 45.2%，且重复试验不稳定</a></h3>
+<p class="why">33 个任务、4,305 次试验，同一套工具调用接口。最好的 GPT-6.3 Astra 成功 45.2%，最弱 4.8%。最好模型有 22 个任务至少成功一次，但十次全成功的只有 5 个。</p>
+<p class="src"><a href="https://huggingface.co/papers/2612.40532">Hugging Face Papers</a></p>
+</li>
+<li>
+<h3><a href="https://huggingface.co/papers/2612.35524">Omni-Agent：用封闭的数据形态覆盖开放的模态集合，无需训练即可读多种仪器数据</a></h3>
+<p class="why">开源 harness。相对只用工具的智能体，难任务上的感知平均提高 10.1 个百分点，总体答案准确率平均提高 8.8 个百分点，十个骨干上都有提升。</p>
+<p class="src"><a href="https://huggingface.co/papers/2612.35524">Hugging Face Papers</a></p>
+</li>
+<li>
+<h3><a href="https://huggingface.co/papers/2612.41368">RSI-Galaxy：按任务演化智能体 harness，再把通过的轨迹蒸馏进一个通用智能体</a></h3>
+<p class="why">在 DeepSeek-V4.1-Flash-1017 上，相对 ReAct 的即插即用演化使 AutomationBench 提高 6.33 个百分点。蒸馏进 Qwen3.6-27B 后，三项基准都高于 Static Pass@4。</p>
+<p class="src"><a href="https://huggingface.co/papers/2612.41368">Hugging Face Papers</a></p>
+</li>
+<li>
+<h3><a href="https://huggingface.co/papers/2612.40097">智能体用自然语言交接状态时，16.8% 的单步交接出现无依据的主张地位变化</a></h3>
+<p class="why">360 个任务、六个公开语料。要求可能被写成建议，未决问题可能被写成结论。即使被问到的主题仍可恢复，智能体也会推翻 32.7% 的基于完整记录的决定。</p>
+<p class="src"><a href="https://huggingface.co/papers/2612.40097">Hugging Face Papers</a></p>
+</li>
+<li>
+<h3><a href="https://huggingface.co/papers/2612.40749">在线策略自蒸馏：起作用的是教师与学生的反思程度差，而不是参考解答本身</a></h3>
+<p class="why">作者提出 Epistemic Contrast Law，并给出不依赖参考解答或验证器的 EpiC。在六个模型、三种模型家族的 14 组配置上，EpiC 都优于基座，并超过标准 OPSD。</p>
+<p class="src"><a href="https://huggingface.co/papers/2612.40749">Hugging Face Papers</a></p>
+</li>
+<li>
+<h3><a href="https://huggingface.co/papers/2612.39025">BenchImpossible：通用编程智能体也能从电表、包装袋等侧信道还原隐藏信息</a></h3>
+<p class="why">60 个推断任务、五种真实场景。15 个智能体配置中，GPT-6.3 Astra 平均通过率 77.2%，三次尝试里至少解出 51/60。</p>
+<p class="src"><a href="https://huggingface.co/papers/2612.39025">Hugging Face Papers</a></p>
+</li>
+</ol>
+</section>
+    <footer class="colophon">共用模板 v1 · 请勿改版 · 生成于 2026-12-26 08:09（上海时间）</footer>
+  </article>
+</body>
+</html>
