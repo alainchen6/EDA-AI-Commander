@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI早报 · 2026-12-29</title>
+  <style>
+    :root {
+      --bg: #efebe3;
+      --paper: #fffcf7;
+      --ink: #1b1814;
+      --muted: #6d675c;
+      --line: #e4ddd0;
+      --accent: #9c3b16;
+      --p0: #9c3b16;
+      --p0-bg: #f8ebe4;
+      --p1: #215246;
+      --p1-bg: #e7f0ec;
+      --p2: #5c574e;
+      --p2-bg: #eeebe4;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "Source Han Sans SC", "Noto Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "WenQuanYi Micro Hei", sans-serif;
+      font-size: 16px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    .sheet {
+      max-width: 720px;
+      margin: 32px auto;
+      background: var(--paper);
+      padding: 40px 40px 32px;
+      border-radius: 6px;
+      box-shadow: 0 1px 2px rgba(27, 24, 20, 0.04), 0 12px 32px rgba(27, 24, 20, 0.06);
+    }
+    header.mast {
+      border-bottom: 2px solid var(--ink);
+      padding-bottom: 20px;
+      margin-bottom: 28px;
+    }
+    .kicker {
+      margin: 0 0 8px;
+      font-size: 11px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 600;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      line-height: 1.2;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+    .meta {
+      margin: 0;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .lede {
+      margin: 0 0 32px;
+      font-size: 18px;
+      line-height: 1.7;
+    }
+    section.group { margin: 0 0 32px; }
+    section.group h2 {
+      margin: 0 0 14px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .pill {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 999px;
+      letter-spacing: 0.06em;
+    }
+    .pill.p0 { color: var(--p0); background: var(--p0-bg); }
+    .pill.p1 { color: var(--p1); background: var(--p1-bg); }
+    .pill.p2 { color: var(--p2); background: var(--p2-bg); }
+    ol.items {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    ol.items li {
+      padding: 14px 0;
+      border-top: 1px solid var(--line);
+    }
+    ol.items li:last-child { padding-bottom: 0; }
+    ol.items h3 {
+      margin: 0 0 6px;
+      font-size: 17px;
+      font-weight: 650;
+      line-height: 1.4;
+    }
+    ol.items h3 a {
+      color: var(--ink);
+      text-decoration: none;
+    }
+    ol.items h3 a:hover { color: var(--accent); }
+    .why { margin: 0 0 8px; color: var(--ink); }
+    .src { margin: 0; font-size: 13px; }
+    .src a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
+    .empty {
+      padding: 20px 0 8px;
+      color: var(--muted);
+      font-size: 16px;
+    }
+    .source-updates {
+      margin: 8px 0 28px;
+      padding: 14px 16px;
+      background: #f3efe6;
+      border-left: 3px solid var(--ink);
+      font-size: 14px;
+    }
+    .source-updates .label {
+      display: block;
+      font-size: 11px;
+      letter-spacing: 0.12em;
+      color: var(--muted);
+      margin-bottom: 6px;
+      font-weight: 600;
+    }
+    footer.colophon {
+      border-top: 1px solid var(--line);
+      margin-top: 12px;
+      padding-top: 16px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+    @media (max-width: 640px) {
+      .sheet { margin: 0; padding: 28px 20px 24px; border-radius: 0; box-shadow: none; }
+      h1 { font-size: 24px; }
+      .lede { font-size: 17px; }
+    }
+    @media print {
+      body { background: #fff; }
+      .sheet { margin: 0; padding: 0; box-shadow: none; max-width: none; }
+    }
+  </style>
+</head>
+<body>
+  <article class="sheet">
+    <header class="mast">
+      <p class="kicker">工作日早报</p>
+      <h1>AI早报</h1>
+      <p class="meta">2026年12月29日 星期二 · 2026-12-28 08:00 – 2026-12-29 08:00（上海时间）</p>
+    </header>
+    <p class="lede">过去 24 小时没有新的旗舰模型、API 或重要推理引擎发布。最值得看的是两份开放训练记录：Basil 1B，从零训练的 1B 块扩散推理语言模型，公开了中间检查点和训练流程；以及 MinervaE，总参数 20B、每 token 激活 3B 的多语 MoE，公开了训练数据和中间检查点。同一窗口还有 Angle-Scheduled Muon 改写优化器的角步长，以及 NumericBridge 诊断 GPU 与 NPU 之间的数值差异。补入一篇页面标注为 2026-12-19 的工程笔记：在单台 128 GB 的 GB10 上，把 510 GB 的 DeepSeek-V4.1-Flash-1214 单请求解码从 12.4 tok/s 提到 37.3 tok/s。</p>
+<section class="group"><h2><span class="pill p1">P1 建议看</span></h2>
+<ol class="items">
+<li>
+<h3><a href="https://huggingface.co/papers/2612.37545">Basil 1B：从零训练的 1B 块扩散推理语言模型，公开中间检查点与完整训练流程</a></h3>
+<p class="why">Basil 1B 是面向数学、代码和科学推理的块扩散语言模型。预训练和微调约用 89B token、单节点约 1,500 个 H200 GPU 小时；含强化学习的整条流程约 2×10^21 FLOPs。结构上，它在 32 个 token 的块内做均匀状态扩散，扩散 Transformer 的中间层循环使用，并在去噪轮次之间做自条件。监督微调之后再用强化学习后训练，分别训练三个领域专家后合并，并对合并后的更新做缩放，避免相加破坏模型。论文称，在四个推理基准上，它达到参数量 1.7B 到 8B、训练算力为其 55 到 185 倍的扩散模型的水平，并超过同尺寸自回归模型。自推测解码和专用推理引擎让它一次前向提交多个 token：在一张 H200 上，最佳准确率对应约 900 token/s，FP8 下超过 1,400 token/s。作者表示同时放出中间检查点、训练流程、数据配比和后训练轨迹。</p>
+<p class="src"><a href="https://huggingface.co/papers/2612.37545">Hugging Face Papers</a></p>
+</li>
+<li>
+<h3><a href="https://huggingface.co/papers/2612.27322">MinervaE：开源多语 MoE，总参数 20B、每 token 激活 3B，以英语和意大利语为双枢纽语言</a></h3>
+<p class="why">MinervaE 在约 8.3T token、24 种欧洲语言上预训练，英语和意大利语作为枢纽语言。论文给出面向意大利语形态和分词效率的双枢纽分词器，以及逐步提高数据质量的三阶段预训练。作者称会公开训练数据、中间检查点和文档，并称模型在意大利语语言与文化基准上领先。这是一份可复查的多语训练案例，而不是只给最终权重的发布。</p>
+<p class="src"><a href="https://huggingface.co/papers/2612.27322">Hugging Face Papers</a></p>
+</li>
+<li>
+<h3><a href="https://huggingface.co/papers/2612.34357">Angle-Scheduled Muon：把 Muon 隐含的角步长衰减换成显式日程</a></h3>
+<p class="why">Muon 对动量做正交化，因此每个矩阵更新的范数由学习率和矩阵形状固定。论文观察到权重范数在训练中持续增大，而更新范数几乎不变，于是即使学习率不变，每次更新相对权重的比例也在缩小；作者把这称为隐含步长衰减，角步长由权重增长决定，而不是由学习率日程决定。Angle-Scheduled Muon 保留 Muon 的正交化更新方向，把每次更新的长度设为当前权重范数的指定比例，使各权重矩阵遵循同一角步长日程。它是 Muon 的即插即用改动，只增加范数计算，不增加正交化或梯度计算。论文称在语言建模和图像分类上稳定优于 Muon 及近期变体，额外开销有限。</p>
+<p class="src"><a href="https://huggingface.co/papers/2612.34357">Hugging Face Papers</a></p>
+</li>
+<li>
+<h3><a href="https://huggingface.co/papers/2612.41334">NumericBridge：开源框架，诊断并缓解 GPU 与 NPU 软件栈之间的数值差异</a></h3>
+<p class="why">同一大模型在现有 GPU 与 NPU 栈之间迁移时，预测和参数更新都可能变化。NumericBridge 覆盖推理、监督微调和强化学习中的这类差异。给定一条自然语言请求，智能体可以同时改两边环境、跑实验、定位原因、实现并验证修复，并起草上游拉取请求。论文称，到 2026 年 12 月，社区记录了 1,109 个案例、677 个问题和 279 个经过验证的修复；贡献者向 21 个上游项目提交了 45 个拉取或合并请求，其中 3 个已合并。</p>
+<p class="src"><a href="https://huggingface.co/papers/2612.41334">Hugging Face Papers</a></p>
+</li>
+<li>
+<h3><a href="https://huggingface.co/papers/2612.40423">JunctionAgent：给 CAD 智能体补上薄壁零件连接处的证据，连接错误减少 65%</a></h3>
+<p class="why">编码智能体可以从三维扫描写出可编辑的 CAD 程序，但在薄壁零件上往往整体形状对、连接处错：墙、筋和凸台相交的地方，圆角仍是尖的，筋没有接到墙上，加强筋缺失。这类错误几乎不改变 IoU 或 Chamfer 距离，智能体和常用基准都看不见。JunctionAgent 让智能体逐个检查连接处，并用一个无需训练的工具沿接缝切开候选模型的每个连接处，与扫描比较，每个连接处返回一个判定，并标明扫描无法判断的位置。作者为此建立 TWJ：带真实连接处标注的薄壁零件、虚拟扫描仪和经过验证的连接处指标。预先固定的配对测试中，在 112 个测试零件上，连接错误从 615 降到 217，减少 65%；没有连接错误的模型比例从 75% 升到 86%，运行时间相近。对照实验显示，通用测量工具没有可检出的收益，复查去掉了错误，而连接处证据比智能体自行复查节省约四分之一运行时间。</p>
+<p class="src"><a href="https://huggingface.co/papers/2612.40423">Hugging Face Papers</a></p>
+</li>
+</ol>
+</section>
+<section class="group"><h2><span class="pill p2">P2 知晓即可</span></h2>
+<ol class="items">
+<li>
+<h3><a href="https://huggingface.co/papers/2612.39241">SteerGen：用可判定的时序策略拒绝不合规动作，并给出可执行的纠正反馈</a></h3>
+<p class="why">论文提出声明式策略语言 WO-TDL，描述动作顺序以及动作数据之间的关系，并证明对每条 WO-TDL 策略，都可以判定一个拟议动作是否仍保留合规完成的可能。这些检查可预先算好。动作被拒绝时，系统给出替代参数、前置动作短序列，或说明目标动作为何不可能，并扩展到对抗性工具返回。在 τ²-bench 和 MANTRA 上，相对最强基线，任务完成准确率最多提高 18.4 个百分点。</p>
+<p class="src"><a href="https://huggingface.co/papers/2612.39241">Hugging Face Papers</a></p>
+</li>
+<li>
+<h3><a href="https://huggingface.co/papers/2612.40707">BenchSage：把自然语言需求变成经过执行验证的智能体基准</a></h3>
+<p class="why">流水线把 15 个领域、1,167 篇基准论文和仓库蒸馏成 269 个可复用技能，再由相互独立的智能体在构造前审查计划、在完成后通过执行验证任务。作者在编码和科学发现上构造了 30 个基准、评测 14 个求解模型。基线方法生成的任务偏容易，多数模型得分高于 81%，排序可靠性接近零；BenchSage 的任务区分度、半分信度和模型评判有效性更高。</p>
+<p class="src"><a href="https://huggingface.co/papers/2612.40707">Hugging Face Papers</a></p>
+</li>
+<li>
+<h3><a href="https://huggingface.co/papers/2612.35525">TRACER：按后续注意力敏感度校准量化后的 K/V，减轻因果世界模型的长程漂移</a></h3>
+<p class="why">把权重-激活量化直接用于因果世界模型，长程滚动时画面会明显变差。作者把漂移归因于因果上下文传播：每个视频块的 K/V 只写入缓存一次，随后被后续块在多个去噪步骤中反复读取。TRACER 衡量未来块的注意力输出对缓存各通道扰动的敏感度，把有限的低秩修正预算分给影响最大的误差方向，并在自生成的量化轨迹上用两遍回放做闭式校准。在四个世界模型和四种量化器上，论文称画质都有改善；W4A8 下相对 BF16，端到端延迟最多降低 30.7%，峰值内存降低 59.0%。</p>
+<p class="src"><a href="https://huggingface.co/papers/2612.35525">Hugging Face Papers</a></p>
+</li>
+<li>
+<h3><a href="https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/">补入：单台 GB10 上优化 DeepSeek-V4.1-Flash-1214 推理，单请求从 12.4 tok/s 提到 37.3 tok/s</a></h3>
+<p class="why">补入。原文页面标注发布于 2026-12-19；候选记录的时间是 2026-12-28 06:55（上海时间），对应后来的讨论收录，不是原文发布日。笔记写的是在一块 GB10、128 GB 统一内存上运行约 510 GB 的 DeepSeek-V4.1-Flash-1214：作者基于 fly9i 的 spark-engine 做分支，结合专家量化、推测解码、SSD 卸载和计算与读取重叠。12 个提示的混合上，单请求从使用 DeepSeek 原始 4-bit 权重时的 12.4 tok/s 提到 37.3 tok/s；该混合中代码提示约 50 tok/s，散文约 27 tok/s。作者称打开思考后，GPQA Diamond 为 92.9%。文中给出的阶段速度是：原始权重约 8.4 到 9.5 tok/s，推测解码后 12.4，2-bit 专家后 30.3，批量并提前一层读取 SSD 后 34.9，计算与读取重叠后 37.3。</p>
+<p class="src"><a href="https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/">Runtime Notes</a></p>
+</li>
+</ol>
+</section>
+    <footer class="colophon">共用模板 v1 · 请勿改版 · 生成于 2026-12-29 08:09（上海时间）</footer>
+  </article>
+</body>
+</html>
