@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EDA早报 · 2026-12-30</title>
+  <style>
+    :root {
+      --bg: #efebe3;
+      --paper: #fffcf7;
+      --ink: #1b1814;
+      --muted: #6d675c;
+      --line: #e4ddd0;
+      --accent: #9c3b16;
+      --p0: #9c3b16;
+      --p0-bg: #f8ebe4;
+      --p1: #215246;
+      --p1-bg: #e7f0ec;
+      --p2: #5c574e;
+      --p2-bg: #eeebe4;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "Source Han Sans SC", "Noto Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "WenQuanYi Micro Hei", sans-serif;
+      font-size: 16px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    .sheet {
+      max-width: 720px;
+      margin: 32px auto;
+      background: var(--paper);
+      padding: 40px 40px 32px;
+      border-radius: 6px;
+      box-shadow: 0 1px 2px rgba(27, 24, 20, 0.04), 0 12px 32px rgba(27, 24, 20, 0.06);
+    }
+    header.mast {
+      border-bottom: 2px solid var(--ink);
+      padding-bottom: 20px;
+      margin-bottom: 28px;
+    }
+    .kicker {
+      margin: 0 0 8px;
+      font-size: 11px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 600;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      line-height: 1.2;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+    .meta {
+      margin: 0;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .lede {
+      margin: 0 0 32px;
+      font-size: 18px;
+      line-height: 1.7;
+    }
+    section.group { margin: 0 0 32px; }
+    section.group h2 {
+      margin: 0 0 14px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .pill {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 999px;
+      letter-spacing: 0.06em;
+    }
+    .pill.p0 { color: var(--p0); background: var(--p0-bg); }
+    .pill.p1 { color: var(--p1); background: var(--p1-bg); }
+    .pill.p2 { color: var(--p2); background: var(--p2-bg); }
+    ol.items {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    ol.items li {
+      padding: 14px 0;
+      border-top: 1px solid var(--line);
+    }
+    ol.items li:last-child { padding-bottom: 0; }
+    ol.items h3 {
+      margin: 0 0 6px;
+      font-size: 17px;
+      font-weight: 650;
+      line-height: 1.4;
+    }
+    ol.items h3 a {
+      color: var(--ink);
+      text-decoration: none;
+    }
+    ol.items h3 a:hover { color: var(--accent); }
+    .why { margin: 0 0 8px; color: var(--ink); }
+    .src { margin: 0; font-size: 13px; }
+    .src a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
+    .empty {
+      padding: 20px 0 8px;
+      color: var(--muted);
+      font-size: 16px;
+    }
+    .source-updates {
+      margin: 8px 0 28px;
+      padding: 14px 16px;
+      background: #f3efe6;
+      border-left: 3px solid var(--ink);
+      font-size: 14px;
+    }
+    .source-updates .label {
+      display: block;
+      font-size: 11px;
+      letter-spacing: 0.12em;
+      color: var(--muted);
+      margin-bottom: 6px;
+      font-weight: 600;
+    }
+    footer.colophon {
+      border-top: 1px solid var(--line);
+      margin-top: 12px;
+      padding-top: 16px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+    @media (max-width: 640px) {
+      .sheet { margin: 0; padding: 28px 20px 24px; border-radius: 0; box-shadow: none; }
+      h1 { font-size: 24px; }
+      .lede { font-size: 17px; }
+    }
+    @media print {
+      body { background: #fff; }
+      .sheet { margin: 0; padding: 0; box-shadow: none; max-width: none; }
+    }
+  </style>
+</head>
+<body>
+  <article class="sheet">
+    <header class="mast">
+      <p class="kicker">工作日早报</p>
+      <h1>EDA早报</h1>
+      <p class="meta">2026年12月30日 星期三 · 2026-12-29 08:00 – 2026-12-30 08:00（上海时间）</p>
+    </header>
+    <p class="lede">过去 24 小时没有达到收录门槛的新产品、开源进展或方法发布。补扫中首次进入候选的内容里，有四条值得看：AI 编码智能体在两名设计人员监督下，用三天完成一颗 28 nm 注意力加速器从规格到流片，硅上测量与参考模型逐位一致；ScalePattern 从自然语言设计规则生成带规则标签的 DRC 测试图形；Siderix 把软件规格编译成可综合 RTL，并用开源的 Wi-Fi 8 系统做了板上实测；SliceForge 按 FPGA 的 slice 而不是 LUT 做乘法器综合。另有两篇形式验证方法列为知晓即可。这些都是补入，已标明原发布日期。</p>
+<section class="group"><h2><span class="pill p1">P1 建议看</span></h2>
+<ol class="items">
+<li>
+<h3><a href="https://arxiv.org/abs/2612.43926">补入：AI 编码智能体在监督下用三天完成 28 nm 注意力加速器，从规格做到流片并经硅上测量</a></h3>
+<p class="why">补入（原发布 2026-12-27；今日扫描首次进入候选）。论文记录的是智能体主导、人工监督的完整实现路径，而不是只生成一段 RTL。智能体在两名设计人员监督下，写出参考模型、RTL 和测试平台，并完成综合、布局和布线，三天内把一颗计算单个 INT8 注意力头的加速器做到流片。芯片为 28 nm CMOS，核心面积 0.31 mm²，在 0.95 V 下最高 390 MHz。硅上测量在 14 组输入的全部 458,752 个数值上，与参考模型逐位一致。更新的智能体随后做了重设计：算术、SRAM 和综合逻辑面积保持不变，仿真结果与已流片设计一致，乘法器利用率从 28.3% 提高到 98.5%，相同时钟下算完一个注意力头快 13.91 倍。公开仓库说明，只有较早的 SPI 版本已经流片；这次重设计仍停留在 RTL 仿真和结构 CDC 检查，尚未做物理实现和硬件验证。RTL、参考模型和芯片输出记录以 MIT 许可公开。对关心智能体能否真正走完实现流程的工具开发者，这是一份有硅上对照、也写清了重设计尚未流片的案例。</p>
+<p class="src"><a href="https://arxiv.org/abs/2612.43926">arXiv</a></p>
+</li>
+<li>
+<h3><a href="https://arxiv.org/abs/2612.42514">补入：ScalePattern 从自然语言设计规则生成带规则标签的 DRC 测试图形</a></h3>
+<p class="why">补入（原发布 2026-12-26；今日扫描首次进入候选）。用自然语言设计规则手册去核对 DRC 规则文件，需要大量标明通过或违例的测试图形；手工编写费时，直接让大模型写脚本又容易偏离规则边界，而且代码难审查。ScalePattern 先用一种不含坐标、便于人工审查的符号图形表示，描述多层版图族。大模型规划器依据离线的规则手册知识库和规则依赖图，生成并扩展拓扑多样的这类表示，再在数据库单位网格上用精确的整数约束规划求解，按边界优先压缩余量，并增加几何多样性，这一步不再消耗模型 token。在 179 条 ASAP7 7 nm 规则和 100 条较难的商业 14 nm 规则上，经 Calibre 检查，ASAP7 上零余量边界比例为 77.8% 到 79.8%，直接使用前沿智能体为 28.5%；物理多样性扩大 4.1 到 5.6 倍，每个已验证版图的在线 token 成本下降 7.4 到 12.7 倍。一个直接综合失败的 35B 开放权重模型，也能导出 177/179 条规则的图形。这针对的是 DRC 规则文件的资格确认，而不是日常跑 DRC 本身。摘要未给出代码发布信息。</p>
+<p class="src"><a href="https://arxiv.org/abs/2612.42514">arXiv</a></p>
+</li>
+<li>
+<h3><a href="https://arxiv.org/abs/2612.44380">补入：Siderix 从一份可执行的 Rust 规格编译并验证整套 Wi-Fi 8 FPGA 逻辑，系统已开源</a></h3>
+<p class="why">补入（原发布 2026-12-28；今日扫描首次进入候选）。高层综合通常仍要求工程师按硬件结构来写或改代码。Siderix 把自己定位为确定性的软件到 RTL 编译器：调度程序、绑定硬件资源，生成可综合 RTL，并与源程序做多层次协同验证，再交给下游 FPGA 或 ASIC 流程。论文用它从一份可执行 Rust 规格，编译并验证了 SWiFi 的整套 FPGA 逻辑，包括多代 Wi-Fi 物理层、自主低 MAC、绕过 CPU 的 100 GbE 数据通路、在线 WPA3 加密和信道状态信息导出，过程中没有手写协议 RTL。系统在单块 AMD RFSoC 4x2 上以 250 MHz 运行，与未修改的商用 Wi-Fi 7 手机做过空口测试：5 GHz 单链路 WPA3 4096-QAM 下行 UDP 为 1125.6 Mb/s，TCP 为 667.3 Mb/s。完整系统以 GPL-3.0-or-later 开源；编译器本身按官网是可评估的工具链，不是这份开源系统的一部分。对做 FPGA 流程和高层综合的人，这是一条从软件规格直接得到可实现 RTL 的替代路径，但编译器能否自行复现，还取决于能否拿到该工具链。</p>
+<p class="src"><a href="https://arxiv.org/abs/2612.44380">arXiv</a></p>
+</li>
+<li>
+<h3><a href="https://arxiv.org/abs/2612.44618">补入：SliceForge 按 FPGA 的 slice 而不是 LUT 数量综合软乘法器</a></h3>
+<p class="why">补入（原发布 2026-12-28；今日扫描首次进入候选）。FPGA 软乘法器的压缩树优化通常以查找表数量为目标，但器件按 slice 分配逻辑：一个 slice 把其中的查找表位置绑在同一条进位链和固定的输出预算上。论文举例，在 Virtex-7 上，两个查找表数量相同的 4×4 乘法器分别占用 6 个和 3 个 slice。SliceForge 用 slice 同时作为代价单位和算术库的基础，从精确的 slice 模型导出 SliceTile 库，再用一个整数线性规划同时完成部分积铺砌、压缩调度和打包，并输出保持该打包的相对布局宏。在 Virtex-7 上，面积优先版本比以查找表为目标的 Vivado IP 少用 34% 的 slice，关键路径延迟高 18%；比一种以查找表为目标的已有整数规划方法少用 30% 的 slice，延迟低 17%。速度优先版本比该 IP 少用 16% 的 slice，延迟低 3%。收益在另外三款 7 系列器件上仍然成立，在 UltraScale+ 上按八个位置的 slice 建模时，比该 IP 少用 39% 的 slice；一个 CNN 加速器的 slice 数也减少 29%。代码以 MIT 许可公开，求解依赖 Gurobi，面积和延迟测量使用 Vivado。</p>
+<p class="src"><a href="https://arxiv.org/abs/2612.44618">arXiv</a></p>
+</li>
+</ol>
+</section>
+<section class="group"><h2><span class="pill p2">P2 知晓即可</span></h2>
+<ol class="items">
+<li>
+<h3><a href="https://arxiv.org/abs/2612.42169">补入：混合形式验证浮点设计时，把数学层证明交给 AI 完成</a></h3>
+<p class="why">补入（原发布 2026-12-25；今日扫描首次进入候选）。要证明浮点硬件算术设计完全正确，需要证明它符合 IEEE-754。位级模型检查处理不了其中的实数数学，交互式定理证明器如 Lean 4 适合这类数学证明，但从 RTL 往上证明复杂设计仍很费人工。模型检查与定理证明器结合的混合方法是已有路线，定理证明一侧仍要大量人工。这篇工作把 AI 安排到数学层证明上，并用一个浮点平方根硬件设计做了说明。摘要没有给出证明规模、人工介入程度或代码是否公开，因此更适合作为方法线索，而不是已经可替换现有浮点验证流程的结论。</p>
+<p class="src"><a href="https://arxiv.org/abs/2612.42169">arXiv</a></p>
+</li>
+<li>
+<h3><a href="https://arxiv.org/abs/2612.42670">补入：Souffleur 用求解器、大模型和 Lean 处理求解器难以判定的 SMT 查询，且不信任大模型</a></h3>
+<p class="why">补入（原发布 2026-12-19；今日扫描首次进入候选）。SMT 求解器是自动验证的基础，但有些查询需要归纳、模块化论证，或无穷域上的满足模型，求解器搜索在实际时限内给不出结论。Souffleur 让大模型提出提示和候选模型，由求解器测试和检查；只有求解器做不到的部分才交给 Lean 证明，范围可以从一条提示到整个查询。每个答案走四条认证路径之一，论文证明这些路径对可满足和不可满足的答案都可靠。检查程序把 Lean 证明当作不可信程序，对照翻译得到的命题，并在 Lean 内核中重放。在 54 种 SMT-LIB 逻辑、858 条求解器难例上，这些题没有任何 SMT-COMP 参赛求解器能在 60 秒内解出；Souffleur 在 20 分钟内解出 767 条，其中 568 条是此前没有任何 SMT-COMP 参赛求解器解出的。同期一组先进求解器的组合解出 128 条。它面向通用 SMT，不是专门的硬件验证工具，但对依赖 SMT 的形式验证流程有参考价值。摘要未给出代码发布信息。</p>
+<p class="src"><a href="https://arxiv.org/abs/2612.42670">arXiv</a></p>
+</li>
+</ol>
+</section>
+<aside class="source-updates"><span class="label">信源变更</span>今日扫描 41 个源，全部成功。日常窗口 4 条均未达收录门槛：Motul 高管访谈谈的是润滑油和数据中心冷却液；High-NA EUV 钌互连是 IEDM 工艺与器件结果，没有新的设计工具或流程；Menta 总裁访谈介绍既有 eFPGA IP 和编程工具链，没有新的产品发布；Semiconductor Engineering 的年度视频汇总是对年内访谈的整理，不是新进展。补扫 226 条中，208 条此前已进入候选并筛选过，不再重报。今日首次出现的 18 条里，收录 Vibe-Attention、ScalePattern、SWiFi/Siderix、SliceForge，以及浮点混合形式验证和 Souffleur。未收录：Axilicon 的新编号 2612.42020 与 12 月 15 日已报的同名框架是同一工作，早先条目后来被撤回后重新提交，不重复收录；ArchLean 是 RTL 之前的体系结构仿真与审计，不改变 EDA 工具流程；Vibe-LCAO-DFT 是原子尺度密度泛函计算代码；其余为 LLM 推理硬件、端侧调度、量化格式，以及把 DFT 误匹配到监督微调缩写的机器学习论文。今日无新增或停用信源。</aside>
+    <footer class="colophon">共用模板 v1 · 请勿改版 · 生成于 2026-12-30 08:12（上海时间）</footer>
+  </article>
+</body>
+</html>
