@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EDA早报 · 2027-01-01</title>
+  <style>
+    :root {
+      --bg: #efebe3;
+      --paper: #fffcf7;
+      --ink: #1b1814;
+      --muted: #6d675c;
+      --line: #e4ddd0;
+      --accent: #9c3b16;
+      --p0: #9c3b16;
+      --p0-bg: #f8ebe4;
+      --p1: #215246;
+      --p1-bg: #e7f0ec;
+      --p2: #5c574e;
+      --p2-bg: #eeebe4;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "Source Han Sans SC", "Noto Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "WenQuanYi Micro Hei", sans-serif;
+      font-size: 16px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    .sheet {
+      max-width: 720px;
+      margin: 32px auto;
+      background: var(--paper);
+      padding: 40px 40px 32px;
+      border-radius: 6px;
+      box-shadow: 0 1px 2px rgba(27, 24, 20, 0.04), 0 12px 32px rgba(27, 24, 20, 0.06);
+    }
+    header.mast {
+      border-bottom: 2px solid var(--ink);
+      padding-bottom: 20px;
+      margin-bottom: 28px;
+    }
+    .kicker {
+      margin: 0 0 8px;
+      font-size: 11px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 600;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      line-height: 1.2;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+    .meta {
+      margin: 0;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .lede {
+      margin: 0 0 32px;
+      font-size: 18px;
+      line-height: 1.7;
+    }
+    section.group { margin: 0 0 32px; }
+    section.group h2 {
+      margin: 0 0 14px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .pill {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 999px;
+      letter-spacing: 0.06em;
+    }
+    .pill.p0 { color: var(--p0); background: var(--p0-bg); }
+    .pill.p1 { color: var(--p1); background: var(--p1-bg); }
+    .pill.p2 { color: var(--p2); background: var(--p2-bg); }
+    ol.items {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    ol.items li {
+      padding: 14px 0;
+      border-top: 1px solid var(--line);
+    }
+    ol.items li:last-child { padding-bottom: 0; }
+    ol.items h3 {
+      margin: 0 0 6px;
+      font-size: 17px;
+      font-weight: 650;
+      line-height: 1.4;
+    }
+    ol.items h3 a {
+      color: var(--ink);
+      text-decoration: none;
+    }
+    ol.items h3 a:hover { color: var(--accent); }
+    .why { margin: 0 0 8px; color: var(--ink); }
+    .src { margin: 0; font-size: 13px; }
+    .src a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
+    .empty {
+      padding: 20px 0 8px;
+      color: var(--muted);
+      font-size: 16px;
+    }
+    .source-updates {
+      margin: 8px 0 28px;
+      padding: 14px 16px;
+      background: #f3efe6;
+      border-left: 3px solid var(--ink);
+      font-size: 14px;
+    }
+    .source-updates .label {
+      display: block;
+      font-size: 11px;
+      letter-spacing: 0.12em;
+      color: var(--muted);
+      margin-bottom: 6px;
+      font-weight: 600;
+    }
+    footer.colophon {
+      border-top: 1px solid var(--line);
+      margin-top: 12px;
+      padding-top: 16px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+    @media (max-width: 640px) {
+      .sheet { margin: 0; padding: 28px 20px 24px; border-radius: 0; box-shadow: none; }
+      h1 { font-size: 24px; }
+      .lede { font-size: 17px; }
+    }
+    @media print {
+      body { background: #fff; }
+      .sheet { margin: 0; padding: 0; box-shadow: none; max-width: none; }
+    }
+  </style>
+</head>
+<body>
+  <article class="sheet">
+    <header class="mast">
+      <p class="kicker">工作日早报</p>
+      <h1>EDA早报</h1>
+      <p class="meta">2027年1月1日 星期五 · 2026-12-31 08:00 – 2027-01-01 08:00（上海时间）</p>
+    </header>
+    <p class="lede">今天的重点是开源前端 Surelog 2.4：它新增 surelog-mcp，让智能体可以通过 MCP 浏览 SystemVerilog、VHDL 及混合语言设计，预览和应用源码修改后重新编译。另外补入三篇首次进入候选的 HLS 与设计空间探索论文，均已标明原发布日期。</p>
+<section class="group"><h2><span class="pill p1">P1 建议看</span></h2>
+<ol class="items">
+<li>
+<h3><a href="https://github.com/chipsalliance/Surelog/releases/tag/v2.4">Surelog 2.4：新增 surelog-mcp 服务，并加入保留源码位置信息的 -sourceview</a></h3>
+<p class="why">chipsalliance 的 Surelog 是开源 SystemVerilog/VHDL 前端（输出 UHDM，供 Yosys 等下游使用）。2.4 版的发布说明里有两项不只是修补丁：一是 surelog-mcp，一个用于浏览 SV、VHDL 和混合语言设计的 MCP 服务器，后续 PR 又加入 preview_edit、apply_edit 和 recompile，也就是智能体可以先预览修改，再应用到源码并重新编译（暂不在 Windows 上构建）；二是「源码感知编辑」第 2 阶段，新增 -sourceview 选项，并配了文档和经由 UHDM 的自校验测试。VHDL-2019 与 SV/VHDL 混合设计的自校验用例也在持续增加，docs/VHDL.md 写明了目前支持和不支持的内容。对工具开发者来说，这是开源 HDL 前端第一次直接把设计导航和源码修改做成智能体可调用的接口，值得看接口设计和它对源码位置信息的保证。</p>
+<p class="src"><a href="https://github.com/chipsalliance/Surelog/releases/tag/v2.4">GitHub · chipsalliance/Surelog</a></p>
+</li>
+<li>
+<h3><a href="https://arxiv.org/abs/2612.48893">补入：EvolveHLS 让智能体在仓库规模上直接改写开源 HLS 编译器 Bambu 的启发式代码，并把改写结果迁移到同类设计</a></h3>
+<p class="why">补入（原发布 2026-12-31）。HLS 的分配、调度和绑定通常依赖人写的固定启发式，调参只能改它暴露出来的参数。EvolveHLS 用智能体流程加蒙特卡洛树搜索，逐个阶段改写开源编译器 PandA-Bambu 的启发式代码，同时调整超参数。在 30 个 PolyBench 基准上，针对单个设计演化时，加权延迟-面积代价平均比原编译器低 45.1%，但每个设计要 39.3 小时；在同样 11.4 小时的预算下，比 OpenTuner 调参低 10.8%。为了降低成本，它先离线把设计分成若干族，每族只演化一个代表；新设计只需用原编译器跑一次来归类，不需要调参、演化，也不消耗 token。这样在未见过的设计上平均代价降低 29.9%，每个设计 23.3 分钟，比逐设计演化快约 101 倍，比 OpenTuner 快约 30 倍。对做 HLS 和编译器类 EDA 工具的人来说，这说明启发式代码本身也可以按设计族自动改写，而不只是调参数。</p>
+<p class="src"><a href="https://arxiv.org/abs/2612.48893">arXiv</a></p>
+</li>
+</ol>
+</section>
+<section class="group"><h2><span class="pill p2">P2 知晓即可</span></h2>
+<ol class="items">
+<li>
+<h3><a href="https://arxiv.org/abs/2612.47315">补入：SailDSE 根据搜索进度和剩余预算决定何时调用语言模型，做硬件设计空间探索</a></h3>
+<p class="why">补入（原发布 2026-12-30）。在每个检查点，它在三种做法里选一种：继续数值搜索、调用一次语言模型，或开一个有上限的智能体会话，并在后续轮次复用得到的建议。在三个 Timeloop 负载上，任意时刻的搜索质量比贝叶斯优化高 47%–76%，最终设计在能耗、周期、面积或综合指标上好 26%–39%；与近期一种语言模型智能体方法相比，平均质量相近，模型调用成本低 43%。适合关心如何控制 AI 辅助 DSE token 开销的人参考，目前只在加速器架构级的 Timeloop 上做了验证。</p>
+<p class="src"><a href="https://arxiv.org/abs/2612.47315">arXiv</a></p>
+</li>
+<li>
+<h3><a href="https://arxiv.org/abs/2612.48024">补入：SwizzleFFT 把 GPU 的 XOR 交织布局搬到 HLS，做成可复用的蝶形变换存储分区库</a></h3>
+<p class="why">补入（原发布 2026-12-30）。HLS 里并行蝶形运算常因存储体冲突需要手写分区和选择逻辑。这个库用线性布局在编译期检查读写模式是否落在不同存储体，证明并达到存储体地址所需的最少二输入 XOR 数量，并用常量存储体索引让 HLS 调度器识别出无冲突访问。在 Alveo U280 上与专家手写 HLS 基线相比，FFT 吞吐最高提高 7.64 倍；FHT 在 DSP 数相同的情况下吞吐最高提高 2.78 倍；1,024 点 NTT 的 LUT 最多减少 40.2%。对 FPGA/HLS 开发者来说，这是一种可复用的存储分区写法，但摘要没有说明库是否开源。</p>
+<p class="src"><a href="https://arxiv.org/abs/2612.48024">arXiv</a></p>
+</li>
+</ol>
+</section>
+<aside class="source-updates"><span class="label">信源变更</span>今日扫描 41 个源，38 个成功；GHDL、sv-lang 和 open-pdk 的 GitHub Releases 因 GitHub API 限流读取失败（临时问题，不停用，下次扫描会再读）。日常窗口 4 条中，Surelog 2.4 收录；其余 3 条未达门槛：SemiWiki 关于华为 LogicFolding 的文章讲的是三维集成工艺，不涉及 EDA 工具；SemiWiki 介绍 Synopsys TCAD Sentaurus II 的文章属于厂商宣传，相关 TCAD 平台发布此前已经筛过；Semiconductor Engineering 的两周回顾以市场和出口管制新闻为主。补扫 206 条中，196 条此前已进入候选并筛选过，不再重报；首次出现的 10 条里收录 3 篇论文（EvolveHLS、SailDSE、SwizzleFFT），其余为材料计算、车辆路径、具体 USB 控制器实现和通用形式化论文，与 EDA 工具关系不大。今日无新增或停用信源。</aside>
+    <footer class="colophon">共用模板 v1 · 请勿改版 · 生成于 2027-01-01 08:07（上海时间）</footer>
+  </article>
+</body>
+</html>
