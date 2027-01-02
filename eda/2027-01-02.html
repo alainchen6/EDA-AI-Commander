@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EDA早报 · 2027-01-02</title>
+  <style>
+    :root {
+      --bg: #efebe3;
+      --paper: #fffcf7;
+      --ink: #1b1814;
+      --muted: #6d675c;
+      --line: #e4ddd0;
+      --accent: #9c3b16;
+      --p0: #9c3b16;
+      --p0-bg: #f8ebe4;
+      --p1: #215246;
+      --p1-bg: #e7f0ec;
+      --p2: #5c574e;
+      --p2-bg: #eeebe4;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "Source Han Sans SC", "Noto Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "WenQuanYi Micro Hei", sans-serif;
+      font-size: 16px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    .sheet {
+      max-width: 720px;
+      margin: 32px auto;
+      background: var(--paper);
+      padding: 40px 40px 32px;
+      border-radius: 6px;
+      box-shadow: 0 1px 2px rgba(27, 24, 20, 0.04), 0 12px 32px rgba(27, 24, 20, 0.06);
+    }
+    header.mast {
+      border-bottom: 2px solid var(--ink);
+      padding-bottom: 20px;
+      margin-bottom: 28px;
+    }
+    .kicker {
+      margin: 0 0 8px;
+      font-size: 11px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 600;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      line-height: 1.2;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+    .meta {
+      margin: 0;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .lede {
+      margin: 0 0 32px;
+      font-size: 18px;
+      line-height: 1.7;
+    }
+    section.group { margin: 0 0 32px; }
+    section.group h2 {
+      margin: 0 0 14px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .pill {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 999px;
+      letter-spacing: 0.06em;
+    }
+    .pill.p0 { color: var(--p0); background: var(--p0-bg); }
+    .pill.p1 { color: var(--p1); background: var(--p1-bg); }
+    .pill.p2 { color: var(--p2); background: var(--p2-bg); }
+    ol.items {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    ol.items li {
+      padding: 14px 0;
+      border-top: 1px solid var(--line);
+    }
+    ol.items li:last-child { padding-bottom: 0; }
+    ol.items h3 {
+      margin: 0 0 6px;
+      font-size: 17px;
+      font-weight: 650;
+      line-height: 1.4;
+    }
+    ol.items h3 a {
+      color: var(--ink);
+      text-decoration: none;
+    }
+    ol.items h3 a:hover { color: var(--accent); }
+    .why { margin: 0 0 8px; color: var(--ink); }
+    .src { margin: 0; font-size: 13px; }
+    .src a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
+    .empty {
+      padding: 20px 0 8px;
+      color: var(--muted);
+      font-size: 16px;
+    }
+    .source-updates {
+      margin: 8px 0 28px;
+      padding: 14px 16px;
+      background: #f3efe6;
+      border-left: 3px solid var(--ink);
+      font-size: 14px;
+    }
+    .source-updates .label {
+      display: block;
+      font-size: 11px;
+      letter-spacing: 0.12em;
+      color: var(--muted);
+      margin-bottom: 6px;
+      font-weight: 600;
+    }
+    footer.colophon {
+      border-top: 1px solid var(--line);
+      margin-top: 12px;
+      padding-top: 16px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+    @media (max-width: 640px) {
+      .sheet { margin: 0; padding: 28px 20px 24px; border-radius: 0; box-shadow: none; }
+      h1 { font-size: 24px; }
+      .lede { font-size: 17px; }
+    }
+    @media print {
+      body { background: #fff; }
+      .sheet { margin: 0; padding: 0; box-shadow: none; max-width: none; }
+    }
+  </style>
+</head>
+<body>
+  <article class="sheet">
+    <header class="mast">
+      <p class="kicker">工作日早报</p>
+      <h1>EDA早报</h1>
+      <p class="meta">2027年1月2日 星期六 · 2027-01-01 08:00 – 2027-01-02 08:00（上海时间）</p>
+    </header>
+    <p class="lede">过去 24 小时没有达到门槛的新动态，今天全部是补入：开源形式验证工具 kepler-formal 加入基于 SVA 的性质证明（FPV），Cyclith 把 SystemVerilog RTL 转成 Rocq 中经内核认证的周期级模型，另有 HLS、模拟电路尺寸优化和 RTL 形式修复方面的三篇论文，均已标明原发布日期。</p>
+<section class="group"><h2><span class="pill p1">P1 建议看</span></h2>
+<ol class="items">
+<li>
+<h3><a href="https://github.com/keplertech/kepler-formal">补入：kepler-formal 新增 FPV 模式，用 Apache 2.0 开源工具证明 SystemVerilog 的 assert/assume/cover</a></h3>
+<p class="why">补入（原发布 2026-12-30）。kepler-formal 原本做网表 LEC 和时序等价检查（SEC），现在加入第三种模式 FPV：读入单个 SystemVerilog 设计，证明其中的 assert、检查 cover 能否到达，可以用命令行、YAML 配置或 Python API 调用。每条性质单独给出 proved、covered、inconclusive、unsupported、failed 等结果，退出码区分全部证明、部分证明、无结论、失败等情况，便于直接接进 CI 回归；断言失败时会生成波形、测试平台和一个可以在 Verilator 里复现的 debug.sh。作者说明目前还很早期：不支持多时钟、x 值和部分活性性质。对工具开发者来说，这是继 SymbiYosys 之后又一个不受许可证数量限制的开源 SVA 性质验证选项，并且从一开始就按 CI 和智能体调用设计接口。</p>
+<p class="src"><a href="https://github.com/keplertech/kepler-formal">GitHub · keplertech/kepler-formal（经 Hacker News）</a></p>
+</li>
+<li>
+<h3><a href="https://arxiv.org/abs/2612.49946">补入：Cyclith 把 SystemVerilog RTL 转换为 Rocq 中经内核认证、按位精确的周期级转移系统</a></h3>
+<p class="why">补入（原发布 2026-12-31）。在证明助手里验证 RTL，前提是形式模型要和 IEEE 1800 的事件驱动调度语义一致。现有翻译器要么依赖未经验证的综合工具或输出器做行为降级，要么只支持很窄的 Verilog 子集。Cyclith 用 slang 做静态展开，通过带类型的中间表示，把同步、两值的 SystemVerilog 子集交给 Rocq 内核里的语义后端，并认证结果与形式化的 IEEE 调度语义等价；它还支持选择性展平，便于模块化验证和组合外部 IP。作者报告自动翻译覆盖率明显高于已有工具，可信计算基范围也划得很清楚。工具已开源，适合做定理证明级硬件验证或 RTL 前端的人关注。</p>
+<p class="src"><a href="https://arxiv.org/abs/2612.49946">arXiv</a></p>
+</li>
+</ol>
+</section>
+<section class="group"><h2><span class="pill p2">P2 知晓即可</span></h2>
+<ol class="items">
+<li>
+<h3><a href="https://arxiv.org/abs/2612.49805">补入：拆解 RAG 在智能体 HLS 优化里的作用，单次 RAG 配置平均加速 3.0 倍</a></h3>
+<p class="why">补入（原发布 2026-12-31）。论文没有再提出一条固定流水线，而是把分块、索引、检索、生成四个环节逐一拆开，放进一个自动构建 HLS 指令搜索空间并接入综合反馈的统一框架里比较，同时发布了 112 个任务的 HLS 优化数据集。结果是：最佳单次 RAG 配置在全部任务上平均加速 3.000 倍，普通大模型为 1.179 倍，RAG 方法 RALAD 为 1.953 倍；让模型给出三个候选并结合综合反馈后提高到 3.420 倍。结论是效果主要取决于优化机会怎样呈现给智能体、检索到的证据怎样使用，而不只是检索得准不准。适合做 HLS 自动调优的人参考其实验设置。</p>
+<p class="src"><a href="https://arxiv.org/abs/2612.49805">arXiv</a></p>
+</li>
+<li>
+<h3><a href="https://arxiv.org/abs/2612.50620">补入：SPECTRA 让语言模型写 gm/ID 设计程序而不是直接改 W/L，在 SKY130 上做 45 个 PVT 角的模拟电路尺寸优化</a></h3>
+<p class="why">补入（原发布 2026-12-27）。直接扰动晶体管宽长容易破坏电流镜和饱和区约束，固定挑几个角又会漏掉与电路相关的最坏情况。SPECTRA 让模型生成紧凑的 gm/ID 推导程序，用 BSIM4 查找表反解出尺寸；按 SPICE 诊断结果在修改程序和信赖域搜索之间分层修复；工艺角只在一个小的活跃集合上优化，验证时按预测顺序分批跑，遇到第一个违例就停，再把起约束作用的角加入集合。在 59 个 SKY130 留出任务、12 类电路上，总体收敛率 63.56%（标称 92.37%，45 角 PVT 51.43%），超过 9 个基线中的 8 个。不需要训练，对模拟自动化工具的角点处理方式有参考价值。</p>
+<p class="src"><a href="https://arxiv.org/abs/2612.50620">arXiv</a></p>
+</li>
+<li>
+<h3><a href="https://arxiv.org/abs/2612.50579">补入：用定理证明修复开源 RISC-V GPGPU Ventus 的 RTL，并量化常规端到端验证会漏掉多少缺陷</a></h3>
+<p class="why">补入（原发布 2026-12-20）。原始 RTL 跑不完三条神经网络推理链；形式证明得到 52 条经机器检查的 RTL 问题和一组修复补丁，工作负载验证又发现 4 个缺陷，最终 41 个补丁的版本以逐位一致的结果跑完全部 102 个内核（约 3.81 亿周期）。在 Agilex 5 上，修复版 ALM 多 0.4%、M20K 多 33 块，Fmax 低 8.1%。更值得看的是覆盖率实验：18 个可单独回退的缺陷变体中，常规端到端检查只暴露 2 个，7 个只破坏数据的变体全部漏过。这为「形式分析和应用级验证需要配合使用」提供了一个具体的量化案例。</p>
+<p class="src"><a href="https://arxiv.org/abs/2612.50579">arXiv</a></p>
+</li>
+</ol>
+</section>
+<aside class="source-updates"><span class="label">信源变更</span>今日扫描 40 个源，39 个成功；arXiv cs.LG 读取超时（临时问题，不停用，下次扫描会再读）。日常窗口 3 条均未达门槛：OpenROAD 27Q1 季度版和一个每日构建只有安装说明、没有功能变更说明；SemiWiki 关于未来五年芯片与台积电格局的文章与 EDA 工具无关。补扫 195 条中，176 条此前已进入候选并筛选过，不再重报；首次出现的 19 条里收录 5 条（kepler-formal FPV、Cyclith 和三篇论文），其余是 svlang 和 OpenPDK 因昨天 GitHub 限流才补抓到的旧版本（此前均已筛过或报过）、FPGA 处理器实现、脉冲神经网络硬件生成和大模型推理硬件论文，与 EDA 工具关系不大。kepler-formal 仓库暂无 GitHub Releases，未加为信源；今日无新增或停用信源。</aside>
+    <footer class="colophon">共用模板 v1 · 请勿改版 · 生成于 2027-01-02 08:08（上海时间）</footer>
+  </article>
+</body>
+</html>
