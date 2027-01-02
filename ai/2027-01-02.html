@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI早报 · 2027-01-02</title>
+  <style>
+    :root {
+      --bg: #efebe3;
+      --paper: #fffcf7;
+      --ink: #1b1814;
+      --muted: #6d675c;
+      --line: #e4ddd0;
+      --accent: #9c3b16;
+      --p0: #9c3b16;
+      --p0-bg: #f8ebe4;
+      --p1: #215246;
+      --p1-bg: #e7f0ec;
+      --p2: #5c574e;
+      --p2-bg: #eeebe4;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "Source Han Sans SC", "Noto Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "WenQuanYi Micro Hei", sans-serif;
+      font-size: 16px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    .sheet {
+      max-width: 720px;
+      margin: 32px auto;
+      background: var(--paper);
+      padding: 40px 40px 32px;
+      border-radius: 6px;
+      box-shadow: 0 1px 2px rgba(27, 24, 20, 0.04), 0 12px 32px rgba(27, 24, 20, 0.06);
+    }
+    header.mast {
+      border-bottom: 2px solid var(--ink);
+      padding-bottom: 20px;
+      margin-bottom: 28px;
+    }
+    .kicker {
+      margin: 0 0 8px;
+      font-size: 11px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--accent);
+      font-weight: 600;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      line-height: 1.2;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+    .meta {
+      margin: 0;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .lede {
+      margin: 0 0 32px;
+      font-size: 18px;
+      line-height: 1.7;
+    }
+    section.group { margin: 0 0 32px; }
+    section.group h2 {
+      margin: 0 0 14px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .pill {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 999px;
+      letter-spacing: 0.06em;
+    }
+    .pill.p0 { color: var(--p0); background: var(--p0-bg); }
+    .pill.p1 { color: var(--p1); background: var(--p1-bg); }
+    .pill.p2 { color: var(--p2); background: var(--p2-bg); }
+    ol.items {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    ol.items li {
+      padding: 14px 0;
+      border-top: 1px solid var(--line);
+    }
+    ol.items li:last-child { padding-bottom: 0; }
+    ol.items h3 {
+      margin: 0 0 6px;
+      font-size: 17px;
+      font-weight: 650;
+      line-height: 1.4;
+    }
+    ol.items h3 a {
+      color: var(--ink);
+      text-decoration: none;
+    }
+    ol.items h3 a:hover { color: var(--accent); }
+    .why { margin: 0 0 8px; color: var(--ink); }
+    .src { margin: 0; font-size: 13px; }
+    .src a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
+    .empty {
+      padding: 20px 0 8px;
+      color: var(--muted);
+      font-size: 16px;
+    }
+    .source-updates {
+      margin: 8px 0 28px;
+      padding: 14px 16px;
+      background: #f3efe6;
+      border-left: 3px solid var(--ink);
+      font-size: 14px;
+    }
+    .source-updates .label {
+      display: block;
+      font-size: 11px;
+      letter-spacing: 0.12em;
+      color: var(--muted);
+      margin-bottom: 6px;
+      font-weight: 600;
+    }
+    footer.colophon {
+      border-top: 1px solid var(--line);
+      margin-top: 12px;
+      padding-top: 16px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+    @media (max-width: 640px) {
+      .sheet { margin: 0; padding: 28px 20px 24px; border-radius: 0; box-shadow: none; }
+      h1 { font-size: 24px; }
+      .lede { font-size: 17px; }
+    }
+    @media print {
+      body { background: #fff; }
+      .sheet { margin: 0; padding: 0; box-shadow: none; max-width: none; }
+    }
+  </style>
+</head>
+<body>
+  <article class="sheet">
+    <header class="mast">
+      <p class="kicker">工作日早报</p>
+      <h1>AI早报</h1>
+      <p class="meta">2027年1月2日 星期六 · 2027-01-01 08:00 – 2027-01-02 08:00（上海时间）</p>
+    </header>
+    <p class="lede">元旦这 24 小时没有重大模型或 API 发布；最值得看的是 vLLM-Router 把多轮 agent 当成整体程序来调度的长文，以及两篇有对照实验的论文（webProgramBench、免训练的检索诱导抑制 RII）。补入：12 月 31 日 llama.cpp v1.3.0 / ggml v1.4.0 同步发布，Hugging Face 的 Agentic Resource Discovery 也到了 1.0。</p>
+<section class="group"><h2><span class="pill p1">P1 建议看</span></h2>
+<ol class="items">
+<li>
+<h3><a href="https://github.com/ggml-org/llama.cpp/releases/tag/v1.3.0">【补入｜原发布 2026-12-31】llama.cpp v1.3.0 与 ggml v1.4.0 同步发布</a></h3>
+<p class="why">llama.cpp 新增 GLM-5.4、MiniCPM-o 5.5、Granite Docling V2 等模型支持，MoE 缓存加了落盘的主机层，新增 BF16 激活、稀疏 KV 卸载、server 持久化提示缓存，推出 service 模式的 `llama serve` 和共享前缀/抢占调度；llama.h、mtmd.h、server 都有 API 变更，集成方要检查。ggml v1.4.0 加了初版 HGGC 后端、TQ1_0/TQ2_0 三值矩阵乘、softmax 融合，CUDA/Metal/Vulkan 等后端也有优化。</p>
+<p class="src"><a href="https://github.com/ggml-org/llama.cpp/releases/tag/v1.3.0">GitHub Releases</a></p>
+</li>
+<li>
+<h3><a href="https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling">vLLM-Router：多轮 agent 推理按“程序”调度（原文日期 2026-12-28）</a></h3>
+<p class="why">指出前缀缓存命中率约 95% 时请求仍可能排队近 20 秒，原因是会话粘到同一副本。官方在 16 张 H20-3e、128 并发会话上回放 AgentX：实验版首 token 平均提前 5.58 秒（15.65 对 21.23 秒），端到端延迟降 1.71%，吞吐基本不变。自建 agent 推理集群的人值得看。</p>
+<p class="src"><a href="https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling">vLLM Blog</a></p>
+</li>
+<li>
+<h3><a href="https://huggingface.co/papers/2612.44359">webProgramBench：编码 agent 能否通过黑盒交互从零重建线上应用</a></h3>
+<p class="why">40 个真实应用、14,302 个可执行测试，跨界面、服务、持久化三层一起验证，纯前端 mock 过不了。作者报告五个前沿模型离完整重建还很远。比截图克隆类评测更难钻空子。</p>
+<p class="src"><a href="https://huggingface.co/papers/2612.44359">Hugging Face Papers</a></p>
+</li>
+<li>
+<h3><a href="https://huggingface.co/papers/2612.48018">RII：免训练的检索诱导抑制，缓解 LLM 对已更新事实的前摄干扰</a></h3>
+<p class="why">只改注意力，不用训练也不用标签：记录特定 head 关注过的内容，之后压低对它的注意力。每个键更新 24 次时，Qwen2.5-7B 准确率从 0.017 升到 0.733；14 个模型里 10 个在修订事实问答上变好。作者也给出了副作用（会误伤相似的有效事实）和无标签检测方法，代码开源。</p>
+<p class="src"><a href="https://huggingface.co/papers/2612.48018">Hugging Face Papers</a></p>
+</li>
+<li>
+<h3><a href="https://huggingface.co/blog/agentic-resource-discovery">【补入｜原发布 2026-12-31】Agentic Resource Discovery 1.0 与 Banyan 数据发现服务</a></h3>
+<p class="why">ARD 1.0 把 MCP server、Agent Skill 和数据集统一成 AI Catalog 条目，用 JSON-LD 扩展元数据，支持带来源标注的联邦检索。Banyan 用 OKF 描述 SEC、World Bank 等来源的 12.5 万多个公开变量，agent 可以直接找到变量并向发布方取实时数据，有公开 MCP 端点。</p>
+<p class="src"><a href="https://huggingface.co/blog/agentic-resource-discovery">Hugging Face Blog</a></p>
+</li>
+</ol>
+</section>
+<section class="group"><h2><span class="pill p2">P2 知晓即可</span></h2>
+<ol class="items">
+<li>
+<h3><a href="https://huggingface.co/papers/2612.47860">HiBlock：扩散 LLM 的分层块大小策略，面向跨领域泛化</a></h3>
+<p class="why">用学习出来的可变块大小代替 dLLM 的固定块。</p>
+<p class="src"><a href="https://huggingface.co/papers/2612.47860">Hugging Face Papers</a></p>
+</li>
+<li>
+<h3><a href="https://huggingface.co/papers/2612.49973">ABForge：训练 LLM 设计受控消融实验</a></h3>
+<p class="why">评测并提升模型“测什么、怎么控制变量”的实验设计能力。</p>
+<p class="src"><a href="https://huggingface.co/papers/2612.49973">Hugging Face Papers</a></p>
+</li>
+</ol>
+</section>
+    <footer class="colophon">共用模板 v1 · 请勿改版 · 生成于 2027-01-02 08:06（上海时间）</footer>
+  </article>
+</body>
+</html>
